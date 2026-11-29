@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.1.3` |
 | **Vendor** | containers |
-| **Stars** | ⭐ 2290 |
+| **Stars** | ⭐ 2292 |
 | **Language** | Go |
 | **Source** | [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) |
-| **Scan Date** | 2026-11-28 |
+| **Scan Date** | 2026-11-29 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

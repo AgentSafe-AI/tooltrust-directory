@@ -8,7 +8,7 @@
 | **Risk Score** | 19 |
 | **Version** | `0.2.1` |
 | **Vendor** | its-dart |
-| **Stars** | ⭐ 128 |
+| **Stars** | ⭐ 129 |
 | **npm Package** | `dart-mcp-server` |
 | **npm Downloads (30d)** | 563 |
 | **Language** | TypeScript |

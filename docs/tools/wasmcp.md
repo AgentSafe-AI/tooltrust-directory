@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 94 |
 | **Language** | Rust |
 | **Source** | [wasmcp](https://github.com/wasmcp/wasmcp) |
-| **Scan Date** | 2026-11-28 |
+| **Scan Date** | 2026-11-29 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

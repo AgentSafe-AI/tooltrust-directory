@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `Feature` |
 | **Vendor** | DaInfernalCoder |
-| **Stars** | ⭐ 296 |
+| **Stars** | ⭐ 297 |
 | **npm Package** | `perplexity-mcp` |
 | **npm Downloads (30d)** | 4.1k |
 | **Language** | JavaScript |

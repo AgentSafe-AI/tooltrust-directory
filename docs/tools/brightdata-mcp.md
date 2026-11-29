@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `4.10.0` |
 | **Vendor** | brightdata |
-| **Stars** | ⭐ 2741 |
+| **Stars** | ⭐ 2740 |
 | **npm Package** | `@brightdata/mcp` |
-| **npm Downloads (30d)** | 74.3k |
+| **npm Downloads (30d)** | 74.9k |
 | **Language** | JavaScript |
 | **Source** | [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) |
-| **Scan Date** | 2026-11-28 |
+| **Scan Date** | 2026-11-29 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

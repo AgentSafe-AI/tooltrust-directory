@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.4.0` |
 | **Vendor** | grafana |
-| **Stars** | ⭐ 3706 |
+| **Stars** | ⭐ 3709 |
 | **Language** | Go |
 | **Source** | [mcp-grafana](https://github.com/grafana/mcp-grafana) |
-| **Scan Date** | 2026-11-28 |
+| **Scan Date** | 2026-11-29 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
