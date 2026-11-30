@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `3.0.8` |
 | **Vendor** | 0xJacky |
-| **Stars** | ⭐ 11923 |
+| **Stars** | ⭐ 11930 |
 | **npm Package** | `nginx-ui` |
-| **npm Downloads (30d)** | 37 |
+| **npm Downloads (30d)** | 36 |
 | **Language** | Go |
 | **Source** | [nginx-ui](https://github.com/0xJacky/nginx-ui) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

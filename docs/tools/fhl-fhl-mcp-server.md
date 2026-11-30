@@ -19,7 +19,7 @@
 | **Version** | `smithery` |
 | **Vendor** | Smithery |
 | **Source** | [fhl-fhl-mcp-server](https://smithery.ai/server/fhl/fhl-mcp-server) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

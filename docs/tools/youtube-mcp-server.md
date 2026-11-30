@@ -13,7 +13,7 @@
 | **npm Downloads (30d)** | 2.2k |
 | **Language** | TypeScript |
 | **Source** | [youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

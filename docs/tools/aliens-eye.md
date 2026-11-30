@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.12.0` |
 | **Vendor** | arxhr007 |
-| **Stars** | ⭐ 4932 |
+| **Stars** | ⭐ 4966 |
 | **Language** | Python |
 | **Source** | [aliens-eye](https://github.com/arxhr007/Aliens_eye) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

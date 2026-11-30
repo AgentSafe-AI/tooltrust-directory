@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.10.57` |
 | **Vendor** | evalstate |
-| **Stars** | ⭐ 3973 |
+| **Stars** | ⭐ 3984 |
 | **Language** | Python |
 | **Source** | [fast-agent](https://github.com/evalstate/fast-agent) |
 | **Scan Date** | 2026-11-18 |

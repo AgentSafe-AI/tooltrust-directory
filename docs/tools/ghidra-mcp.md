@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `7.1.0` |
 | **Vendor** | bethington |
-| **Stars** | ⭐ 6390 |
+| **Stars** | ⭐ 6396 |
 | **Language** | Java |
 | **Source** | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

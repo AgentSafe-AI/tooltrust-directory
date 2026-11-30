@@ -8,7 +8,7 @@
 | **Risk Score** | 4 |
 | **Version** | `3.24.1` |
 | **Vendor** | firecrawl |
-| **Stars** | ⭐ 7821 |
+| **Stars** | ⭐ 7954 |
 | **npm Package** | `firecrawl-mcp` |
 | **npm Downloads (30d)** | 517.0k |
 | **Language** | JavaScript |

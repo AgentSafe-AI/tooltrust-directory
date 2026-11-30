@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `com.ivanmurzak.unity.mcp.timeline/2.1.9` |
+| **Version** | `com.ivanmurzak.unity.mcp.timeline/2.1.10` |
 | **Vendor** | IvanMurzak |
-| **Stars** | ⭐ 4718 |
+| **Stars** | ⭐ 4728 |
 | **Language** | C# |
 | **Source** | [unity-mcp](https://github.com/IvanMurzak/Unity-MCP) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

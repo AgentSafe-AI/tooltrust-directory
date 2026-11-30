@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `3.9.0-p1` |
 | **Vendor** | budtmo |
-| **Stars** | ⭐ 16128 |
+| **Stars** | ⭐ 16212 |
 | **Language** | Python |
 | **Source** | [docker-android](https://github.com/budtmo/docker-android) |
 | **Scan Date** | 2026-11-01 |

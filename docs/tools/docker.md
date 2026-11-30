@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `mcp-v0.1.2` |
 | **Vendor** | decionis |
-| **Stars** | ⭐ 148 |
+| **Stars** | ⭐ 143 |
 | **Language** | Go |
 | **Source** | [docker](https://github.com/decionis/docker) |
 | **Scan Date** | 2026-11-01 |

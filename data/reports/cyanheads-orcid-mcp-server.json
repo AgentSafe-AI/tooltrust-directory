@@ -1,6 +1,17 @@
 {
+  "tool_id": "cyanheads-orcid-mcp-server",
+  "version": "0.4.1",
+  "grade": "A",
+  "risk_score": 4,
+  "scan_date": "2026-11-30T05:31:27.344535501Z",
+  "scanner": "tooltrust-scanner/v0.3.20",
+  "source_url": "https://github.com/cyanheads/orcid-mcp-server",
   "category": "Developer Tools",
-  "contributors": 1,
+  "vendor": "cyanheads",
+  "stars": 8,
+  "npm_package": "@cyanheads/orcid-mcp-server",
+  "license": "Apache-2.0",
+  "language": "TypeScript",
   "description": "Search and retrieve researcher profiles, works, affiliations, funding, and peer review records from the ORCID registry via MCP. STDIO or Streamable HTTP.",
   "findings": [
     {
@@ -212,21 +223,153 @@
       "tool_name": "orcid_resolve_researcher"
     }
   ],
-  "forks": 2,
-  "grade": "A",
-  "language": "TypeScript",
-  "last_commit_at": "2026-11-16T15:52:04Z",
-  "last_release_at": "2026-11-16T15:55:47Z",
-  "latest_release_name": "v0.4.1: DOI anchors in any case, funding contributors, record history",
-  "latest_release_tag": "v0.4.1",
-  "latest_release_url": "https://github.com/cyanheads/orcid-mcp-server/releases/tag/v0.4.1",
-  "latest_release_version": "v0.4.1",
-  "license": "Apache-2.0",
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 9,
+    "info": 17
+  },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
-  "npm_downloads_monthly": 1058,
-  "npm_package": "@cyanheads/orcid-mcp-server",
-  "risk_score": 4,
-  "scan_date": "2026-11-29T04:59:32.419370115Z",
+  "tool_names": [
+    "orcid_get_affiliations",
+    "orcid_get_funding",
+    "orcid_get_peer_reviews",
+    "orcid_get_profile",
+    "orcid_get_research_resources",
+    "orcid_get_work_detail",
+    "orcid_get_works",
+    "orcid_resolve_researcher",
+    "orcid_search_researchers"
+  ],
+  "tool_contexts": [
+    {
+      "tool_name": "orcid_get_profile",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network",
+        "writes_files"
+      ],
+      "destinations": [
+        "dynamic email recipient (include_history)",
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_search_researchers",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "reads_files",
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: doi.org",
+        "hardcoded domain: dx.doi.org",
+        "hardcoded domain: ncbi.nlm.nih.gov",
+        "hardcoded domain: pubmed.ncbi.nlm.nih.gov",
+        "hardcoded domain: ror.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_works",
+      "action": "ALLOW",
+      "grade": "A",
+      "destinations": [
+        "dynamic email recipient (year_to)",
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_work_detail",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_affiliations",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_funding",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "executes_commands",
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_peer_reviews",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_get_research_resources",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: orcid.org"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "orcid_resolve_researcher",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: doi.org",
+        "hardcoded domain: dx.doi.org",
+        "hardcoded domain: ncbi.nlm.nih.gov",
+        "hardcoded domain: pubmed.ncbi.nlm.nih.gov"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    }
+  ],
   "scan_history": [
     {
       "scan_date": "2026-07-31T02:09:33Z",
@@ -917,158 +1060,12 @@
       "grade": "A",
       "risk_score": 4,
       "version": "0.4.1"
+    },
+    {
+      "scan_date": "2026-11-29T04:59:32Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.4.1"
     }
-  ],
-  "scanner": "tooltrust-scanner/v0.3.20",
-  "source_url": "https://github.com/cyanheads/orcid-mcp-server",
-  "stars": 8,
-  "summary": {
-    "critical": 0,
-    "high": 0,
-    "medium": 0,
-    "low": 9,
-    "info": 17
-  },
-  "tool_contexts": [
-    {
-      "tool_name": "orcid_get_profile",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network",
-        "writes_files"
-      ],
-      "destinations": [
-        "dynamic email recipient (include_history)",
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_search_researchers",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "reads_files",
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: doi.org",
-        "hardcoded domain: dx.doi.org",
-        "hardcoded domain: ncbi.nlm.nih.gov",
-        "hardcoded domain: pubmed.ncbi.nlm.nih.gov",
-        "hardcoded domain: ror.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_works",
-      "action": "ALLOW",
-      "grade": "A",
-      "destinations": [
-        "dynamic email recipient (year_to)",
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_work_detail",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_affiliations",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_funding",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "executes_commands",
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_peer_reviews",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_get_research_resources",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: orcid.org"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "orcid_resolve_researcher",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: doi.org",
-        "hardcoded domain: dx.doi.org",
-        "hardcoded domain: ncbi.nlm.nih.gov",
-        "hardcoded domain: pubmed.ncbi.nlm.nih.gov"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    }
-  ],
-  "tool_id": "cyanheads-orcid-mcp-server",
-  "tool_names": [
-    "orcid_get_affiliations",
-    "orcid_get_funding",
-    "orcid_get_peer_reviews",
-    "orcid_get_profile",
-    "orcid_get_research_resources",
-    "orcid_get_work_detail",
-    "orcid_get_works",
-    "orcid_resolve_researcher",
-    "orcid_search_researchers"
-  ],
-  "vendor": "cyanheads",
-  "version": "0.4.1"
+  ]
 }

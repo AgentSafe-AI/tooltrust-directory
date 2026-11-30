@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `1.77.0` |
 | **Vendor** | eclipse-theia |
-| **Stars** | ⭐ 21797 |
+| **Stars** | ⭐ 21801 |
 | **npm Package** | `@theia/monorepo` |
 | **Language** | TypeScript |
 | **Source** | [theia](https://github.com/eclipse-theia/theia) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

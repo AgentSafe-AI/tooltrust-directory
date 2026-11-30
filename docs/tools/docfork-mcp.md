@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `2.1.0` |
 | **Vendor** | docfork |
-| **Stars** | ⭐ 484 |
+| **Stars** | ⭐ 483 |
 | **npm Package** | `docfork` |
 | **npm Downloads (30d)** | 700 |
 | **Language** | TypeScript |

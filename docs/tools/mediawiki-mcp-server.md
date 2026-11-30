@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `0.22.0` |
 | **Vendor** | ProfessionalWiki |
-| **Stars** | ⭐ 153 |
+| **Stars** | ⭐ 154 |
 | **npm Package** | `@professional-wiki/mediawiki-mcp-server` |
-| **npm Downloads (30d)** | 9.9k |
+| **npm Downloads (30d)** | 9.4k |
 | **Language** | TypeScript |
 | **Source** | [mediawiki-mcp-server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

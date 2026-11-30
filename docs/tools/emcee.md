@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.9.1` |
 | **Vendor** | mattt |
-| **Stars** | ⭐ 337 |
+| **Stars** | ⭐ 338 |
 | **Language** | Go |
 | **Source** | [emcee](https://github.com/mattt/emcee) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

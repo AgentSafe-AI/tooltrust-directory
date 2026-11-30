@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.9.1` |
 | **Vendor** | EL4CTEO |
-| **Stars** | ⭐ 4733 |
+| **Stars** | ⭐ 4966 |
 | **Language** | Rust |
 | **Source** | [fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `2.12.4` |
 | **Vendor** | cyanheads |
-| **Stars** | ⭐ 171 |
+| **Stars** | ⭐ 172 |
 | **npm Package** | `@cyanheads/pubmed-mcp-server` |
-| **npm Downloads (30d)** | 16.4k |
+| **npm Downloads (30d)** | 16.3k |
 | **Language** | TypeScript |
 | **Source** | [cyanheads-pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) |
-| **Scan Date** | 2026-11-29 |
+| **Scan Date** | 2026-11-30 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
