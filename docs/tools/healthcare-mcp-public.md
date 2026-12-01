@@ -10,10 +10,10 @@
 | **Vendor** | Cicatriiz |
 | **Stars** | ⭐ 133 |
 | **npm Package** | `healthcare-mcp` |
-| **npm Downloads (30d)** | 147 |
+| **npm Downloads (30d)** | 146 |
 | **Language** | JavaScript |
 | **Source** | [healthcare-mcp-public](https://github.com/Cicatriiz/healthcare-mcp-public) |
-| **Scan Date** | 2026-11-30 |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

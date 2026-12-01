@@ -13,7 +13,7 @@
 | **npm Downloads (30d)** | 9.4k |
 | **Language** | TypeScript |
 | **Source** | [mediawiki-mcp-server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) |
-| **Scan Date** | 2026-11-30 |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -1,17 +1,19 @@
 # 🟢 tradingview-mcp
 
-> MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP.
+> AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `0.8.0` |
-| **Vendor** | atilaahmettaner |
-| **Stars** | ⭐ 5357 |
-| **Language** | Python |
-| **Source** | [tradingview-mcp](https://github.com/atilaahmettaner/tradingview-mcp) |
-| **Scan Date** | 2026-11-30 |
+| **Version** | `1.0.0` |
+| **Vendor** | tradesdontlie |
+| **Stars** | ⭐ 7367 |
+| **npm Package** | `tradingview-mcp` |
+| **npm Downloads (30d)** | 356 |
+| **Language** | JavaScript |
+| **Source** | [tradingview-mcp](https://github.com/tradesdontlie/tradingview-mcp) |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
@@ -33,7 +35,7 @@
 **Severity:** Info
 
 **Description:**
-Embedded MCP server detected in python source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.
+Embedded MCP server detected in typescript source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.
 
 **Recommendation:**
 Source-level MCP SDK usage was detected, but tools could not be enumerated statically. Run a sandboxed live scan if possible and manually review auth, scope, and input validation before trusting this server.

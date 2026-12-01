@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `0.1.9` |
 | **Vendor** | XinaTian |
-| **Stars** | ⭐ 5895 |
+| **Stars** | ⭐ 5018 |
 | **npm Package** | `mrnote-editors` |
 | **Language** | TypeScript |
 | **Source** | [mroffice](https://github.com/XinaTian/MROffice) |
-| **Scan Date** | 2026-11-30 |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

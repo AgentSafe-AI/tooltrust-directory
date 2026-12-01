@@ -1,0 +1,132 @@
+{
+  "category": "Developer Tools",
+  "contributors": 6,
+  "description": "Local Go static analysis, call-graph, blast-radius, and CI architecture-gate CLI—with a built-in stdio MCP server.",
+  "embedded_mcp_evidence": [
+    {
+      "kind": "import",
+      "line": 18,
+      "snippet": "\"github.com/mark3labs/mcp-go/mcp\"",
+      "file": "internal/mcp/server.go",
+      "language": "go"
+    },
+    {
+      "kind": "init",
+      "line": 347,
+      "snippet": "server.NewMCPServer(",
+      "file": "internal/mcp/server.go",
+      "language": "go"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 559,
+      "snippet": "AddTool(",
+      "file": "internal/mcp/server.go",
+      "language": "go"
+    },
+    {
+      "kind": "import",
+      "line": 9,
+      "snippet": "\"github.com/mark3labs/mcp-go/mcp\"",
+      "file": "internal/mcp/workspace.go",
+      "language": "go"
+    },
+    {
+      "kind": "init",
+      "line": 24,
+      "snippet": "server.NewMCPServer(",
+      "file": "internal/mcp/workspace.go",
+      "language": "go"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 31,
+      "snippet": "AddTool(",
+      "file": "internal/mcp/workspace.go",
+      "language": "go"
+    }
+  ],
+  "findings": [
+    {
+      "id": "AS-018",
+      "severity": "Info",
+      "title": "Embedded MCP Server Detected",
+      "description": "Embedded MCP server detected in go source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.",
+      "recommendation": "Source-level MCP SDK usage was detected, but tools could not be enumerated statically. Run a sandboxed live scan if possible and manually review auth, scope, and input validation before trusting this server.",
+      "metadata": {
+        "evidence": [
+          {
+            "kind": "import",
+            "line": 18,
+            "snippet": "\"github.com/mark3labs/mcp-go/mcp\"",
+            "file": "internal/mcp/server.go",
+            "language": "go"
+          },
+          {
+            "kind": "init",
+            "line": 347,
+            "snippet": "server.NewMCPServer(",
+            "file": "internal/mcp/server.go",
+            "language": "go"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 559,
+            "snippet": "AddTool(",
+            "file": "internal/mcp/server.go",
+            "language": "go"
+          },
+          {
+            "kind": "import",
+            "line": 9,
+            "snippet": "\"github.com/mark3labs/mcp-go/mcp\"",
+            "file": "internal/mcp/workspace.go",
+            "language": "go"
+          },
+          {
+            "kind": "init",
+            "line": 24,
+            "snippet": "server.NewMCPServer(",
+            "file": "internal/mcp/workspace.go",
+            "language": "go"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 31,
+            "snippet": "AddTool(",
+            "file": "internal/mcp/workspace.go",
+            "language": "go"
+          }
+        ]
+      }
+    }
+  ],
+  "forks": 16,
+  "grade": "I",
+  "has_embedded_mcp": true,
+  "language": "Go",
+  "last_commit_at": "2026-12-01T00:31:18Z",
+  "last_release_at": "2026-12-01T00:40:22Z",
+  "latest_release_name": "v1.7.31",
+  "latest_release_tag": "v1.7.31",
+  "latest_release_url": "https://github.com/ozgurcd/gograph/releases/tag/v1.7.31",
+  "latest_release_version": "v1.7.31",
+  "license": "MIT",
+  "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
+  "risk_score": 0,
+  "scan_date": "2026-12-01T13:26:27Z",
+  "scan_incomplete": true,
+  "scanner": "tooltrust-scanner/v0.3.20",
+  "source_url": "https://github.com/ozgurcd/gograph",
+  "stars": 234,
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 1
+  },
+  "tool_id": "gograph",
+  "vendor": "ozgurcd",
+  "version": "1.7.31"
+}

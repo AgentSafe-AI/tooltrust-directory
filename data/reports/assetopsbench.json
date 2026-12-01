@@ -1,0 +1,166 @@
+{
+  "tool_id": "assetopsbench",
+  "version": "neurips2026-camera-ready",
+  "grade": "I",
+  "risk_score": 0,
+  "scan_date": "2026-12-01T13:23:35Z",
+  "scanner": "tooltrust-scanner/v0.3.20",
+  "source_url": "https://github.com/IBM/AssetOpsBench",
+  "category": "Developer Tools",
+  "vendor": "IBM",
+  "stars": 2543,
+  "license": "Apache-2.0",
+  "language": "Python",
+  "description": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0 asset operations and maintenance, with 460+ scenarios, 5 specialist agents (IoT, FMSR, TSFM, Work Order,...), and multi-agent orchestration blueprints (MetaAgent, AgentHive) over MCP.",
+  "findings": [
+    {
+      "id": "AS-018",
+      "severity": "Info",
+      "title": "Embedded MCP Server Detected",
+      "description": "Embedded MCP server detected in python source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.",
+      "recommendation": "Source-level MCP SDK usage was detected, but tools could not be enumerated statically. Run a sandboxed live scan if possible and manually review auth, scope, and input validation before trusting this server.",
+      "metadata": {
+        "evidence": [
+          {
+            "kind": "import",
+            "line": 13,
+            "snippet": "from mcp.server.fastmcp import FastMCP",
+            "file": "src/servers/fmsr/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "init",
+            "line": 234,
+            "snippet": "FastMCP(",
+            "file": "src/servers/fmsr/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 246,
+            "snippet": "@mcp.tool(",
+            "file": "src/servers/fmsr/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "import",
+            "line": 8,
+            "snippet": "from mcp.server.fastmcp import FastMCP",
+            "file": "src/servers/iot/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "init",
+            "line": 82,
+            "snippet": "FastMCP(",
+            "file": "src/servers/iot/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 199,
+            "snippet": "@mcp.tool(",
+            "file": "src/servers/iot/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "import",
+            "line": 21,
+            "snippet": "from mcp.server.fastmcp import FastMCP",
+            "file": "src/servers/tsfm/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "init",
+            "line": 78,
+            "snippet": "FastMCP(",
+            "file": "src/servers/tsfm/main.py",
+            "language": "python"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 129,
+            "snippet": "@mcp.tool(",
+            "file": "src/servers/tsfm/main.py",
+            "language": "python"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 1
+  },
+  "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
+  "scan_incomplete": true,
+  "has_embedded_mcp": true,
+  "embedded_mcp_evidence": [
+    {
+      "kind": "import",
+      "line": 13,
+      "snippet": "from mcp.server.fastmcp import FastMCP",
+      "file": "src/servers/fmsr/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "init",
+      "line": 234,
+      "snippet": "FastMCP(",
+      "file": "src/servers/fmsr/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 246,
+      "snippet": "@mcp.tool(",
+      "file": "src/servers/fmsr/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "import",
+      "line": 8,
+      "snippet": "from mcp.server.fastmcp import FastMCP",
+      "file": "src/servers/iot/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "init",
+      "line": 82,
+      "snippet": "FastMCP(",
+      "file": "src/servers/iot/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 199,
+      "snippet": "@mcp.tool(",
+      "file": "src/servers/iot/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "import",
+      "line": 21,
+      "snippet": "from mcp.server.fastmcp import FastMCP",
+      "file": "src/servers/tsfm/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "init",
+      "line": 78,
+      "snippet": "FastMCP(",
+      "file": "src/servers/tsfm/main.py",
+      "language": "python"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 129,
+      "snippet": "@mcp.tool(",
+      "file": "src/servers/tsfm/main.py",
+      "language": "python"
+    }
+  ]
+}

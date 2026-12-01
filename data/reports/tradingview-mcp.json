@@ -1,45 +1,41 @@
 {
   "tool_id": "tradingview-mcp",
-  "version": "0.8.0",
+  "version": "1.0.0",
   "grade": "I",
   "risk_score": 0,
-  "scan_date": "2026-11-30T05:25:59Z",
+  "scan_date": "2026-12-01T13:21:48Z",
   "scanner": "tooltrust-scanner/v0.3.20",
-  "source_url": "https://github.com/atilaahmettaner/tradingview-mcp",
+  "source_url": "https://github.com/tradesdontlie/tradingview-mcp",
   "category": "Developer Tools",
-  "vendor": "atilaahmettaner",
-  "stars": 5357,
-  "license": "MIT",
-  "language": "Python",
-  "description": "MCP server for market analysis in AI assistants: screeners, multi-timeframe technical analysis, backtests and sentiment for crypto, stocks, forex and futures. 39 tools. Self-host free, or use the hosted version, TradingMCP.",
+  "vendor": "tradesdontlie",
+  "stars": 7367,
+  "npm_package": "tradingview-mcp",
+  "npm_downloads_monthly": 356,
+  "license": "NOASSERTION",
+  "language": "JavaScript",
+  "description": "AI-assisted TradingView chart analysis — connect Claude Code to your TradingView Desktop for personal workflow automation",
   "findings": [
     {
       "id": "AS-018",
       "severity": "Info",
       "title": "Embedded MCP Server Detected",
-      "description": "Embedded MCP server detected in python source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.",
+      "description": "Embedded MCP server detected in typescript source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.",
       "recommendation": "Source-level MCP SDK usage was detected, but tools could not be enumerated statically. Run a sandboxed live scan if possible and manually review auth, scope, and input validation before trusting this server.",
       "metadata": {
         "evidence": [
           {
             "kind": "import",
-            "line": 17,
-            "file": "src/tradingview_mcp/server.py",
-            "language": "python"
+            "line": 1,
+            "snippet": "'@modelcontextprotocol/sdk",
+            "file": "src/server.js",
+            "language": "typescript"
           },
           {
             "kind": "init",
-            "line": 102,
-            "snippet": "FastMCP(",
-            "file": "src/tradingview_mcp/server.py",
-            "language": "python"
-          },
-          {
-            "kind": "tool_definition",
-            "line": 4,
-            "snippet": "@mcp.tool(",
-            "file": "src/tradingview_mcp/server.py",
-            "language": "python"
+            "line": 18,
+            "snippet": "new McpServer(",
+            "file": "src/server.js",
+            "language": "typescript"
           }
         ]
       }
@@ -58,23 +54,17 @@
   "embedded_mcp_evidence": [
     {
       "kind": "import",
-      "line": 17,
-      "file": "src/tradingview_mcp/server.py",
-      "language": "python"
+      "line": 1,
+      "snippet": "'@modelcontextprotocol/sdk",
+      "file": "src/server.js",
+      "language": "typescript"
     },
     {
       "kind": "init",
-      "line": 102,
-      "snippet": "FastMCP(",
-      "file": "src/tradingview_mcp/server.py",
-      "language": "python"
-    },
-    {
-      "kind": "tool_definition",
-      "line": 4,
-      "snippet": "@mcp.tool(",
-      "file": "src/tradingview_mcp/server.py",
-      "language": "python"
+      "line": 18,
+      "snippet": "new McpServer(",
+      "file": "src/server.js",
+      "language": "typescript"
     }
   ]
 }

@@ -1,16 +1,16 @@
 {
   "tool_id": "brightdata-mcp",
-  "version": "4.10.0",
+  "version": "4.11.0",
   "grade": "A",
   "risk_score": 2,
-  "scan_date": "2026-11-30T05:27:14.825181666Z",
+  "scan_date": "2026-12-01T13:23:33.343841922Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/brightdata/brightdata-mcp",
   "category": "Developer Tools",
   "vendor": "brightdata",
   "stars": 2741,
   "npm_package": "@brightdata/mcp",
-  "npm_downloads_monthly": 72875,
+  "npm_downloads_monthly": 72474,
   "license": "MIT",
   "language": "JavaScript",
   "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
@@ -461,6 +461,30 @@
       "title": "Excessive Permission Surface",
       "description": "declared capabilities: network access",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "scraping_browser_hover_ref"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
+      "tool_name": "scraping_browser_hover_ref"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "scraping_browser_hover_ref"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: network access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "scraping_browser_type_ref"
     },
     {
@@ -676,8 +700,8 @@
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 26,
-    "info": 56
+    "low": 27,
+    "info": 58
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -697,6 +721,7 @@
     "scraping_browser_get_text",
     "scraping_browser_go_back",
     "scraping_browser_go_forward",
+    "scraping_browser_hover_ref",
     "scraping_browser_navigate",
     "scraping_browser_network_requests",
     "scraping_browser_screenshot",
@@ -909,6 +934,16 @@
     },
     {
       "tool_name": "scraping_browser_click_ref",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "scraping_browser_hover_ref",
       "action": "ALLOW",
       "grade": "A",
       "behavior": [
@@ -2536,6 +2571,12 @@
     },
     {
       "scan_date": "2026-11-29T04:54:15Z",
+      "grade": "A",
+      "risk_score": 2,
+      "version": "4.10.0"
+    },
+    {
+      "scan_date": "2026-11-30T05:27:14Z",
       "grade": "A",
       "risk_score": 2,
       "version": "4.10.0"

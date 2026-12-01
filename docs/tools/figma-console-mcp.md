@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **C** |
 | **Risk Score** | 25 |
-| **Version** | `2.4.1` |
+| **Version** | `2.5.1` |
 | **Vendor** | southleft |
-| **Stars** | ⭐ 3477 |
+| **Stars** | ⭐ 3501 |
 | **npm Package** | `figma-console-mcp` |
-| **npm Downloads (30d)** | 76.6k |
+| **npm Downloads (30d)** | 104.2k |
 | **Language** | TypeScript |
 | **Source** | [figma-console-mcp](https://github.com/southleft/figma-console-mcp) |
-| **Scan Date** | 2026-11-30 |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

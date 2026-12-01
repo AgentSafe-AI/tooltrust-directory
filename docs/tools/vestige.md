@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `whitepaper-tr-2026-01` |
 | **Vendor** | samvallad33 |
-| **Stars** | ⭐ 664 |
+| **Stars** | ⭐ 665 |
 | **npm Package** | `vestige` |
-| **npm Downloads (30d)** | 29 |
+| **npm Downloads (30d)** | 28 |
 | **Language** | Rust |
 | **Source** | [vestige](https://github.com/samvallad33/vestige) |
-| **Scan Date** | 2026-11-30 |
+| **Scan Date** | 2026-12-01 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
