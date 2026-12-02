@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `2.3.27` |
 | **Vendor** | screenpipe |
-| **Stars** | ⭐ 22620 |
+| **Stars** | ⭐ 22638 |
 | **Language** | Rust |
 | **Source** | [screenpipe](https://github.com/screenpipe/screenpipe) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

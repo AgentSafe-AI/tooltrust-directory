@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.5.5` |
 | **Vendor** | bigcodegen |
-| **Stars** | ⭐ 324 |
+| **Stars** | ⭐ 325 |
 | **npm Package** | `mcp-neovim-server` |
-| **npm Downloads (30d)** | 313 |
+| **npm Downloads (30d)** | 321 |
 | **Language** | TypeScript |
 | **Source** | [mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

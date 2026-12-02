@@ -8,11 +8,11 @@
 | **Risk Score** | 2 |
 | **Version** | `5.0.0` |
 | **Vendor** | bgauryy |
-| **Stars** | ⭐ 971 |
+| **Stars** | ⭐ 972 |
 | **npm Package** | `octocode-monorepo` |
 | **Language** | Rust |
 | **Source** | [octocode](https://github.com/bgauryy/octocode) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

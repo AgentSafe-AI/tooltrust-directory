@@ -13,7 +13,7 @@
 | **npm Downloads (30d)** | 1.3k |
 | **Language** | TypeScript |
 | **Source** | [cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

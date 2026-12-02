@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `5.7.8` |
+| **Version** | `5.7.13` |
 | **Vendor** | samuelgursky |
-| **Stars** | ⭐ 4529 |
+| **Stars** | ⭐ 4552 |
 | **npm Package** | `davinci-resolve-mcp` |
-| **npm Downloads (30d)** | 36.4k |
+| **npm Downloads (30d)** | 36.7k |
 | **Language** | Python |
 | **Source** | [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

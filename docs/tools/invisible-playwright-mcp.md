@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.72.3` |
 | **Vendor** | feder-cr |
-| **Stars** | ⭐ 868 |
+| **Stars** | ⭐ 692 |
 | **Language** | Python |
 | **Source** | [invisible-playwright-mcp](https://github.com/feder-cr/invisible_playwright_mcp) |
 | **Scan Date** | 2026-10-21 |

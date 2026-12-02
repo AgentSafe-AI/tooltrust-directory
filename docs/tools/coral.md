@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 5034 |
 | **Language** | Rust |
 | **Source** | [coral](https://github.com/withcoral/coral) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.4.1` |
 | **Vendor** | hustcc |
-| **Stars** | ⭐ 651 |
+| **Stars** | ⭐ 652 |
 | **npm Package** | `mcp-mermaid` |
 | **npm Downloads (30d)** | 18.2k |
 | **Language** | TypeScript |

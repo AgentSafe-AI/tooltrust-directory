@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.12.0` |
 | **Vendor** | provos |
-| **Stars** | ⭐ 665 |
+| **Stars** | ⭐ 690 |
 | **npm Package** | `@provos/ironcurtain` |
 | **npm Downloads (30d)** | 269 |
 | **Language** | TypeScript |

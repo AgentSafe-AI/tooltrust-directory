@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.4.9` |
 | **Vendor** | vmoranv |
-| **Stars** | ⭐ 2135 |
+| **Stars** | ⭐ 2139 |
 | **npm Package** | `@jshookmcp/jshook` |
 | **npm Downloads (30d)** | 7.0k |
 | **Language** | TypeScript |

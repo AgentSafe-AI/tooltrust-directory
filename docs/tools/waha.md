@@ -1,18 +1,18 @@
 # 🟢 waha
 
-> WAHA - WhatsApp HTTP API (REST API) that you can configure in a click! Multiple engines: WEBJS (browser based), NOWEB (websocket nodejs), GOWS (websocket go), WPP (browser)
+> WAHA - WhatsApp HTTP API (REST API) you can configure in a click with multiple engines available!
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `2026.10.1` |
+| **Version** | `2026.11.1` |
 | **Vendor** | devlikeapro |
-| **Stars** | ⭐ 7971 |
+| **Stars** | ⭐ 7982 |
 | **npm Package** | `waha` |
 | **Language** | TypeScript |
 | **Source** | [waha](https://github.com/devlikeapro/waha) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

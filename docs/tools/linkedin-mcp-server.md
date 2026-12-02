@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `4.31.0` |
 | **Vendor** | stickerdaniel |
-| **Stars** | ⭐ 4356 |
+| **Stars** | ⭐ 4373 |
 | **Language** | Python |
 | **Source** | [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

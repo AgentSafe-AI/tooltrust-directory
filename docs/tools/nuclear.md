@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `website@2.17.6` |
+| **Version** | `website@2.17.7` |
 | **Vendor** | nukeop |
-| **Stars** | ⭐ 19038 |
+| **Stars** | ⭐ 19053 |
 | **npm Package** | `nuclear` |
 | **npm Downloads (30d)** | 26 |
 | **Language** | TypeScript |
 | **Source** | [nuclear](https://github.com/nukeop/nuclear) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

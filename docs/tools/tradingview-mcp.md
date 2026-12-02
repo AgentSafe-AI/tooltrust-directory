@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `1.0.0` |
 | **Vendor** | tradesdontlie |
-| **Stars** | ⭐ 7367 |
+| **Stars** | ⭐ 7375 |
 | **npm Package** | `tradingview-mcp` |
 | **npm Downloads (30d)** | 356 |
 | **Language** | JavaScript |
 | **Source** | [tradingview-mcp](https://github.com/tradesdontlie/tradingview-mcp) |
-| **Scan Date** | 2026-12-01 |
+| **Scan Date** | 2026-12-02 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

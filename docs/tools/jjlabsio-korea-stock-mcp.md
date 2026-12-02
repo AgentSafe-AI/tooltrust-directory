@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `1.4.0` |
 | **Vendor** | jjlabsio |
-| **Stars** | ⭐ 184 |
+| **Stars** | ⭐ 193 |
 | **npm Package** | `korea-stock-mcp` |
 | **npm Downloads (30d)** | 708 |
 | **Language** | TypeScript |
