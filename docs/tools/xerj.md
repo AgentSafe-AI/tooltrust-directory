@@ -8,10 +8,10 @@
 | **Risk Score** | 4 |
 | **Version** | `1.0.0-rc.105` |
 | **Vendor** | xerj-org |
-| **Stars** | ⭐ 23371 |
+| **Stars** | ⭐ 23579 |
 | **Language** | Rust |
 | **Source** | [xerj](https://github.com/xerj-org/xerj) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.30` |
 | **Vendor** | upstash |
-| **Stars** | ⭐ 65791 |
+| **Stars** | ⭐ 65846 |
 | **npm Package** | `@upstash/context7-mcp` |
-| **npm Downloads (30d)** | 5.1M |
+| **npm Downloads (30d)** | 5.2M |
 | **Language** | TypeScript |
 | **Source** | [context7](https://github.com/upstash/context7) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

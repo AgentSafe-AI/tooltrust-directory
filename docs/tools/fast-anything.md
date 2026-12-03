@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `1.5.0` |
+| **Version** | `1.5.1` |
 | **Vendor** | EL4CTEO |
-| **Stars** | ⭐ 5509 |
+| **Stars** | ⭐ 5758 |
 | **Language** | Rust |
 | **Source** | [fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

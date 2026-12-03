@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `2.0.2` |
 | **Vendor** | tuannvm |
-| **Stars** | ⭐ 57 |
+| **Stars** | ⭐ 59 |
 | **Language** | Go |
 | **Source** | [kafka-mcp-server](https://github.com/tuannvm/kafka-mcp-server) |
 | **Scan Date** | 2026-10-15 |

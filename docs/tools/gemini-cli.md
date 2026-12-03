@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.73.0-preview.2` |
 | **Vendor** | google-gemini |
-| **Stars** | ⭐ 109522 |
+| **Stars** | ⭐ 109566 |
 | **npm Package** | `@google/gemini-cli` |
 | **npm Downloads (30d)** | 2.2M |
 | **Language** | TypeScript |
 | **Source** | [gemini-cli](https://github.com/google-gemini/gemini-cli) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

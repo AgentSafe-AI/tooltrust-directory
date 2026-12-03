@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.8.1` |
 | **Vendor** | agentgateway |
-| **Stars** | ⭐ 6603 |
+| **Stars** | ⭐ 6631 |
 | **Language** | Rust |
 | **Source** | [agentgateway](https://github.com/agentgateway/agentgateway) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `2.8.0` |
 | **Vendor** | taylorwilsdon |
-| **Stars** | ⭐ 3614 |
+| **Stars** | ⭐ 3627 |
 | **Language** | Python |
 | **Source** | [google-workspace-mcp](https://github.com/taylorwilsdon/google_workspace_mcp) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.6.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 92451 |
+| **Stars** | ⭐ 92497 |
 | **npm Package** | `@modelcontextprotocol/server-github` |
-| **npm Downloads (30d)** | 475.2k |
+| **npm Downloads (30d)** | 473.2k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-github](https://github.com/modelcontextprotocol/servers/tree/main/src/github) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

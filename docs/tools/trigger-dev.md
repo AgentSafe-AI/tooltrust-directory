@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `4.9.1` |
 | **Vendor** | triggerdotdev |
-| **Stars** | ⭐ 16866 |
+| **Stars** | ⭐ 16870 |
 | **npm Package** | `triggerdotdev` |
 | **Language** | TypeScript |
 | **Source** | [trigger-dev](https://github.com/triggerdotdev/trigger.dev) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

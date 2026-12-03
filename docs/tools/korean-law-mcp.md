@@ -8,7 +8,7 @@
 | **Risk Score** | 4 |
 | **Version** | `4.15.25` |
 | **Vendor** | chrisryugj |
-| **Stars** | ⭐ 2932 |
+| **Stars** | ⭐ 2959 |
 | **npm Package** | `korean-law-mcp` |
 | **npm Downloads (30d)** | 31.7k |
 | **Language** | TypeScript |

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.25.18` |
 | **Vendor** | txn2 |
-| **Stars** | ⭐ 4188 |
+| **Stars** | ⭐ 4189 |
 | **Language** | Go |
 | **Source** | [kubefwd](https://github.com/txn2/kubefwd) |
 | **Scan Date** | 2026-11-22 |

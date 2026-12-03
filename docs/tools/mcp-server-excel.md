@@ -8,11 +8,11 @@
 | **Risk Score** | 4 |
 | **Version** | `2.6.13` |
 | **Vendor** | sbroenne |
-| **Stars** | ⭐ 981 |
+| **Stars** | ⭐ 984 |
 | **npm Package** | `excelmcp` |
 | **Language** | C# |
 | **Source** | [mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) |
-| **Scan Date** | 2026-12-02 |
+| **Scan Date** | 2026-12-03 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
