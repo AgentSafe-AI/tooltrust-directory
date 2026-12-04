@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `0.4.4` |
+| **Version** | `0.4.5` |
 | **Vendor** | wrong-nebula |
-| **Stars** | ⭐ 4876 |
+| **Stars** | ⭐ 6634 |
 | **npm Package** | `forma-3d` |
-| **npm Downloads (30d)** | 736 |
+| **npm Downloads (30d)** | 6.1k |
 | **Language** | Rust |
 | **Source** | [forma](https://github.com/wrong-nebula/forma) |
-| **Scan Date** | 2026-12-03 |
+| **Scan Date** | 2026-12-04 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

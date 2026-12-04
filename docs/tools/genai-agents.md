@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `book-v1.0` |
 | **Vendor** | NirDiamant |
-| **Stars** | ⭐ 25201 |
+| **Stars** | ⭐ 25203 |
 | **Language** | Jupyter Notebook |
 | **Source** | [genai-agents](https://github.com/NirDiamant/GenAI_Agents) |
-| **Scan Date** | 2026-12-03 |
+| **Scan Date** | 2026-12-04 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

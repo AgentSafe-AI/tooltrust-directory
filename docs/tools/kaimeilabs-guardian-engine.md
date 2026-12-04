@@ -9,7 +9,7 @@
 | **Version** | `smithery` |
 | **Vendor** | Smithery |
 | **Source** | [kaimeilabs-guardian-engine](https://smithery.ai/server/kaimeilabs/guardian-engine) |
-| **Scan Date** | 2026-12-03 |
+| **Scan Date** | 2026-12-04 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

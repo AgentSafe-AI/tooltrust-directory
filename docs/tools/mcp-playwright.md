@@ -8,7 +8,7 @@
 | **Risk Score** | 27 |
 | **Version** | `1.0.12` |
 | **Vendor** | executeautomation |
-| **Stars** | ⭐ 5683 |
+| **Stars** | ⭐ 5684 |
 | **npm Package** | `@executeautomation/playwright-mcp-server` |
 | **npm Downloads (30d)** | 63.1k |
 | **Language** | TypeScript |

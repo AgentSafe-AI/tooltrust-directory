@@ -10,10 +10,10 @@
 | **Vendor** | yctimlin |
 | **Stars** | ⭐ 2718 |
 | **npm Package** | `mcp-excalidraw-server` |
-| **npm Downloads (30d)** | 16.5k |
+| **npm Downloads (30d)** | 16.4k |
 | **Language** | TypeScript |
 | **Source** | [mcp-excalidraw](https://github.com/yctimlin/mcp_excalidraw) |
-| **Scan Date** | 2026-12-03 |
+| **Scan Date** | 2026-12-04 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

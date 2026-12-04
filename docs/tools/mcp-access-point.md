@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.3.0` |
 | **Vendor** | sxhxliang |
-| **Stars** | ⭐ 186 |
+| **Stars** | ⭐ 187 |
 | **Language** | Rust |
 | **Source** | [mcp-access-point](https://github.com/sxhxliang/mcp-access-point) |
 | **Scan Date** | 2026-11-01 |

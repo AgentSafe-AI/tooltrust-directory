@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `1.1.0` |
 | **Vendor** | executeautomation |
-| **Stars** | ⭐ 408 |
+| **Stars** | ⭐ 410 |
 | **npm Package** | `@executeautomation/database-server` |
 | **npm Downloads (30d)** | 3.5k |
 | **Language** | TypeScript |

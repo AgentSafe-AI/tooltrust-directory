@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.0.7` |
 | **Vendor** | xinnan-tech |
-| **Stars** | ⭐ 169 |
+| **Stars** | ⭐ 170 |
 | **Language** | Python |
 | **Source** | [mcp-endpoint-server](https://github.com/xinnan-tech/mcp-endpoint-server) |
 | **Scan Date** | 2026-10-15 |

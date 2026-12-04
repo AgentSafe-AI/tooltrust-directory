@@ -1,19 +1,72 @@
 {
-  "tool_id": "malinoto-tracepass-mcp-server",
-  "version": "1.30.5",
-  "grade": "A",
-  "risk_score": 2,
-  "scan_date": "2026-12-03T23:15:09.911524784Z",
-  "scanner": "tooltrust-scanner/v0.3.20",
-  "source_url": "https://github.com/malinoto/tracepass-mcp-server",
   "category": "Developer Tools",
-  "vendor": "malinoto",
-  "stars": 1,
-  "npm_package": "tracepass-mcp-server",
-  "npm_downloads_monthly": 4482,
-  "license": "MIT",
-  "language": "TypeScript",
+  "contributors": 1,
   "description": "Model Context Protocol server for TracePass — the EU Digital Product Passport platform",
+  "embedded_mcp_evidence": [
+    {
+      "kind": "import",
+      "line": 33,
+      "snippet": "\"@modelcontextprotocol/sdk",
+      "file": "src/compliance-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "init",
+      "line": 870,
+      "snippet": "new McpServer(",
+      "file": "src/compliance-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 890,
+      "snippet": ".registerTool(",
+      "file": "src/compliance-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "import",
+      "line": 15,
+      "snippet": "\"@modelcontextprotocol/sdk",
+      "file": "src/server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "init",
+      "line": 57,
+      "snippet": "new McpServer(",
+      "file": "src/server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 121,
+      "snippet": ".registerTool(",
+      "file": "src/server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "import",
+      "line": 24,
+      "snippet": "\"@modelcontextprotocol/sdk",
+      "file": "src/supplier-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "init",
+      "line": 393,
+      "snippet": "new McpServer(",
+      "file": "src/supplier-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 422,
+      "snippet": ".registerTool(",
+      "file": "src/supplier-server.ts",
+      "language": "typescript"
+    }
+  ],
   "findings": [
     {
       "id": "AS-002",
@@ -184,179 +237,22 @@
       "tool_name": "tracepass_access_grants"
     }
   ],
-  "summary": {
-    "critical": 0,
-    "high": 0,
-    "medium": 0,
-    "low": 5,
-    "info": 16
-  },
-  "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
+  "forks": 1,
+  "grade": "A",
   "has_embedded_mcp": true,
-  "embedded_mcp_evidence": [
-    {
-      "kind": "import",
-      "line": 33,
-      "snippet": "\"@modelcontextprotocol/sdk",
-      "file": "src/compliance-server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "init",
-      "line": 870,
-      "snippet": "new McpServer(",
-      "file": "src/compliance-server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "tool_definition",
-      "line": 890,
-      "snippet": ".registerTool(",
-      "file": "src/compliance-server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "import",
-      "line": 15,
-      "snippet": "\"@modelcontextprotocol/sdk",
-      "file": "src/server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "init",
-      "line": 57,
-      "snippet": "new McpServer(",
-      "file": "src/server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "tool_definition",
-      "line": 121,
-      "snippet": ".registerTool(",
-      "file": "src/server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "import",
-      "line": 24,
-      "snippet": "\"@modelcontextprotocol/sdk",
-      "file": "src/supplier-server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "init",
-      "line": 393,
-      "snippet": "new McpServer(",
-      "file": "src/supplier-server.ts",
-      "language": "typescript"
-    },
-    {
-      "kind": "tool_definition",
-      "line": 422,
-      "snippet": ".registerTool(",
-      "file": "src/supplier-server.ts",
-      "language": "typescript"
-    }
-  ],
-  "tool_names": [
-    "tracepass_access_grants",
-    "tracepass_epcis",
-    "tracepass_passport_fields",
-    "tracepass_passport_lifecycle",
-    "tracepass_passport_parties",
-    "tracepass_passports",
-    "tracepass_products",
-    "tracepass_scope",
-    "tracepass_templates"
-  ],
-  "tool_contexts": [
-    {
-      "tool_name": "tracepass_products",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "executes_commands",
-        "uses_network"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_passports",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "writes_files"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_passport_fields",
-      "action": "ALLOW",
-      "grade": "A",
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_passport_parties",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_epcis",
-      "action": "ALLOW",
-      "grade": "A",
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_templates",
-      "action": "ALLOW",
-      "grade": "A",
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_scope",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "destinations": [
-        "hardcoded domain: data.inScope"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_passport_lifecycle",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network",
-        "writes_files"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    },
-    {
-      "tool_name": "tracepass_access_grants",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
-    }
-  ],
+  "language": "TypeScript",
+  "last_commit_at": "2026-12-01T11:46:47Z",
+  "last_release_at": "2026-12-01T11:46:46Z",
+  "latest_release_name": "v1.30.5",
+  "latest_release_tag": "v1.30.5",
+  "latest_release_url": "https://github.com/malinoto/tracepass-mcp-server/releases/tag/v1.30.5",
+  "latest_release_version": "v1.30.5",
+  "license": "MIT",
+  "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
+  "npm_downloads_monthly": 4503,
+  "npm_package": "tracepass-mcp-server",
+  "risk_score": 2,
+  "scan_date": "2026-12-04T12:28:34.790071147Z",
   "scan_history": [
     {
       "scan_date": "2026-07-17T02:06:54Z",
@@ -1173,6 +1069,124 @@
       "grade": "A",
       "risk_score": 2,
       "version": "1.30.5"
+    },
+    {
+      "scan_date": "2026-12-03T23:15:09Z",
+      "grade": "A",
+      "risk_score": 2,
+      "version": "1.30.5"
     }
-  ]
+  ],
+  "scanner": "tooltrust-scanner/v0.3.20",
+  "source_url": "https://github.com/malinoto/tracepass-mcp-server",
+  "stars": 1,
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 5,
+    "info": 16
+  },
+  "tool_contexts": [
+    {
+      "tool_name": "tracepass_products",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "executes_commands",
+        "uses_network"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_passports",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "writes_files"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_passport_fields",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_passport_parties",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_epcis",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_templates",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_scope",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: data.inScope"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_passport_lifecycle",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network",
+        "writes_files"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "tracepass_access_grants",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    }
+  ],
+  "tool_id": "malinoto-tracepass-mcp-server",
+  "tool_names": [
+    "tracepass_access_grants",
+    "tracepass_epcis",
+    "tracepass_passport_fields",
+    "tracepass_passport_lifecycle",
+    "tracepass_passport_parties",
+    "tracepass_passports",
+    "tracepass_products",
+    "tracepass_scope",
+    "tracepass_templates"
+  ],
+  "vendor": "malinoto",
+  "version": "1.30.5"
 }

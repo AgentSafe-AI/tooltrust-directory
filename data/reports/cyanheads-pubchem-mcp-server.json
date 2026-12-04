@@ -3,14 +3,14 @@
   "version": "1.0.2",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-03T23:13:58.035288058Z",
+  "scan_date": "2026-12-04T12:27:13.364033987Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/cyanheads/pubchem-mcp-server",
   "category": "Developer Tools",
   "vendor": "cyanheads",
   "stars": 13,
   "npm_package": "@cyanheads/pubchem-mcp-server",
-  "npm_downloads_monthly": 3371,
+  "npm_downloads_monthly": 3360,
   "license": "Apache-2.0",
   "language": "TypeScript",
   "description": "Search the PubChem chemical database for compounds, properties, safety data, bioactivity, cross-references, and entity summaries via MCP. STDIO or Streamable HTTP.",
@@ -144,6 +144,22 @@
       "tool_name": "pubchem_get_bioactivity"
     },
     {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: HTTP requests",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "pubchem_get_compound_interactions"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
+      "tool_name": "pubchem_get_compound_interactions"
+    },
+    {
       "id": "AS-014",
       "severity": "Info",
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
@@ -188,8 +204,8 @@
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 5,
-    "info": 16
+    "low": 6,
+    "info": 17
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "has_embedded_mcp": true,
@@ -294,6 +310,9 @@
       "tool_name": "pubchem_get_compound_interactions",
       "action": "ALLOW",
       "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
     },
@@ -1047,6 +1066,12 @@
     },
     {
       "scan_date": "2026-12-02T19:34:33Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "1.0.2"
+    },
+    {
+      "scan_date": "2026-12-03T23:13:58Z",
       "grade": "A",
       "risk_score": 4,
       "version": "1.0.2"

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `4.2.1` |
 | **Vendor** | ravitemer |
-| **Stars** | ⭐ 526 |
+| **Stars** | ⭐ 528 |
 | **npm Package** | `mcp-hub` |
 | **npm Downloads (30d)** | 1.6k |
 | **Language** | JavaScript |

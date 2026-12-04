@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `1.14.0` |
 | **Vendor** | withcoral |
-| **Stars** | ⭐ 5036 |
+| **Stars** | ⭐ 5037 |
 | **Language** | Rust |
 | **Source** | [coral](https://github.com/withcoral/coral) |
-| **Scan Date** | 2026-12-03 |
+| **Scan Date** | 2026-12-04 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
