@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.4.0` |
 | **Vendor** | 1jehuang |
-| **Stars** | ⭐ 22298 |
+| **Stars** | ⭐ 22309 |
 | **Language** | Rust |
 | **Source** | [jcode](https://github.com/1jehuang/jcode) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

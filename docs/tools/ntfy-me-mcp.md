@@ -10,10 +10,9 @@
 | **Vendor** | gitmotion |
 | **Stars** | ⭐ 78 |
 | **npm Package** | `ntfy-me-mcp` |
-| **npm Downloads (30d)** | 863 |
 | **Language** | TypeScript |
 | **Source** | [ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

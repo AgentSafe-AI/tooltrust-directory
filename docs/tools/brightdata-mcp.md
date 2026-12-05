@@ -13,7 +13,7 @@
 | **npm Downloads (30d)** | 73.1k |
 | **Language** | JavaScript |
 | **Source** | [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

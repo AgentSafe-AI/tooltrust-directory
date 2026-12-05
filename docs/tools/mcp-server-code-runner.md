@@ -8,7 +8,7 @@
 | **Risk Score** | 25 |
 | **Version** | `0.1.8` |
 | **Vendor** | formulahendry |
-| **Stars** | ⭐ 241 |
+| **Stars** | ⭐ 240 |
 | **npm Package** | `mcp-server-code-runner` |
 | **npm Downloads (30d)** | 3.5k |
 | **Language** | TypeScript |

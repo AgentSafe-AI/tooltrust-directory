@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.2.4` |
 | **Vendor** | yokingma |
-| **Stars** | ⭐ 149 |
+| **Stars** | ⭐ 150 |
 | **npm Package** | `one-search-mcp` |
 | **npm Downloads (30d)** | 1.2k |
 | **Language** | TypeScript |
 | **Source** | [one-search-mcp](https://github.com/yokingma/one-search-mcp) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

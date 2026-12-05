@@ -1,112 +1,112 @@
 # ToolTrust — Full Directory
 
-All 1920 audited tools. [← Back to README](../README.md#-security-registry)
+All 1922 audited tools. [← Back to README](../README.md#-security-registry)
 
 | Tool | Version | Popularity | Grade | Key Findings | Scanned |
 |------|---------|:-----:|:-----:|:-------------|:-------:|
-| [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `2.4.0` | 390.8M/mo | **[A](tools/typescript-sdk.md)** | `AS-014` | Dec 4 |
-| [ext-apps](https://github.com/modelcontextprotocol/ext-apps) | `2.1.0` | 48.5M/mo | **[A](tools/ext-apps.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 4 |
-| [playwright-mcp](https://github.com/microsoft/playwright-mcp) | `0.0.86` | 45.5M/mo | **[C](tools/playwright-mcp.md)** | `AS-014` ×25, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 4 |
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `chrome-dev…` | 11.0M/mo | **[C](tools/chrome-devtools-mcp.md)** | `AS-014` ×33, 🔑 `AS-002` ×16, ⚡ `AS-011` ×5, ⚡ `AS-006` | Dec 4 |
+| [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `2.4.0` | 392.7M/mo | **[A](tools/typescript-sdk.md)** | `AS-014` | Dec 5 |
+| [ext-apps](https://github.com/modelcontextprotocol/ext-apps) | `2.1.0` | 48.5M/mo | **[A](tools/ext-apps.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 5 |
+| [playwright-mcp](https://github.com/microsoft/playwright-mcp) | `0.0.86` | 45.5M/mo | **[C](tools/playwright-mcp.md)** | `AS-014` ×25, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 5 |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `chrome-dev…` | 11.0M/mo | **[C](tools/chrome-devtools-mcp.md)** | `AS-014` ×33, 🔑 `AS-002` ×16, ⚡ `AS-011` ×5, ⚡ `AS-006` | Dec 5 |
 | [cloudflare-containers](https://github.com/cloudflare/containers) | `0.3.2` | 6.6M/mo | **[A](tools/cloudflare-containers.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011`, `AS-014` ×7 | Oct 15 |
-| [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | `2.6.0` | 5.5M/mo | **[A](tools/mcp-server-filesystem.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
-| [context7](https://github.com/upstash/context7) | `1.0.30` | 5.2M/mo | **[A](tools/context7.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [upstash-context7-mcp](https://github.com/upstash/context7) | `1.0.30` | 5.2M/mo | **[A](tools/upstash-context7-mcp.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [desktopcommandermcp](https://github.com/wonderwhy-er/DesktopCommanderMCP) | `0.3.5` | 5.1M/mo | **[B](tools/desktopcommandermcp.md)** | 🔑 `AS-002` ×19, `AS-014` ×25, ⚡ `AS-011` ×8, 📐 `AS-003` | Dec 4 |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | `0.73.0-pre…` | 2.2M/mo | **[A](tools/gemini-cli.md)** | `AS-014` ×56, 🔑 `AS-002` ×23, ⚡ `AS-011` ×11 | Dec 4 |
-| [editor](https://github.com/pascalorg/editor) | `1.0.3` | 1.9M/mo | **[A](tools/editor.md)** | `AS-014` ×49, 🔑 `AS-002` ×13, ⚡ `AS-011` | Dec 4 |
+| [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | `2.6.0` | 5.5M/mo | **[A](tools/mcp-server-filesystem.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
+| [context7](https://github.com/upstash/context7) | `1.0.30` | 5.2M/mo | **[A](tools/context7.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [upstash-context7-mcp](https://github.com/upstash/context7) | `1.0.30` | 5.2M/mo | **[A](tools/upstash-context7-mcp.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [desktopcommandermcp](https://github.com/wonderwhy-er/DesktopCommanderMCP) | `0.3.5` | 5.1M/mo | **[B](tools/desktopcommandermcp.md)** | 🔑 `AS-002` ×19, `AS-014` ×25, ⚡ `AS-011` ×8, 📐 `AS-003` | Dec 5 |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | `0.73.0-pre…` | 2.2M/mo | **[A](tools/gemini-cli.md)** | `AS-014` ×56, 🔑 `AS-002` ×23, ⚡ `AS-011` ×11 | Dec 5 |
+| [editor](https://github.com/pascalorg/editor) | `1.0.3` | 1.9M/mo | **[A](tools/editor.md)** | `AS-014` ×49, 🔑 `AS-002` ×13, ⚡ `AS-011` | Dec 5 |
 | [agent-device](https://github.com/callstack/agent-device) | `0.21.35` | 1.3M/mo | **[A](tools/agent-device.md)** | `AS-014` | Nov 1 |
-| [notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | `2.5.2` | 1.3M/mo | **[A](tools/notion-mcp-server.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×24, `AS-014` ×24 | Dec 4 |
+| [notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | `2.5.2` | 1.3M/mo | **[A](tools/notion-mcp-server.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×24, `AS-014` ×24 | Dec 5 |
 | [mcporter](https://github.com/openclaw/mcporter) | `0.12.4` | 1.2M/mo | **[I](tools/mcporter.md)** | `AS-018` | Aug 3 |
 | [rea](https://github.com/morluto/rea) | `rea-agents…` | 1.2M/mo | **[A](tools/rea.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×6, `AS-014` ×11 | Nov 1 |
-| [mcp-server-sequential-thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) | `2.6.0` | 964.4k/mo | **[A](tools/mcp-server-sequential-thinking.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
-| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) | `3.1.2` | 852.1k/mo | **[A](tools/gitlab-mcp.md)** | `AS-014` ×54, 🔑 `AS-002` ×29, ⚡ `AS-011` ×15 | Dec 4 |
-| [qwen-code](https://github.com/QwenLM/qwen-code) | `weaken-too…` | 766.2k/mo | **[A](tools/qwen-code.md)** | `AS-014` ×30, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
-| [figma-context-mcp](https://github.com/GLips/Figma-Context-MCP) | `0.13.2` | 626.2k/mo | **[I](tools/figma-context-mcp.md)** | `AS-018` | Dec 4 |
+| [mcp-server-sequential-thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) | `2.6.0` | 964.4k/mo | **[A](tools/mcp-server-sequential-thinking.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
+| [gitlab-mcp](https://github.com/zereight/gitlab-mcp) | `3.1.2` | 852.1k/mo | **[A](tools/gitlab-mcp.md)** | `AS-014` ×54, 🔑 `AS-002` ×29, ⚡ `AS-011` ×15 | Dec 5 |
+| [qwen-code](https://github.com/QwenLM/qwen-code) | `weaken-too…` | 766.2k/mo | **[A](tools/qwen-code.md)** | `AS-014` ×30, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
+| [figma-context-mcp](https://github.com/GLips/Figma-Context-MCP) | `0.13.2` | 626.2k/mo | **[I](tools/figma-context-mcp.md)** | `AS-018` | Dec 5 |
 | [mcpb](https://github.com/modelcontextprotocol/mcpb) | `2.1.2` | 588.5k/mo | **[C](tools/mcpb.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×10, ⚡ `AS-006` | Oct 15 |
 | [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | `3.24.1` | 517.0k/mo | **[A](tools/firecrawl-mcp-server.md)** | 🔑 `AS-002` ×32, `AS-014` ×26, ⚡ `AS-011` ×24, 🗝️ `AS-010` | Nov 3 |
 | [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) | `2.9.0` | 500.2k/mo | **[A](tools/azure-devops-mcp.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
-| [mcp-server-github](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | `2.6.0` | 471.8k/mo | **[A](tools/mcp-server-github.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
-| [ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | `0.196.1` | 407.6k/mo | **[A](tools/ms-365-mcp-server.md)** | `AS-014` ×203, 🔑 `AS-002` ×240, ⚡ `AS-011` ×196, 🗝️ `AS-010` ×52 | Dec 4 |
+| [mcp-server-github](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | `2.6.0` | 471.8k/mo | **[A](tools/mcp-server-github.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
+| [ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | `0.196.1` | 407.6k/mo | **[A](tools/ms-365-mcp-server.md)** | `AS-014` ×203, 🔑 `AS-002` ×240, ⚡ `AS-011` ×196, 🗝️ `AS-010` ×52 | Dec 5 |
 | [repomix](https://github.com/yamadashy/repomix) | `1.18.1` | 401.3k/mo | **[I](tools/repomix.md)** | `AS-018` | Nov 7 |
-| [kordoc](https://github.com/chrisryugj/kordoc) | `4.25.41` | 385.1k/mo | **[I](tools/kordoc.md)** | `AS-018` | Dec 4 |
-| [omniroute](https://github.com/cheaper-inference/OmniRoute) | `3.8.54` | 324.3k/mo | **[I](tools/omniroute.md)** | `AS-018` | Dec 4 |
+| [kordoc](https://github.com/chrisryugj/kordoc) | `4.25.41` | 385.1k/mo | **[I](tools/kordoc.md)** | `AS-018` | Dec 5 |
+| [omniroute](https://github.com/cheaper-inference/OmniRoute) | `3.8.54` | 324.3k/mo | **[I](tools/omniroute.md)** | `AS-018` | Dec 5 |
 | [n8n-nodes-mcp](https://github.com/nerding-io/n8n-nodes-mcp) | `0.1.37` | 310.1k/mo | **[A](tools/n8n-nodes-mcp.md)** | `AS-014` ×27, 🔑 `AS-002` ×21, ⚡ `AS-011` ×9, 🗝️ `AS-010` | Nov 1 |
 | [xcodebuildmcp](https://github.com/getsentry/XcodeBuildMCP) | `2.7.0` | 271.1k/mo | **[A](tools/xcodebuildmcp.md)** | `AS-014` ×71, 🔑 `AS-002` ×31, ⚡ `AS-011` ×3 | Oct 15 |
 | [cameroncooke-xcodebuildmcp](https://github.com/getsentry/XcodeBuildMCP) | `2.3.2` | 271.1k/mo | **[A](tools/cameroncooke-xcodebuildmcp.md)** | `AS-014` ×71, 🔑 `AS-002` ×31, ⚡ `AS-011` ×3 | Oct 15 |
-| [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | `1.0.21` | 252.4k/mo | **[A](tools/mobile-mcp.md)** | `AS-014` ×36, 🔑 `AS-002` ×15, ⚡ `AS-011` ×7 | Dec 4 |
-| [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | `2.106.0` | 219.0k/mo | **[A](tools/n8n-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×8, ⚡ `AS-011` ×4 | Dec 4 |
+| [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | `1.0.21` | 252.4k/mo | **[A](tools/mobile-mcp.md)** | `AS-014` ×36, 🔑 `AS-002` ×15, ⚡ `AS-011` ×7 | Dec 5 |
+| [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | `2.106.0` | 219.0k/mo | **[A](tools/n8n-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×8, ⚡ `AS-011` ×4 | Dec 5 |
 | [mcp-framework](https://github.com/QuantGeekDev/mcp-framework) | `mcp-framew…` | 201.9k/mo | **[B](tools/mcp-framework.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×9, `AS-014` ×10, 📐 `AS-003` ×2 | Nov 1 |
-| [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) | `2.2.0` | 185.7k/mo | **[I](tools/brave-search-mcp-server.md)** | `AS-018` | Dec 4 |
-| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | `3.5.1` | 180.1k/mo | **[A](tools/exa-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
-| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | `0.23.3` | 165.9k/mo | **[C](tools/apify-mcp-server.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×7, `AS-014` ×16, ⚡ `AS-006` ×2 | Dec 4 |
+| [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) | `2.2.0` | 185.7k/mo | **[I](tools/brave-search-mcp-server.md)** | `AS-018` | Dec 5 |
+| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | `3.5.1` | 180.1k/mo | **[A](tools/exa-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
+| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | `0.23.3` | 165.9k/mo | **[C](tools/apify-mcp-server.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×7, `AS-014` ×16, ⚡ `AS-006` ×2 | Dec 5 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | `4.0.23` | 157.7k | **[A](tools/cc-switch.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×8, `AS-014` ×14 | Nov 1 |
 | [chrisdoc-hevy-mcp](https://github.com/chrisdoc/hevy-mcp) | `1.23.3` | 157.0k/mo | **[A](tools/chrisdoc-hevy-mcp.md)** | `AS-014` ×24, 🔑 `AS-002` ×13, ⚡ `AS-011` ×4 | Oct 15 |
 | [tacticlaunch-mcp-linear](https://github.com/tacticlaunch/mcp-linear) | `1.1.2` | 145.8k/mo | **[A](tools/tacticlaunch-mcp-linear.md)** | `AS-014` ×42, 🔑 `AS-002` ×14, ⚡ `AS-011` ×8 | Oct 15 |
-| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) | `0.9.10` | 140.7k/mo | **[A](tools/mcp-server-chart.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | `4.2.4` | 122.4k/mo | **[A](tools/mcp-server-kubernetes.md)** | `AS-014` ×22, 🔑 `AS-002` ×6, ⚡ `AS-011` ×3 | Dec 4 |
+| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) | `0.9.10` | 140.7k/mo | **[A](tools/mcp-server-chart.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | `4.2.4` | 122.4k/mo | **[A](tools/mcp-server-kubernetes.md)** | `AS-014` ×22, 🔑 `AS-002` ×6, ⚡ `AS-011` ×3 | Dec 5 |
 | [browser-use](https://github.com/browser-use/browser-use) | `0.13.14` | 122.2k | **[A](tools/browser-use.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×11 | Nov 9 |
-| [browsermcp](https://github.com/browsermcp/mcp) | `2.1.0` | 120.5k/mo | **[C](tools/browsermcp.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 4 |
-| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) | `2.5.1` | 120.3k/mo | **[C](tools/figma-console-mcp.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×6, `AS-014` ×30, ⚡ `AS-006` | Dec 4 |
-| [ghost-mcp](https://github.com/MFYDev/ghost-mcp) | `0.2.0` | 120.1k/mo | **[I](tools/ghost-mcp.md)** | `AS-018` | Dec 4 |
+| [browsermcp](https://github.com/browsermcp/mcp) | `2.1.0` | 120.5k/mo | **[C](tools/browsermcp.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 5 |
+| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) | `2.5.1` | 120.3k/mo | **[C](tools/figma-console-mcp.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×6, `AS-014` ×30, ⚡ `AS-006` | Dec 5 |
+| [ghost-mcp](https://github.com/MFYDev/ghost-mcp) | `0.2.0` | 120.1k/mo | **[I](tools/ghost-mcp.md)** | `AS-018` | Dec 5 |
 | [tableau-mcp](https://github.com/tableau/tableau-mcp) | `6.5.3` | 118.8k/mo | **[I](tools/tableau-mcp.md)** | `AS-018` | Nov 20 |
 | [magic-mcp](https://github.com/21st-dev/magic-mcp) | `0.2.3` | 117.5k/mo | **[A](tools/magic-mcp.md)** | `AS-014` ×43, 🔑 `AS-002` ×42, ⚡ `AS-011` ×36, ⚡ `AS-006` | Oct 4 |
 | [circleci-public-mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.15.1` | 115.2k/mo | **[B](tools/circleci-public-mcp-server-circleci.md)** | `AS-012`, `AS-014` ×22, 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, 📐 `AS-003` ×2 | Oct 15 |
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | `1.6.0` | 114.8k | **[A](tools/agent-reach.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×9 | Nov 1 |
-| [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | `2.6.0` | 114.0k/mo | **[A](tools/mcp-server-brave-search.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
+| [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | `2.6.0` | 114.0k/mo | **[A](tools/mcp-server-brave-search.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
 | [scrapling](https://github.com/D4Vinci/Scrapling) | `0.4.12` | 99.4k | **[I](tools/scrapling.md)** | `AS-018` | Aug 9 |
 | [tavily-ai-tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.19` | 96.5k/mo | **[A](tools/tavily-ai-tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Oct 15 |
-| [mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.20.0` | 94.9k/mo | **[B](tools/mcp-server-circleci.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×13, `AS-014` ×13, 📐 `AS-003` ×2 | Dec 4 |
+| [mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.20.0` | 94.9k/mo | **[B](tools/mcp-server-circleci.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×13, `AS-014` ×13, 📐 `AS-003` ×2 | Dec 5 |
 | [context-mode](https://github.com/mksglu/context-mode) | `2.0.0-next…` | 92.6k/mo | **[A](tools/context-mode.md)** | 🔑 `AS-002` ×7, `AS-014` ×7, ⚡ `AS-011` | Nov 1 |
-| [mcp-server-time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) | `2.6.0` | 92.5k | **[A](tools/mcp-server-time.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
-| [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.23` | 92.4k/mo | **[A](tools/tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 4 |
+| [mcp-server-time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) | `2.6.0` | 92.5k | **[A](tools/mcp-server-time.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
+| [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.23` | 92.4k/mo | **[A](tools/tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 5 |
 | [servers](https://github.com/modelcontextprotocol/servers) | `typescript…` | 91.9k | **[A](tools/servers.md)** | 🔑 `AS-002` ×12, `AS-014` ×12 | Oct 15 |
-| [worldmonitor](https://github.com/koala73/worldmonitor) | `2.11.9` | 91.5k | **[B](tools/worldmonitor.md)** | `AS-014` ×100, 🔑 `AS-002` ×60, ⚡ `AS-011` ×52, 📐 `AS-003` | Dec 4 |
+| [worldmonitor](https://github.com/koala73/worldmonitor) | `2.11.9` | 91.5k | **[B](tools/worldmonitor.md)** | `AS-014` ×100, 🔑 `AS-002` ×60, ⚡ `AS-011` ×52, 📐 `AS-003` | Dec 5 |
 | [trail-code](https://github.com/trailhq/Trail-Code) | `0.21.1` | 91.2k/mo | **[A](tools/trail-code.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Nov 1 |
-| [netdata](https://github.com/netdata/netdata) | `2.13.0` | 81.8k | **[I](tools/netdata.md)** | `AS-018` | Dec 4 |
-| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | `2026.11.6` | 81.6k | **[A](tools/ai-engineering-from-scratch.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [headroom](https://github.com/headroomlabs-ai/headroom) | `0.45.0` | 81.5k | **[A](tools/headroom.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
-| [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) | `4.12.0` | 73.1k/mo | **[A](tools/brightdata-mcp.md)** | 🔑 `AS-002` ×27, ⚡ `AS-011` ×27, `AS-014` ×31 | Dec 4 |
+| [netdata](https://github.com/netdata/netdata) | `2.13.0` | 81.8k | **[I](tools/netdata.md)** | `AS-018` | Dec 5 |
+| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | `2026.11.6` | 81.7k | **[A](tools/ai-engineering-from-scratch.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [headroom](https://github.com/headroomlabs-ai/headroom) | `0.45.0` | 81.5k | **[A](tools/headroom.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
+| [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) | `4.12.0` | 73.1k/mo | **[A](tools/brightdata-mcp.md)** | 🔑 `AS-002` ×27, ⚡ `AS-011` ×27, `AS-014` ×31 | Dec 5 |
 | [trendradar](https://github.com/sansan0/TrendRadar) | `6.5.0` | 63.9k | **[I](tools/trendradar.md)** | ✅ None | Mar 18 |
 | [xero-mcp-server](https://github.com/XeroAPI/xero-mcp-server) | `0.0.16` | 63.3k/mo | **[A](tools/xero-mcp-server.md)** | 🔑 `AS-002` ×16, `AS-014` ×40 | Oct 15 |
-| [mcp-playwright](https://github.com/executeautomation/mcp-playwright) | `1.0.12` | 63.1k/mo | **[C](tools/mcp-playwright.md)** | `AS-014` ×33, 🔑 `AS-002` ×14, ⚡ `AS-006`, ⚡ `AS-011` ×9, 🗝️ `AS-010` ×5 | Dec 2 |
-| [mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) | `2.12.0` | 61.1k/mo | **[A](tools/mcp-searxng.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 4 |
-| [ai-agent-book](https://github.com/bojieli/ai-agent-book) | `3.1` | 60.8k | **[A](tools/ai-agent-book.md)** | `AS-014` | Dec 4 |
-| [mempalace](https://github.com/MemPalace/mempalace) | `3.11.0` | 60.6k | **[A](tools/mempalace.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
+| [mcp-playwright](https://github.com/executeautomation/mcp-playwright) | `1.0.12` | 61.9k/mo | **[C](tools/mcp-playwright.md)** | `AS-014` ×33, 🔑 `AS-002` ×14, ⚡ `AS-006`, ⚡ `AS-011` ×9, 🗝️ `AS-010` ×5 | Dec 5 |
+| [mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) | `2.12.0` | 61.1k/mo | **[A](tools/mcp-searxng.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 5 |
+| [mempalace](https://github.com/MemPalace/mempalace) | `3.11.0` | 60.8k | **[A](tools/mempalace.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
+| [ai-agent-book](https://github.com/bojieli/ai-agent-book) | `3.1` | 60.8k | **[A](tools/ai-agent-book.md)** | `AS-014` | Dec 5 |
 | [modelcontextprotocol](https://github.com/perplexityai/modelcontextprotocol) | `1.4.0` | 60.6k/mo | **[I](tools/modelcontextprotocol.md)** | `AS-018` | Oct 29 |
-| [ruflo](https://github.com/ruvnet/ruflo) | `3.82.0` | 59.0k/mo | **[I](tools/ruflo.md)** | `AS-018` | Dec 4 |
+| [ruflo](https://github.com/ruvnet/ruflo) | `3.82.1` | 59.2k/mo | **[I](tools/ruflo.md)** | `AS-018` | Dec 5 |
 | [ecc](https://github.com/affaan-m/ECC) | `2.2.3` | 58.2k/mo | **[A](tools/ecc.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×19 | Nov 1 |
-| [goose](https://github.com/aaif-goose/goose) | `2.0.0-rc-0…` | 57.3k | **[I](tools/goose.md)** | `AS-018` | Dec 4 |
+| [goose](https://github.com/aaif-goose/goose) | `2.0.0-rc-0…` | 57.3k | **[I](tools/goose.md)** | `AS-018` | Dec 5 |
 | [claude-task-master](https://github.com/eyaltoledano/claude-task-master) | `0.20.0` | 55.4k/mo | **[A](tools/claude-task-master.md)** | 🔑 `AS-002` ×23, `AS-014` ×57, ⚡ `AS-011` ×8, 🗝️ `AS-010` | Nov 1 |
-| [mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) | `3.1.4` | 55.2k/mo | **[I](tools/mcp-server-typescript.md)** | `AS-018` | Dec 4 |
+| [mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) | `3.1.4` | 55.2k/mo | **[I](tools/mcp-server-typescript.md)** | `AS-018` | Dec 5 |
 | [mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | `2.0.9` | 55.0k/mo | **[A](tools/mcp-server-mysql.md)** | 🔑 `AS-002` ×4, `AS-014` ×4, ⚡ `AS-011` | Nov 1 |
-| [localai](https://github.com/mudler/LocalAI) | `5.1.1` | 50.7k | **[I](tools/localai.md)** | `AS-018` | Dec 4 |
+| [localai](https://github.com/mudler/LocalAI) | `5.1.1` | 50.7k | **[I](tools/localai.md)** | `AS-018` | Dec 5 |
 | [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | `0.12.1` | 49.3k | **[A](tools/codebase-memory-mcp.md)** | `AS-014` ×9, 🔑 `AS-002` ×6, ⚡ `AS-011` ×2 | Nov 1 |
-| [librechat](https://github.com/LibreChat-AI/LibreChat) | `0.8.9` | 47.8k | **[I](tools/librechat.md)** | `AS-018` | Dec 4 |
+| [librechat](https://github.com/LibreChat-AI/LibreChat) | `0.8.9` | 47.8k | **[I](tools/librechat.md)** | `AS-018` | Dec 5 |
 | [runpod-runpod-mcp-ts](https://github.com/runpod/runpod-mcp) | `1.1.0` | 46.9k/mo | **[A](tools/runpod-runpod-mcp-ts.md)** | `AS-014` ×26, 🔑 `AS-002` ×17, ⚡ `AS-011` ×3, 🗝️ `AS-010` | Oct 15 |
 | [backlog-mcp-server](https://github.com/nulab/backlog-mcp-server) | `v0.3.1` | 45.2k/mo | **[I](tools/backlog-mcp-server.md)** | `AS-018` | Oct 15 |
-| [kong](https://github.com/Kong/kong) | `3.9.5` | 44.4k | **[A](tools/kong.md)** | `AS-014` | Dec 4 |
-| [openhuman](https://github.com/tinyhumansai/openhuman) | `0.64.15` | 43.0k | **[I](tools/openhuman.md)** | `AS-018` | Dec 4 |
+| [kong](https://github.com/Kong/kong) | `3.9.5` | 44.4k | **[A](tools/kong.md)** | `AS-014` | Dec 5 |
+| [openhuman](https://github.com/tinyhumansai/openhuman) | `0.64.15` | 43.0k | **[I](tools/openhuman.md)** | `AS-018` | Dec 5 |
 | [railway-mcp-server](https://github.com/railwayapp/railway-mcp-server) | `0.1.11` | 40.8k/mo | **[B](tools/railway-mcp-server.md)** | `AS-012`, `AS-014` ×7, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [aas-ee-open-websearch](https://github.com/Aas-ee/open-webSearch) | `2.1.11` | 40.1k/mo | **[A](tools/aas-ee-open-websearch.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×6 | Oct 15 |
-| [mindshub](https://github.com/mindsdb/mindshub) | `26.1.0` | 39.9k | **[I](tools/mindshub.md)** | `AS-018` | Dec 4 |
 | [minds](https://github.com/mindsdb/minds) | `26.1.0` | 39.9k | **[B](tools/minds.md)** | `AS-014` ×31, 🔑 `AS-002` ×17, ⚡ `AS-011` ×8, 📐 `AS-003` | Oct 15 |
-| [pdfmathtranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | `1.9.11` | 38.9k | **[I](tools/pdfmathtranslate.md)** | `AS-018` | Dec 4 |
+| [mindshub](https://github.com/mindsdb/mindshub) | `26.1.0` | 39.9k | **[I](tools/mindshub.md)** | `AS-018` | Dec 5 |
+| [pdfmathtranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) | `1.9.11` | 38.9k | **[I](tools/pdfmathtranslate.md)** | `AS-018` | Dec 5 |
 | [vibe-trading](https://github.com/HKUDS/Vibe-Trading) | `0.1.18` | 38.8k | **[A](tools/vibe-trading.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
-| [qwenpaw](https://github.com/agentscope-ai/QwenPaw) | `2.3.1-beta.2` | 38.5k | **[I](tools/qwenpaw.md)** | `AS-018` | Dec 4 |
-| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | `5.7.14` | 38.2k/mo | **[I](tools/davinci-resolve-mcp.md)** | `AS-018` | Dec 4 |
-| [blender-mcp](https://github.com/ahujasid/mcp-for-blender) | `sha-7684c6…` | 37.2k | **[I](tools/blender-mcp.md)** | `AS-018` | Dec 4 |
+| [qwenpaw](https://github.com/agentscope-ai/QwenPaw) | `2.3.1-beta.2` | 38.5k | **[I](tools/qwenpaw.md)** | `AS-018` | Dec 5 |
+| [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | `5.7.16` | 38.2k/mo | **[I](tools/davinci-resolve-mcp.md)** | `AS-018` | Dec 5 |
+| [blender-mcp](https://github.com/ahujasid/mcp-for-blender) | `sha-7684c6…` | 37.3k | **[I](tools/blender-mcp.md)** | `AS-018` | Dec 5 |
 | [anthropic-cybersecurity-skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills) | `1.3.0` | 36.8k | **[C](tools/anthropic-cybersecurity-skills.md)** | 🔑 `AS-002` ×11, `AS-014` ×16, ⚡ `AS-011` ×7, ⚡ `AS-006` | Nov 1 |
-| [shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) | `3.0.0` | 36.5k/mo | **[A](tools/shadcn-ui-mcp-server.md)** | `AS-014` ×10, 🔑 `AS-002` | Dec 4 |
-| [github-mcp-server](https://github.com/github/github-mcp-server) | `2.3.0` | 35.0k | **[B](tools/github-mcp-server.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×36, `AS-014` ×86, 📐 `AS-003`, 🗝️ `AS-010` | Dec 4 |
+| [shadcn-ui-mcp-server](https://github.com/Jpisnice/shadcn-ui-mcp-server) | `3.0.0` | 36.5k/mo | **[A](tools/shadcn-ui-mcp-server.md)** | `AS-014` ×10, 🔑 `AS-002` | Dec 5 |
+| [github-mcp-server](https://github.com/github/github-mcp-server) | `2.3.0` | 35.0k | **[B](tools/github-mcp-server.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×36, `AS-014` ×86, 📐 `AS-003`, 🗝️ `AS-010` | Dec 5 |
 | [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | `2.5.2` | 33.8k | **[A](tools/xiaozhi-esp32.md)** | 🔑 `AS-002`, 🗝️ `AS-010` ×5, `AS-014` ×5 | Nov 1 |
 | [thirdstrandstudio-mcp-figma](https://github.com/thirdstrandstudio/mcp-figma) | `0.7.0` | 33.0k/mo | **[A](tools/thirdstrandstudio-mcp-figma.md)** | `AS-014` ×31, 🔑 `AS-002` ×24, ⚡ `AS-011` ×5 | Oct 15 |
 | [code-review-graph](https://github.com/tirth8205/code-review-graph) | `scode-v0.2.1` | 33.0k | **[A](tools/code-review-graph.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×8 | Nov 1 |
-| [atuin](https://github.com/atuinsh/atuin) | `weekly` | 32.9k | **[I](tools/atuin.md)** | `AS-018` | Dec 4 |
+| [atuin](https://github.com/atuinsh/atuin) | `weekly` | 32.9k | **[I](tools/atuin.md)** | `AS-018` | Dec 5 |
 | [aihawk](https://github.com/feder-cr/AIHawk) | `0.69.1` | 32.6k | **[A](tools/aihawk.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×17, ⚡ `AS-006` | Oct 15 |
 | [dive](https://github.com/OpenAgentPlatform/Dive) | `0.14.2` | 32.5k/mo | **[B](tools/dive.md)** | `AS-012`, 🔑 `AS-002` ×14, `AS-014` ×18, ⚡ `AS-011` ×3 | Oct 15 |
 | [neo](https://github.com/neomjs/neo) | `11.19.1` | 32.2k/mo | **[A](tools/neo.md)** | `AS-014` ×8 | Oct 16 |
-| [bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp) | `1.1.108` | 31.9k/mo | **[C](tools/bambu-printer-mcp.md)** | 🔑 `AS-002` ×79, 🗝️ `AS-010` ×34, ⚡ `AS-011` ×41, `AS-014` ×74, 📐 `AS-003` ×6, ⚡ `AS-006`, 🛡️ `AS-001` | Dec 4 |
+| [bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp) | `1.1.108` | 31.9k/mo | **[C](tools/bambu-printer-mcp.md)** | 🔑 `AS-002` ×79, 🗝️ `AS-010` ×34, ⚡ `AS-011` ×41, `AS-014` ×74, 📐 `AS-003` ×6, ⚡ `AS-006`, 🛡️ `AS-001` | Dec 5 |
 | [mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) | `0.3.0` | 31.9k/mo | **[B](tools/mcp-server-gsc.md)** | `AS-012`, `AS-014` ×19, 🔑 `AS-002` ×6, ⚡ `AS-011` ×3 | Nov 24 |
 | [mcp-openapi-server](https://github.com/ivo-toby/mcp-openapi-server) | `1.14.0` | 31.8k/mo | **[A](tools/mcp-openapi-server.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×8 | Oct 15 |
 | [korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) | `4.15.25` | 31.7k/mo | **[A](tools/korean-law-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×10 | Nov 25 |
@@ -114,180 +114,179 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [serena](https://github.com/oraios/serena) | `0.1.4` | 31.2k | **[I](tools/serena.md)** | ✅ None | Mar 18 |
 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | `3.7.0` | 31.0k | **[A](tools/gpt-researcher.md)** | `AS-014` | Nov 1 |
 | [mcp-server-azure-devops](https://github.com/Tiberriver256/mcp-server-azure-devops) | `0.1.11` | 29.4k/mo | **[A](tools/mcp-server-azure-devops.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
+| [aitoearn](https://github.com/yikart/AiToEarn) | `2.5.0` | 29.0k | **[I](tools/aitoearn.md)** | `AS-018` | Dec 5 |
 | [shinpr-mcp-local-rag](https://github.com/shinpr/mcp-local-rag) | `0.13.0` | 29.0k/mo | **[B](tools/shinpr-mcp-local-rag.md)** | `AS-012`, `AS-014` | Oct 15 |
-| [aitoearn](https://github.com/yikart/AiToEarn) | `2.5.0` | 29.0k | **[I](tools/aitoearn.md)** | `AS-018` | Dec 4 |
-| [skillspector](https://github.com/NVIDIA/SkillSpector) | `2.13.9` | 28.8k | **[I](tools/skillspector.md)** | `AS-018` | Dec 4 |
+| [skillspector](https://github.com/NVIDIA/SkillSpector) | `2.13.9` | 28.8k | **[I](tools/skillspector.md)** | `AS-018` | Dec 5 |
 | [open-seo](https://github.com/every-app/open-seo) | `0.1.22` | 28.6k | **[A](tools/open-seo.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Nov 1 |
 | [mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | `3.0.0` | 28.5k/mo | **[A](tools/mcp-server-browserbase.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Jul 20 |
-| [kratos](https://github.com/go-kratos/kratos) | `3.0.0` | 26.1k | **[I](tools/kratos.md)** | `AS-018` | Dec 4 |
-| [activepieces](https://github.com/activepieces/activepieces) | `release-ca…` | 25.9k | **[A](tools/activepieces.md)** | `AS-014` ×45, 🔑 `AS-002` ×22, ⚡ `AS-011` ×6 | Dec 4 |
-| [genai-agents](https://github.com/NirDiamant/GenAI_Agents) | `book-v1.0` | 25.2k | **[I](tools/genai-agents.md)** | `AS-018` | Dec 4 |
+| [kratos](https://github.com/go-kratos/kratos) | `3.0.0` | 26.0k | **[I](tools/kratos.md)** | `AS-018` | Dec 5 |
+| [activepieces](https://github.com/activepieces/activepieces) | `release-ca…` | 25.9k | **[A](tools/activepieces.md)** | `AS-014` ×45, 🔑 `AS-002` ×22, ⚡ `AS-011` ×6 | Dec 5 |
+| [genai-agents](https://github.com/NirDiamant/GenAI_Agents) | `book-v1.0` | 25.2k | **[I](tools/genai-agents.md)** | `AS-018` | Dec 5 |
 | [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin) | `2.9.2` | 25.2k | **[A](tools/gin-vue-admin.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×16 | Nov 1 |
-| [api-anything](https://github.com/goodnight000/api-anything) | `0.6.1` | 24.9k/mo | **[I](tools/api-anything.md)** | `AS-018` | Dec 4 |
+| [api-anything](https://github.com/goodnight000/api-anything) | `0.6.1` | 24.9k/mo | **[I](tools/api-anything.md)** | `AS-018` | Dec 5 |
 | [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | `2.3.0` | 24.9k | **[C](tools/python-sdk.md)** | ⚡ `AS-006`, `AS-014` | Nov 1 |
-| [pdf-reader-mcp](https://github.com/SylphxAI/pdf-reader-mcp) | `4.1.3` | 24.9k/mo | **[A](tools/pdf-reader-mcp.md)** | `AS-014` ×45, 🔑 `AS-002` ×31, ⚡ `AS-011` ×27, 🗝️ `AS-010` ×6 | Oct 15 |
 | [citra](https://github.com/SylphxAI/citra) | `4.1.3` | 24.9k/mo | **[A](tools/citra.md)** | `AS-014` ×45, 🔑 `AS-002` ×31, ⚡ `AS-011` ×27, 🗝️ `AS-010` ×6 | Oct 15 |
-| [openwork](https://github.com/different-ai/openwork) | `win-smoke-…` | 24.7k | **[I](tools/openwork.md)** | `AS-018` | Dec 4 |
-| [xerj](https://github.com/xerj-org/xerj) | `1.0.0-rc.105` | 23.7k | **[A](tools/xerj.md)** | 🔑 `AS-002` ×26, 🗝️ `AS-010` ×11, `AS-014` ×24, ⚡ `AS-011` ×12 | Dec 4 |
+| [pdf-reader-mcp](https://github.com/SylphxAI/pdf-reader-mcp) | `4.1.3` | 24.9k/mo | **[A](tools/pdf-reader-mcp.md)** | `AS-014` ×45, 🔑 `AS-002` ×31, ⚡ `AS-011` ×27, 🗝️ `AS-010` ×6 | Oct 15 |
+| [openwork](https://github.com/different-ai/openwork) | `win-smoke-…` | 24.7k | **[I](tools/openwork.md)** | `AS-018` | Dec 5 |
 | [maxkb](https://github.com/1Panel-dev/MaxKB) | `2.6.1` | 23.3k | **[I](tools/maxkb.md)** | ✅ None | Mar 18 |
 | [mcp-server-atlassian-bitbucket](https://github.com/aashari/mcp-server-atlassian-bitbucket) | `3.1.0` | 23.0k/mo | **[A](tools/mcp-server-atlassian-bitbucket.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×6 | Oct 15 |
-| [screenpipe](https://github.com/screenpipe/screenpipe) | `2.3.27` | 22.7k | **[A](tools/screenpipe.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×6 | Dec 4 |
+| [xerj](https://github.com/xerj-org/xerj) | `1.0.0-rc.105` | 22.8k | **[A](tools/xerj.md)** | 🔑 `AS-002` ×26, 🗝️ `AS-010` ×11, `AS-014` ×24, ⚡ `AS-011` ×12 | Dec 5 |
+| [screenpipe](https://github.com/screenpipe/screenpipe) | `2.3.27` | 22.7k | **[A](tools/screenpipe.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×6 | Dec 5 |
 | [ai-guide](https://github.com/liyupi/ai-guide) | `1.0.0` | 22.4k | **[A](tools/ai-guide.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
-| [jcode](https://github.com/1jehuang/jcode) | `1.4.0` | 22.3k | **[I](tools/jcode.md)** | `AS-018` | Dec 4 |
+| [jcode](https://github.com/1jehuang/jcode) | `1.4.0` | 22.3k | **[I](tools/jcode.md)** | `AS-018` | Dec 5 |
 | [ios-simulator-mcp](https://github.com/joshuayoes/ios-simulator-mcp) | `2.1.0` | 22.1k/mo | **[A](tools/ios-simulator-mcp.md)** | `AS-014` ×17, 🔑 `AS-002` ×5, ⚡ `AS-011` | Oct 15 |
 | [agents-towards-production](https://github.com/NirDiamant/agents-towards-production) | `book-v1.0` | 22.0k | **[A](tools/agents-towards-production.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×11 | Nov 1 |
-| [theia](https://github.com/eclipse-theia/theia) | `1.77.1` | 21.8k | **[I](tools/theia.md)** | `AS-018` | Dec 4 |
+| [theia](https://github.com/eclipse-theia/theia) | `1.77.1` | 21.8k | **[I](tools/theia.md)** | `AS-018` | Dec 5 |
 | [douyin-tiktok-download-api](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | `5.1.8` | 21.6k | **[A](tools/douyin-tiktok-download-api.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×3, ⚡ `AS-011` ×4, `AS-014` ×4 | Nov 1 |
-| [page-agent](https://github.com/alibaba/page-agent) | `1.12.4` | 20.8k/mo | **[I](tools/page-agent.md)** | `AS-018` | Dec 4 |
+| [page-agent](https://github.com/alibaba/page-agent) | `1.12.4` | 20.8k/mo | **[I](tools/page-agent.md)** | `AS-018` | Dec 5 |
 | [easy-vibe](https://github.com/datawhalechina/easy-vibe) | `0.4.0` | 20.5k | **[A](tools/easy-vibe.md)** | 🔑 `AS-002` ×4, `AS-014` ×22 | Nov 1 |
-| [mcp-server-salesforce](https://github.com/tsmztech/mcp-server-salesforce) | `0.0.8` | 20.2k/mo | **[A](tools/mcp-server-salesforce.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×15 | Dec 4 |
+| [mcp-server-salesforce](https://github.com/tsmztech/mcp-server-salesforce) | `0.0.8` | 20.2k/mo | **[A](tools/mcp-server-salesforce.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×15 | Dec 5 |
 | [auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | `0.4.28` | 20.0k | **[A](tools/auto-claude-code-research-in-sleep.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
-| [obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) | `3.9.0` | 19.8k/mo | **[A](tools/obsidian-mcp-server.md)** | 🔑 `AS-002` ×8, `AS-014` ×12, ⚡ `AS-011` ×2 | Dec 4 |
-| [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `21.9.0` | 19.6k/mo | **[I](tools/agentic-awesome-skills.md)** | `AS-018` | Dec 4 |
+| [obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) | `3.9.0` | 19.8k/mo | **[A](tools/obsidian-mcp-server.md)** | 🔑 `AS-002` ×8, `AS-014` ×12, ⚡ `AS-011` ×2 | Dec 5 |
+| [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | `21.9.0` | 19.6k/mo | **[I](tools/agentic-awesome-skills.md)** | `AS-018` | Dec 5 |
 | [browser-harness](https://github.com/browser-use/browser-harness) | `0.1.13` | 19.3k | **[A](tools/browser-harness.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
 | [antvis-mcp-server-chart](https://github.com/antvis/mcp-server-chart) | `0.9.10` | 19.1k/mo | **[A](tools/antvis-mcp-server-chart.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
-| [mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | `0.3.0` | 18.5k/mo | **[A](tools/mcp-server-airbnb.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 4 |
+| [mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) | `0.3.0` | 18.5k/mo | **[A](tools/mcp-server-airbnb.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 5 |
 | [wrenai](https://github.com/Canner/WrenAI) | `wren-v0.17.1` | 18.4k | **[I](tools/wrenai.md)** | `AS-018` | Nov 8 |
 | [openfang](https://github.com/RightNow-AI/openfang) | `0.6.9` | 18.3k | **[I](tools/openfang.md)** | `AS-018` | Nov 8 |
-| [codewhale](https://github.com/codewhale-hq/Codewhale) | `0.10.4` | 18.2k/mo | **[A](tools/codewhale.md)** | `AS-014` | Dec 4 |
+| [codewhale](https://github.com/codewhale-hq/Codewhale) | `0.10.4` | 18.2k/mo | **[A](tools/codewhale.md)** | `AS-014` | Dec 5 |
 | [hustcc-mcp-mermaid](https://github.com/hustcc/mcp-mermaid) | `0.4.1` | 18.2k/mo | **[I](tools/hustcc-mcp-mermaid.md)** | `AS-018` | Oct 15 |
-| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | `2026.07.26…` | 17.5k | **[I](tools/xiaohongshu-mcp.md)** | `AS-018` | Dec 4 |
-| [mcp-3d-printer-server](https://github.com/DMontgomery40/mcp-3D-printer-server) | `1.2.83` | 17.2k/mo | **[C](tools/mcp-3d-printer-server.md)** | 🔑 `AS-002` ×74, 🗝️ `AS-010` ×36, ⚡ `AS-011` ×28, `AS-014` ×66, 🛡️ `AS-001`, 📐 `AS-003`, ⚡ `AS-006` | Dec 4 |
+| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | `2026.07.26…` | 17.5k | **[I](tools/xiaohongshu-mcp.md)** | `AS-018` | Dec 5 |
+| [mcp-3d-printer-server](https://github.com/DMontgomery40/mcp-3D-printer-server) | `1.2.83` | 17.3k/mo | **[C](tools/mcp-3d-printer-server.md)** | 🔑 `AS-002` ×74, 🗝️ `AS-010` ×36, ⚡ `AS-011` ×28, `AS-014` ×66, 🛡️ `AS-001`, 📐 `AS-003`, ⚡ `AS-006` | Dec 5 |
+| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | `1.15.0` | 17.1k | **[C](tools/mcp-toolbox.md)** | `AS-014` ×151, 🔑 `AS-002` ×64, ⚡ `AS-011` ×46, ⚡ `AS-006` ×12, 🗝️ `AS-010` ×34, 📐 `AS-003` ×2 | Nov 1 |
 | [genai-toolbox](https://github.com/googleapis/mcp-toolbox) | `1.15.0` | 17.0k | **[A](tools/genai-toolbox.md)** | `AS-014` ×20, 🔑 `AS-002` ×6, 🗝️ `AS-010` ×25, ⚡ `AS-011` ×5 | Nov 1 |
-| [cyanheads-pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) | `2.12.5` | 16.9k/mo | **[A](tools/cyanheads-pubmed-mcp-server.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×6, `AS-014` ×12 | Dec 4 |
-| [mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | `1.15.0` | 16.9k | **[C](tools/mcp-toolbox.md)** | `AS-014` ×151, 🔑 `AS-002` ×64, ⚡ `AS-011` ×46, ⚡ `AS-006` ×12, 🗝️ `AS-010` ×34, 📐 `AS-003` ×2 | Nov 1 |
+| [cyanheads-pubmed-mcp-server](https://github.com/cyanheads/pubmed-mcp-server) | `2.12.5` | 16.9k/mo | **[A](tools/cyanheads-pubmed-mcp-server.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×6, `AS-014` ×12 | Dec 5 |
 | [trigger-dev](https://github.com/triggerdotdev/trigger.dev) | `4.9.1` | 16.9k | **[I](tools/trigger-dev.md)** | `AS-018` | Dec 3 |
 | [superset](https://github.com/superset-sh/superset) | `0.0.1` | 16.5k | **[A](tools/superset.md)** | 🔑 `AS-002` ×3, `AS-014` ×5, ⚡ `AS-011` | Oct 15 |
-| [mcp-excalidraw](https://github.com/yctimlin/mcp_excalidraw) | `2.2.0` | 16.4k/mo | **[A](tools/mcp-excalidraw.md)** | 🔑 `AS-002` ×15, `AS-014` ×27, ⚡ `AS-011` ×4 | Dec 4 |
-| [coplaydev-unity-mcp](https://github.com/CoplayDev/unity-mcp) | `10.3.0` | 16.4k | **[C](tools/coplaydev-unity-mcp.md)** | `AS-014` ×43, 🔑 `AS-002` ×13, ⚡ `AS-006` ×2, ⚡ `AS-011` ×6 | Dec 4 |
+| [coplaydev-unity-mcp](https://github.com/CoplayDev/unity-mcp) | `10.3.0` | 16.4k | **[C](tools/coplaydev-unity-mcp.md)** | `AS-014` ×43, 🔑 `AS-002` ×13, ⚡ `AS-006` ×2, ⚡ `AS-011` ×6 | Dec 5 |
+| [mcp-excalidraw](https://github.com/yctimlin/mcp_excalidraw) | `2.2.0` | 16.4k/mo | **[A](tools/mcp-excalidraw.md)** | 🔑 `AS-002` ×15, `AS-014` ×27, ⚡ `AS-011` ×4 | Dec 5 |
 | [docker-android](https://github.com/budtmo/docker-android) | `3.9.0-p1` | 16.2k | **[A](tools/docker-android.md)** | 🔑 `AS-002` ×4, `AS-014` ×5 | Nov 1 |
 | [trek](https://github.com/liketrek/TREK) | `5.1.0` | 15.9k | **[A](tools/trek.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×8 | Nov 1 |
 | [openmetadata](https://github.com/open-metadata/OpenMetadata) | `1.2.1` | 15.8k | **[A](tools/openmetadata.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×6, `AS-014` ×9 | Nov 1 |
 | [cc-haha](https://github.com/NanmiCoder/cc-haha) | `0.6.6` | 15.6k | **[A](tools/cc-haha.md)** | `AS-014` | Oct 15 |
 | [skill-seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | `3.10.0` | 15.4k | **[A](tools/skill-seekers.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Nov 1 |
 | [mcpc](https://github.com/apify/mcpc) | `0.6.0` | 15.3k/mo | **[I](tools/mcpc.md)** | `AS-018` | Oct 15 |
-| [gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) | `1.2.0-beta.1` | 14.9k/mo | **[A](tools/gemini-mcp-tool.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
-| [omniget](https://github.com/tonhowtf/omniget) | `1.0.3` | 14.8k | **[C](tools/omniget.md)** | 🔑 `AS-002` ×354, ⚡ `AS-011` ×190, `AS-014` ×515, 🗝️ `AS-010` ×7, ⚡ `AS-006` ×3, 🛡️ `AS-001` ×2 | Dec 4 |
+| [gemini-mcp-tool](https://github.com/jamubc/gemini-mcp-tool) | `1.2.0-beta.1` | 14.9k/mo | **[A](tools/gemini-mcp-tool.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
+| [omniget](https://github.com/tonhowtf/omniget) | `1.0.3` | 14.8k | **[C](tools/omniget.md)** | 🔑 `AS-002` ×354, ⚡ `AS-011` ×190, `AS-014` ×515, 🗝️ `AS-010` ×7, ⚡ `AS-006` ×3, 🛡️ `AS-001` ×2 | Dec 5 |
 | [palmier-pro](https://github.com/palmier-io/palmier-pro) | `0.9.0` | 14.8k | **[A](tools/palmier-pro.md)** | `AS-014` ×10 | Oct 15 |
 | [mcp-server-asana](https://github.com/roychri/mcp-server-asana) | `1.6.0` | 14.4k/mo | **[A](tools/mcp-server-asana.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×3, `AS-014` ×10 | Oct 15 |
 | [git-mcp-server](https://github.com/cyanheads/git-mcp-server) | `2.15.1` | 14.4k/mo | **[A](tools/git-mcp-server.md)** | 🔑 `AS-002` ×30, `AS-014` ×28, ⚡ `AS-011` ×9 | Oct 15 |
-| [quantdinger](https://github.com/OpenByteInc/QuantDinger) | `6.0.8` | 14.2k | **[I](tools/quantdinger.md)** | `AS-018` | Dec 4 |
-| [mobilebuildmcp](https://github.com/getsentry/MobileBuildMCP) | `2.7.1` | 14.1k/mo | **[I](tools/mobilebuildmcp.md)** | `AS-018` | Dec 4 |
+| [quantdinger](https://github.com/OpenByteInc/QuantDinger) | `6.0.8` | 14.2k | **[I](tools/quantdinger.md)** | `AS-018` | Dec 5 |
+| [mobilebuildmcp](https://github.com/getsentry/MobileBuildMCP) | `2.7.1` | 14.1k/mo | **[I](tools/mobilebuildmcp.md)** | `AS-018` | Dec 5 |
 | [achiya-automation-safari-mcp](https://github.com/achiya-automation/safari-mcp) | `2.10.2` | 14.1k/mo | **[I](tools/achiya-automation-safari-mcp.md)** | `AS-018` | Oct 15 |
 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | `1.5.0` | 13.7k | **[A](tools/ida-pro-mcp.md)** | `AS-014` ×3, 🔑 `AS-002` ×2 | Nov 1 |
-| [nightingale](https://github.com/ccfos/nightingale) | `9.4.0` | 13.5k | **[I](tools/nightingale.md)** | `AS-018` | Dec 4 |
+| [nightingale](https://github.com/ccfos/nightingale) | `9.4.0` | 13.5k | **[I](tools/nightingale.md)** | `AS-018` | Dec 5 |
 | [xhs-downloader](https://github.com/JoeanAmier/XHS-Downloader) | `2.8` | 13.4k | **[A](tools/xhs-downloader.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Nov 1 |
 | [mcp-server-trello](https://github.com/delorenj/mcp-server-trello) | `2.0.0-beta.0` | 13.4k/mo | **[A](tools/mcp-server-trello.md)** | 🔑 `AS-002` ×106, `AS-014` ×200, ⚡ `AS-011` ×53, 🗝️ `AS-010` | Oct 15 |
 | [puppeteer-mcp-server](https://github.com/merajmehrabi/puppeteer-mcp-server) | `0.7.2` | 13.0k/mo | **[C](tools/puppeteer-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8, ⚡ `AS-006` | Oct 15 |
 | [note-gen](https://github.com/codexu/note-gen) | `note-gen-v…` | 13.0k | **[B](tools/note-gen.md)** | `AS-012`, `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [mcp-chrome](https://github.com/hangwin/mcp-chrome) | `1.0.0` | 12.6k | **[A](tools/mcp-chrome.md)** | 🗝️ `AS-010` ×2, `AS-014` | Nov 1 |
-| [paperclip](https://github.com/paperclipai/paperclip) | `2026.1202.0` | 12.6k/mo | **[A](tools/paperclip.md)** | 🔑 `AS-002` ×102, ⚡ `AS-011` ×78, `AS-014` ×105 | Dec 4 |
+| [paperclip](https://github.com/paperclipai/paperclip) | `2026.1202.0` | 12.6k/mo | **[A](tools/paperclip.md)** | 🔑 `AS-002` ×102, ⚡ `AS-011` ×78, `AS-014` ×105 | Dec 5 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | `3.1.1` | 12.5k/mo | **[A](tools/ffmpeg-skill.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Nov 1 |
-| [windows-mcp](https://github.com/CursorTouch/Windows-MCP) | `0.9.1` | 12.5k | **[A](tools/windows-mcp.md)** | `AS-014` ×21, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4 | Dec 4 |
+| [windows-mcp](https://github.com/CursorTouch/Windows-MCP) | `0.9.1` | 12.5k | **[A](tools/windows-mcp.md)** | `AS-014` ×21, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4 | Dec 5 |
 | [stitch-skills](https://github.com/google-labs-code/stitch-skills) | `1.0` | 12.4k | **[A](tools/stitch-skills.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
-| [ghidramcp](https://github.com/LaurieWired/GhidraMCP) | `2.0` | 12.2k | **[I](tools/ghidramcp.md)** | `AS-018` | Dec 4 |
-| [line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) | `0.5.0` | 12.1k/mo | **[A](tools/line-bot-mcp-server.md)** | 🔑 `AS-002` ×5, `AS-014` ×12 | Dec 4 |
+| [ghidramcp](https://github.com/LaurieWired/GhidraMCP) | `2.0` | 12.2k | **[I](tools/ghidramcp.md)** | `AS-018` | Dec 5 |
+| [line-bot-mcp-server](https://github.com/line/line-bot-mcp-server) | `0.5.0` | 12.1k/mo | **[A](tools/line-bot-mcp-server.md)** | 🔑 `AS-002` ×5, `AS-014` ×12 | Dec 5 |
 | [fastapi-mcp](https://github.com/tadata-org/fastapi_mcp) | `0.4.0` | 12.0k | **[I](tools/fastapi-mcp.md)** | ✅ None | Mar 18 |
 | [pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) | `9.8.2` | 11.8k | **[A](tools/pal-mcp-server.md)** | 🔑 `AS-002` ×4, `AS-014` ×4, ⚡ `AS-011` ×3 | Nov 1 |
 | [airtable-mcp-server](https://github.com/domdomegg/airtable-mcp-server) | `1.14.0` | 11.7k/mo | **[A](tools/airtable-mcp-server.md)** | `AS-014` ×16, 🔑 `AS-002` ×10, ⚡ `AS-011` | Oct 15 |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | `0.9.8` | 11.4k | **[A](tools/xiaozhi-esp32-server.md)** | 🔑 `AS-002`, 🗝️ `AS-010` ×5, `AS-014` ×5 | Nov 1 |
-| [holaos](https://github.com/holaboss-ai/holaOS) | `latest` | 11.3k | **[I](tools/holaos.md)** | `AS-018` | Dec 4 |
-| [mcp-notion-server](https://github.com/suekou/mcp-notion-server) | `2.0.2` | 11.2k/mo | **[A](tools/mcp-notion-server.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×11, `AS-014` ×14 | Dec 4 |
-| [mcp-use](https://github.com/mcp-use/mcp-use) | `1.5.0` | 11.1k | **[I](tools/mcp-use.md)** | `AS-018` | Dec 4 |
+| [holaos](https://github.com/holaboss-ai/holaOS) | `latest` | 11.3k | **[I](tools/holaos.md)** | `AS-018` | Dec 5 |
+| [mcp-notion-server](https://github.com/suekou/mcp-notion-server) | `2.0.2` | 11.2k/mo | **[A](tools/mcp-notion-server.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×11, `AS-014` ×14 | Dec 5 |
+| [mcp-use](https://github.com/mcp-use/mcp-use) | `1.5.0` | 11.1k | **[I](tools/mcp-use.md)** | `AS-018` | Dec 5 |
 | [drawio-skill](https://github.com/Agents365-ai/drawio-skill) | `3.4.2` | 11.0k | **[A](tools/drawio-skill.md)** | 🔑 `AS-002`, `AS-014` | Nov 1 |
-| [mediawiki-mcp-server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) | `0.24.0` | 10.8k/mo | **[A](tools/mediawiki-mcp-server.md)** | 🔑 `AS-002` ×25, ⚡ `AS-011` ×18, `AS-014` ×31 | Dec 4 |
-| [bifrost](https://github.com/maximhq/bifrost) | `transports…` | 10.2k | **[I](tools/bifrost.md)** | `AS-018` | Dec 4 |
-| [mcp](https://github.com/awslabs/mcp) | `2026.12.20…` | 10.0k | **[I](tools/mcp.md)** | `AS-018` | Dec 4 |
-| [ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) | `1.10.0` | 9.9k/mo | **[I](tools/ssh-mcp-server.md)** | `AS-018` | Dec 4 |
-| [marcopesani-mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | `0.2.0` | 9.8k/mo | **[A](tools/marcopesani-mcp-server-serper.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
+| [mediawiki-mcp-server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) | `0.24.0` | 10.8k/mo | **[A](tools/mediawiki-mcp-server.md)** | 🔑 `AS-002` ×25, ⚡ `AS-011` ×18, `AS-014` ×31 | Dec 5 |
+| [bifrost](https://github.com/maximhq/bifrost) | `transports…` | 10.2k | **[I](tools/bifrost.md)** | `AS-018` | Dec 5 |
+| [mcp](https://github.com/awslabs/mcp) | `2026.12.20…` | 10.0k | **[I](tools/mcp.md)** | `AS-018` | Dec 5 |
+| [ssh-mcp-server](https://github.com/classfang/ssh-mcp-server) | `1.10.0` | 9.9k/mo | **[I](tools/ssh-mcp-server.md)** | `AS-018` | Dec 5 |
 | [mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | `0.2.0` | 9.8k/mo | **[A](tools/mcp-server-serper.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
+| [marcopesani-mcp-server-serper](https://github.com/marcopesani/mcp-server-serper) | `0.2.0` | 9.8k/mo | **[A](tools/marcopesani-mcp-server-serper.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [kreuzberg](https://github.com/kreuzberg-dev/kreuzberg) | `5.0.0-rc.30` | 9.7k | **[A](tools/kreuzberg.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×8 | Oct 15 |
 | [xberg](https://github.com/xberg-io/xberg) | `1.3.10` | 9.6k | **[A](tools/xberg.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×8 | Oct 30 |
 | [notebooklm-mcp](https://github.com/PleasePrompto/notebooklm-mcp) | `2.0.0` | 9.6k/mo | **[A](tools/notebooklm-mcp.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×13, `AS-014` ×20 | Oct 15 |
-| [mcp-go](https://github.com/mark3labs/mcp-go) | `1.7.0` | 9.3k | **[I](tools/mcp-go.md)** | `AS-018` | Dec 4 |
-| [aisoc](https://github.com/beenuar/AiSOC) | `24.1.0` | 9.2k | **[A](tools/aisoc.md)** | `AS-014` ×21, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 4 |
+| [aisoc](https://github.com/beenuar/AiSOC) | `24.1.0` | 9.3k | **[A](tools/aisoc.md)** | `AS-014` ×21, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 5 |
+| [mcp-go](https://github.com/mark3labs/mcp-go) | `1.7.0` | 9.3k | **[I](tools/mcp-go.md)** | `AS-018` | Dec 5 |
 | [astron-agent](https://github.com/iflytek/astron-agent) | `1.0.9` | 8.9k | **[B](tools/astron-agent.md)** | `AS-012`, `AS-014` ×13, 🔑 `AS-002` ×4, 🗝️ `AS-010` ×12, ⚡ `AS-011` ×2 | Oct 15 |
 | [awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) | `2026.10.29` | 8.9k | **[A](tools/awesome-agentic-ai-zh.md)** | 🔑 `AS-002`, `AS-014` ×2, 🗝️ `AS-010` | Nov 1 |
 | [yokingma-time-mcp](https://github.com/yokingma/time-mcp) | `1.0.6` | 8.8k/mo | **[A](tools/yokingma-time-mcp.md)** | `AS-014` ×6 | Oct 15 |
 | [standards-sdk](https://github.com/hashgraph-online/standards-sdk) | `0.1.192` | 8.8k/mo | **[A](tools/standards-sdk.md)** | `AS-014` ×8, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Nov 1 |
 | [lamda](https://github.com/firerpa/lamda) | `9.20` | 8.8k | **[I](tools/lamda.md)** | ✅ None | Mar 18 |
-| [google-maps-scraper](https://github.com/gosom/google-maps-scraper) | `1.30.1` | 8.6k | **[I](tools/google-maps-scraper.md)** | `AS-018` | Dec 4 |
-| [mcp-agent](https://github.com/lastmile-ai/mcp-agent) | `0.2.6` | 8.6k | **[I](tools/mcp-agent.md)** | `AS-018` | Dec 4 |
-| [engram](https://github.com/Gentleman-Programming/engram) | `3.7.2` | 8.4k | **[I](tools/engram.md)** | `AS-018` | Dec 4 |
+| [google-maps-scraper](https://github.com/gosom/google-maps-scraper) | `1.30.1` | 8.6k | **[I](tools/google-maps-scraper.md)** | `AS-018` | Dec 5 |
+| [mcp-agent](https://github.com/lastmile-ai/mcp-agent) | `0.2.6` | 8.6k | **[I](tools/mcp-agent.md)** | `AS-018` | Dec 5 |
+| [engram](https://github.com/Gentleman-Programming/engram) | `3.7.2` | 8.4k | **[I](tools/engram.md)** | `AS-018` | Dec 5 |
 | [dcostenco-bcba](https://github.com/dcostenco/prism-coder) | `13.0.1` | 8.3k/mo | **[A](tools/dcostenco-bcba.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×9, `AS-014` ×19 | Oct 15 |
-| [osaurus](https://github.com/osaurus-ai/osaurus) | `wa-helper-…` | 8.2k | **[A](tools/osaurus.md)** | `AS-014` | Dec 4 |
-| [mcp-bigquery-server](https://github.com/ergut/mcp-bigquery-server) | `1.0.4` | 8.1k/mo | **[A](tools/mcp-bigquery-server.md)** | 🔑 `AS-002` ×5, `AS-014` ×5, ⚡ `AS-011` | Dec 4 |
-| [waha](https://github.com/devlikeapro/waha) | `2026.11.1` | 8.0k | **[I](tools/waha.md)** | `AS-018` | Dec 4 |
+| [osaurus](https://github.com/osaurus-ai/osaurus) | `wa-helper-…` | 8.3k | **[A](tools/osaurus.md)** | `AS-014` | Dec 5 |
+| [waha](https://github.com/devlikeapro/waha) | `2026.11.1` | 8.0k | **[I](tools/waha.md)** | `AS-018` | Dec 5 |
 | [awesome-mcp-zh](https://github.com/yzfly/Awesome-MCP-ZH) | `sha-3337f7…` | 7.9k | **[B](tools/awesome-mcp-zh.md)** | 🔑 `AS-002`, `AS-014` ×2, 🗝️ `AS-010` | Apr 10 |
 | [node9-proxy](https://github.com/node9-ai/node9-proxy) | `2.44.0` | 7.8k/mo | **[B](tools/node9-proxy.md)** | `AS-014` ×17, 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, 🗝️ `AS-010`, 📐 `AS-003` | Nov 1 |
-| [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) | `0.1.4` | 7.8k | **[I](tools/codex-with-chatgpt.md)** | `AS-018` | Dec 4 |
-| [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | `3.47.0` | 7.6k | **[I](tools/claude-code-ultimate-guide.md)** | `AS-018` | Dec 4 |
+| [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) | `0.1.4` | 7.8k | **[I](tools/codex-with-chatgpt.md)** | `AS-018` | Dec 5 |
+| [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | `3.47.0` | 7.6k | **[I](tools/claude-code-ultimate-guide.md)** | `AS-018` | Dec 5 |
 | [ipollowork](https://github.com/Devin-AXIS/iPolloWork) | `0.17.26` | 7.6k | **[A](tools/ipollowork.md)** | `AS-014` ×17, 🔑 `AS-002` ×5, ⚡ `AS-011` ×2 | Oct 15 |
 | [registry](https://github.com/modelcontextprotocol/registry) | `1.8.7` | 7.5k | **[B](tools/registry.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×10, `AS-014` ×10, 📐 `AS-003` | Nov 1 |
-| [browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) | `2.0.4` | 7.3k | **[I](tools/browser-tools-mcp.md)** | `AS-018` | Dec 4 |
-| [mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | `workers-ob…` | 7.3k/mo | **[C](tools/mcp-server-cloudflare.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2, ⚡ `AS-006` | Dec 4 |
+| [browser-tools-mcp](https://github.com/AgentDeskAI/browser-tools-mcp) | `2.0.4` | 7.3k | **[I](tools/browser-tools-mcp.md)** | `AS-018` | Dec 5 |
+| [mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) | `workers-ob…` | 7.3k/mo | **[C](tools/mcp-server-cloudflare.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2, ⚡ `AS-006` | Dec 5 |
 | [reddit-mcp-buddy](https://github.com/karanb192/reddit-mcp-buddy) | `1.1.14` | 7.2k/mo | **[A](tools/reddit-mcp-buddy.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
 | [wigolo](https://github.com/KnockOutEZ/wigolo) | `0.3.1` | 7.2k/mo | **[A](tools/wigolo.md)** | 🔑 `AS-002` ×14, 🗝️ `AS-010` ×8, ⚡ `AS-011` ×10, `AS-014` ×10 | Nov 13 |
-| [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | `0.0.1` | 7.0k | **[A](tools/whatsapp-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×19, ⚡ `AS-011` ×7 | Dec 4 |
+| [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | `0.0.1` | 7.0k | **[A](tools/whatsapp-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×19, ⚡ `AS-011` ×7 | Dec 5 |
 | [jshookmcp](https://github.com/vmoranv/jshookmcp) | `0.4.9` | 7.0k/mo | **[A](tools/jshookmcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×8 | Nov 28 |
-| [codex-mcp-server](https://github.com/tuannvm/codex-mcp-server) | `1.4.10` | 6.7k/mo | **[C](tools/codex-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-006`, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 4 |
-| [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | `0.16.11` | 6.7k | **[A](tools/gemini-notebook-mcp-cli.md)** | 🔑 `AS-002` ×5, `AS-014` ×7, ⚡ `AS-011` ×3 | Dec 4 |
+| [codex-mcp-server](https://github.com/tuannvm/codex-mcp-server) | `1.4.10` | 6.7k/mo | **[C](tools/codex-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-006`, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 5 |
+| [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | `0.16.11` | 6.7k | **[A](tools/gemini-notebook-mcp-cli.md)** | 🔑 `AS-002` ×5, `AS-014` ×7, ⚡ `AS-011` ×3 | Dec 5 |
+| [agentgateway](https://github.com/agentgateway/agentgateway) | `1.8.1` | 6.7k | **[A](tools/agentgateway.md)** | `AS-014` | Dec 5 |
 | [jscpd](https://github.com/kucherenko/jscpd) | `5.2.0` | 6.7k | **[A](tools/jscpd.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 15 |
-| [agentgateway](https://github.com/agentgateway/agentgateway) | `1.8.1` | 6.6k | **[A](tools/agentgateway.md)** | `AS-014` | Dec 4 |
 | [notebooklm-mcp-cli](https://github.com/jacob-bd/notebooklm-mcp-cli) | `0.9.2` | 6.5k | **[A](tools/notebooklm-mcp-cli.md)** | 🔑 `AS-002` ×5, `AS-014` ×6, ⚡ `AS-011` ×3 | Oct 15 |
 | [time-mcp](https://github.com/yokingma/time-mcp) | `1.0.6` | 6.5k/mo | **[A](tools/time-mcp.md)** | `AS-014` ×6 | Nov 12 |
-| [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | `7.1.0` | 6.4k | **[I](tools/ghidra-mcp.md)** | `AS-018` | Dec 4 |
+| [fast-anything](https://github.com/EL4CTEO/fast-anything) | `1.6.0` | 6.5k | **[I](tools/fast-anything.md)** | `AS-018` | Dec 5 |
+| [ghidra-mcp](https://github.com/bethington/ghidra-mcp) | `7.1.0` | 6.4k | **[I](tools/ghidra-mcp.md)** | `AS-018` | Dec 5 |
 | [ouroboros](https://github.com/Q00/ouroboros) | `0.59.9` | 6.4k | **[A](tools/ouroboros.md)** | `AS-014` ×11, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Nov 1 |
 | [semble](https://github.com/MinishLab/semble) | `0.6.2` | 6.4k | **[I](tools/semble.md)** | `AS-018` | Oct 16 |
-| [lemonade](https://github.com/lemonade-sdk/lemonade) | `2026.50.2` | 6.3k | **[A](tools/lemonade.md)** | `AS-014` ×3 | Dec 4 |
-| [fast-anything](https://github.com/EL4CTEO/fast-anything) | `1.5.1` | 6.2k | **[I](tools/fast-anything.md)** | `AS-018` | Dec 4 |
+| [lemonade](https://github.com/lemonade-sdk/lemonade) | `2026.50.5` | 6.3k | **[A](tools/lemonade.md)** | `AS-014` ×3 | Dec 5 |
 | [reddit-mcp-server](https://github.com/jordanburke/reddit-mcp-server) | `1.4.8` | 6.2k/mo | **[A](tools/reddit-mcp-server.md)** | `AS-014` ×15, 🔑 `AS-002` ×4, ⚡ `AS-011` | Oct 15 |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | `0.23.1` | 6.2k | **[A](tools/mcp-atlassian.md)** | 🔑 `AS-002` ×18, ⚡ `AS-011` ×9, `AS-014` ×24 | Nov 1 |
 | [memorix](https://github.com/AVIDS2/memorix) | `1.1.2` | 6.2k/mo | **[I](tools/memorix.md)** | `AS-018` | Oct 15 |
-| [forma](https://github.com/wrong-nebula/forma) | `0.4.5` | 6.1k/mo | **[I](tools/forma.md)** | `AS-018` | Dec 4 |
+| [forma](https://github.com/wrong-nebula/forma) | `0.4.5` | 6.1k/mo | **[I](tools/forma.md)** | `AS-018` | Dec 5 |
 | [cyanheads-clinicaltrialsgov-mcp-server](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) | `2.8.5` | 6.1k/mo | **[A](tools/cyanheads-clinicaltrialsgov-mcp-server.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×4, `AS-014` ×7 | Oct 15 |
-| [mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) | `0.1.1` | 6.0k/mo | **[A](tools/mcp-server-youtube-transcript.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 4 |
-| [mcp-graphql](https://github.com/blurrah/mcp-graphql) | `2.0.4` | 6.0k/mo | **[A](tools/mcp-graphql.md)** | 🔑 `AS-002` ×2, `AS-014` ×2, ⚡ `AS-011` | Dec 4 |
-| [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) | `0.28.0` | 6.0k/mo | **[A](tools/anki-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×4, `AS-014` ×53 | Dec 4 |
-| [drawio-mcp](https://github.com/jgraph/drawio-mcp) | `sha-40fd8b…` | 5.9k | **[I](tools/drawio-mcp.md)** | `AS-018` | Dec 4 |
+| [mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) | `0.1.1` | 6.0k/mo | **[A](tools/mcp-server-youtube-transcript.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 5 |
+| [mcp-graphql](https://github.com/blurrah/mcp-graphql) | `2.0.4` | 6.0k/mo | **[A](tools/mcp-graphql.md)** | 🔑 `AS-002` ×2, `AS-014` ×2, ⚡ `AS-011` | Dec 5 |
+| [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) | `0.28.0` | 6.0k/mo | **[A](tools/anki-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×4, `AS-014` ×53 | Dec 5 |
+| [drawio-mcp](https://github.com/jgraph/drawio-mcp) | `sha-a4cc63…` | 5.9k | **[I](tools/drawio-mcp.md)** | `AS-018` | Dec 5 |
 | [linxule-mcp-music-studio](https://github.com/linxule/mcp-music-studio) | `0.4.3` | 5.9k/mo | **[A](tools/linxule-mcp-music-studio.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [dpflucas-mysql-mcp-server](https://github.com/dpflucas/mysql-mcp-server) | `0.1.3` | 5.9k/mo | **[A](tools/dpflucas-mysql-mcp-server.md)** | 🔑 `AS-002` ×4, `AS-014` ×4, ⚡ `AS-011` | Oct 15 |
 | [klavis](https://github.com/Klavis-AI/klavis) | `1.0.1` | 5.8k | **[I](tools/klavis.md)** | `AS-018` | Nov 5 |
 | [anytype-mcp](https://github.com/anyproto/anytype-mcp) | `2.0.1` | 5.8k/mo | **[B](tools/anytype-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, 📐 `AS-003` | Nov 1 |
-| [excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp) | `0.3.2` | 5.7k | **[A](tools/excalidraw-mcp.md)** | `AS-014` ×2, 🔑 `AS-002` | Dec 4 |
+| [excalidraw-mcp](https://github.com/excalidraw/excalidraw-mcp) | `0.3.2` | 5.7k | **[A](tools/excalidraw-mcp.md)** | `AS-014` ×2, 🔑 `AS-002` | Dec 5 |
 | [mcp-client-server](https://github.com/willccbb/mcp-client-server) | `0.1.0` | 5.6k/mo | **[B](tools/mcp-client-server.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
-| [financetoolkit](https://github.com/JerBouma/FinanceToolkit) | `2.4.2` | 5.6k | **[A](tools/financetoolkit.md)** | `AS-014` ×36, 🔑 `AS-002` ×20, ⚡ `AS-011` ×18 | Dec 4 |
+| [financetoolkit](https://github.com/JerBouma/FinanceToolkit) | `2.4.2` | 5.6k | **[A](tools/financetoolkit.md)** | `AS-014` ×36, 🔑 `AS-002` ×20, ⚡ `AS-011` ×18 | Dec 5 |
 | [purodelphi-mcpfirebird](https://github.com/PuroDelphi/mcpFirebird) | `2.6.0` | 5.5k/mo | **[I](tools/purodelphi-mcpfirebird.md)** | `AS-018` | Oct 15 |
 | [code-graph-rag](https://github.com/vitali87/code-graph-rag) | `0.4.15` | 5.5k | **[A](tools/code-graph-rag.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×21, `AS-014` ×28 | Nov 1 |
-| [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) | `0.8.0` | 5.4k | **[I](tools/tradingmcp.md)** | `AS-018` | Dec 4 |
+| [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) | `0.8.0` | 5.4k | **[I](tools/tradingmcp.md)** | `AS-018` | Dec 5 |
 | [viper](https://github.com/FunnyWolf/Viper) | `3.1.11` | 5.4k | **[C](tools/viper.md)** | `AS-014` ×14, 🔑 `AS-002` ×8, ⚡ `AS-011` ×3, ⚡ `AS-006` | May 23 |
 | [pptagent](https://github.com/icip-cas/PPTAgent) | `2.0.0` | 5.3k | **[I](tools/pptagent.md)** | ✅ None | Mar 18 |
-| [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | `0.13.3` | 5.2k | **[I](tools/hyperresearch.md)** | `AS-018` | Dec 4 |
+| [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) | `0.13.3` | 5.2k | **[I](tools/hyperresearch.md)** | `AS-018` | Dec 5 |
 | [docs-mcp-server](https://github.com/arabold/docs-mcp-server) | `3.4.1` | 5.1k/mo | **[A](tools/docs-mcp-server.md)** | `AS-014` ×14, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Nov 1 |
-| [aliens-eye](https://github.com/arxhr007/Aliens_eye) | `2.12.0` | 5.1k | **[I](tools/aliens-eye.md)** | `AS-018` | Dec 4 |
-| [coral](https://github.com/withcoral/coral) | `1.14.0` | 5.0k | **[A](tools/coral.md)** | 🗝️ `AS-010`, `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
-| [mroffice](https://github.com/XinaTian/MROffice) | `0.1.10` | 5.0k | **[I](tools/mroffice.md)** | `AS-018` | Dec 4 |
+| [aliens-eye](https://github.com/arxhr007/Aliens_eye) | `2.12.0` | 5.1k | **[I](tools/aliens-eye.md)** | `AS-018` | Dec 5 |
+| [mroffice](https://github.com/XinaTian/MROffice) | `0.1.10` | 5.1k | **[I](tools/mroffice.md)** | `AS-018` | Dec 5 |
+| [coral](https://github.com/withcoral/coral) | `1.14.0` | 5.0k | **[A](tools/coral.md)** | 🗝️ `AS-010`, `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
 | [mcp-context-forge](https://github.com/IBM/mcp-context-forge) | `1.1.0` | 4.9k | **[A](tools/mcp-context-forge.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×7 | Nov 1 |
 | [aci](https://github.com/aipotheosis-labs/aci) | `0.0.1-beta.3` | 4.9k | **[B](tools/aci.md)** | `AS-012`, 🔑 `AS-002` ×43, ⚡ `AS-011` ×36, `AS-014` ×81, 🗝️ `AS-010` ×3, 📐 `AS-003` | Jul 29 |
-| [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | `0.3.5` | 4.8k/mo | **[A](tools/cursor-talk-to-figma-mcp.md)** | `AS-014` ×40, 🔑 `AS-002` ×8 | Dec 4 |
-| [unity-mcp](https://github.com/IvanMurzak/Unity-MCP) | `com.ivanmu…` | 4.8k | **[A](tools/unity-mcp.md)** | `AS-014` ×50, 🔑 `AS-002` ×10, ⚡ `AS-011` | Dec 4 |
+| [cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp) | `0.3.5` | 4.8k/mo | **[A](tools/cursor-talk-to-figma-mcp.md)** | `AS-014` ×40, 🔑 `AS-002` ×8 | Dec 5 |
+| [unity-mcp](https://github.com/IvanMurzak/Unity-MCP) | `com.ivanmu…` | 4.8k | **[A](tools/unity-mcp.md)** | `AS-014` ×50, 🔑 `AS-002` ×10, ⚡ `AS-011` | Dec 5 |
 | [professionalwiki-mediawiki-mcp-server](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) | `0.6.5` | 4.8k/mo | **[B](tools/professionalwiki-mediawiki-mcp-server.md)** | `AS-012`, `AS-014` ×7, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Oct 15 |
-| [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | `4.0.5` | 4.8k/mo | **[C](tools/js-reverse-mcp.md)** | 🔑 `AS-002` ×24, ⚡ `AS-006` ×11, ⚡ `AS-011` ×21, `AS-014` ×24, 📐 `AS-003` ×6 | Dec 4 |
+| [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | `4.0.5` | 4.8k/mo | **[C](tools/js-reverse-mcp.md)** | 🔑 `AS-002` ×24, ⚡ `AS-006` ×11, ⚡ `AS-011` ×21, `AS-014` ×24, 📐 `AS-003` ×6 | Dec 5 |
 | [ivanmurzak-unity-mcp](https://github.com/IvanMurzak/Unity-MCP) | `0.69.0` | 4.8k | **[A](tools/ivanmurzak-unity-mcp.md)** | `AS-014` ×50, 🔑 `AS-002` ×10, ⚡ `AS-011` | Oct 15 |
 | [csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | `2.3.0` | 4.7k | **[A](tools/csharp-sdk.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
-| [flint-chart](https://github.com/microsoft/flint-chart) | `1.1` | 4.6k | **[I](tools/flint-chart.md)** | `AS-018` | Dec 4 |
+| [flint-chart](https://github.com/microsoft/flint-chart) | `1.1` | 4.6k | **[I](tools/flint-chart.md)** | `AS-018` | Dec 5 |
 | [contextplus](https://github.com/forloopcodes/contextplus) | `1.0.9` | 4.6k/mo | **[A](tools/contextplus.md)** | 🔑 `AS-002` ×15, 🗝️ `AS-010`, `AS-014` ×17, ⚡ `AS-011` ×6 | Oct 15 |
 | [enscan-go](https://github.com/wgpsec/ENScan_GO) | `2.0.5` | 4.6k | **[I](tools/enscan-go.md)** | `AS-018` | Aug 11 |
 | [design-extract](https://github.com/Manavarya09/design-extract) | `13.3.2` | 4.6k/mo | **[A](tools/design-extract.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×11, `AS-014` ×15 | Nov 1 |
 | [mcp-obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) | `sha-5ee0b8…` | 4.6k | **[A](tools/mcp-obsidian.md)** | 🔑 `AS-002` ×9, `AS-014` ×13, ⚡ `AS-011` ×2 | Nov 1 |
-| [archestra](https://github.com/archestra-ai/archestra) | `0.0.15` | 4.5k | **[A](tools/archestra.md)** | `AS-014` | Dec 4 |
+| [archestra](https://github.com/archestra-ai/archestra) | `0.0.15` | 4.5k | **[A](tools/archestra.md)** | `AS-014` | Dec 5 |
 | [apple-docs-mcp](https://github.com/kimsungwhee/apple-docs-mcp) | `1.0.26` | 4.5k/mo | **[B](tools/apple-docs-mcp.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×9, `AS-014` ×18, 📐 `AS-003` | Nov 20 |
 | [mcpo](https://github.com/open-webui/mcpo) | `0.0.20` | 4.4k | **[I](tools/mcpo.md)** | ✅ None | Mar 18 |
-| [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) | `2.3.9` | 4.4k | **[A](tools/excel-mcp-server.md)** | 🔑 `AS-002` ×21, `AS-014` ×46, ⚡ `AS-011` ×2 | Dec 4 |
-| [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | `4.32.0` | 4.4k | **[A](tools/linkedin-mcp-server.md)** | 🔑 `AS-002` ×11, `AS-014` ×27, ⚡ `AS-011` ×7 | Dec 4 |
+| [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) | `2.3.9` | 4.4k | **[A](tools/excel-mcp-server.md)** | 🔑 `AS-002` ×21, `AS-014` ×46, ⚡ `AS-011` ×2 | Dec 5 |
+| [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | `4.32.0` | 4.4k | **[A](tools/linkedin-mcp-server.md)** | 🔑 `AS-002` ×11, `AS-014` ×27, ⚡ `AS-011` ×7 | Dec 5 |
 | [protocol-launcher](https://github.com/zhensherlock/protocol-launcher) | `@protocol-…` | 4.4k/mo | **[A](tools/protocol-launcher.md)** | `AS-014` ×62, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×4 | Nov 1 |
 | [shinzo-labs-gmail-mcp](https://github.com/shinzo-labs/gmail-mcp) | `1.7.4` | 4.3k/mo | **[B](tools/shinzo-labs-gmail-mcp.md)** | `AS-012`, `AS-014` ×31, 🔑 `AS-002` ×20, ⚡ `AS-011` ×12 | Oct 15 |
-| [mcp-server-commands](https://github.com/g0t4/mcp-server-commands) | `0.8.2` | 4.3k/mo | **[A](tools/mcp-server-commands.md)** | 🔑 `AS-002`, `AS-014` | Dec 4 |
+| [mcp-server-commands](https://github.com/g0t4/mcp-server-commands) | `0.8.2` | 4.3k/mo | **[A](tools/mcp-server-commands.md)** | 🔑 `AS-002`, `AS-014` | Dec 5 |
 | [httprunner](https://github.com/httprunner/httprunner) | `4.3.6` | 4.3k | **[I](tools/httprunner.md)** | ✅ None | Mar 18 |
 | [stickerdaniel-linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) | `4.10.0` | 4.3k | **[A](tools/stickerdaniel-linkedin-mcp-server.md)** | 🔑 `AS-002` ×6, `AS-014` ×13, ⚡ `AS-011` ×4 | Oct 15 |
 | [kubefwd](https://github.com/txn2/kubefwd) | `1.25.18` | 4.2k | **[A](tools/kubefwd.md)** | `AS-014` ×23, 🔑 `AS-002` ×3, ⚡ `AS-011` | Nov 22 |
@@ -295,49 +294,49 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [dainfernalcoder-perplexity-mcp](https://github.com/DaInfernalCoder/perplexity-mcp) | `Feature` | 4.1k/mo | **[A](tools/dainfernalcoder-perplexity-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) | `1.3.0` | 4.1k | **[A](tools/pipeshub-ai.md)** | `AS-014` ×5 | Nov 22 |
 | [rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) | `rmcp-v3.11.0` | 4.1k | **[I](tools/rust-sdk.md)** | `AS-018` | Nov 20 |
-| [linear-mcp-server](https://github.com/jerhadf/linear-mcp-server) | `0.1.0` | 4.1k/mo | **[A](tools/linear-mcp-server.md)** | `AS-014` ×25, 🔑 `AS-002` ×16, ⚡ `AS-011` ×7 | Dec 4 |
+| [linear-mcp-server](https://github.com/jerhadf/linear-mcp-server) | `0.1.0` | 4.1k/mo | **[A](tools/linear-mcp-server.md)** | `AS-014` ×25, 🔑 `AS-002` ×16, ⚡ `AS-011` ×7 | Dec 5 |
 | [wsl2-distro-manager](https://github.com/bostrot/wsl2-distro-manager) | `2.3.0` | 4.1k | **[A](tools/wsl2-distro-manager.md)** | `AS-014` ×4, 🔑 `AS-002` | Oct 15 |
 | [ref-tools-ref-tools-mcp](https://github.com/ref-tools/ref-tools-mcp) | `3.0.3` | 4.0k/mo | **[A](tools/ref-tools-ref-tools-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
 | [skills](https://github.com/scenario-labs/skills) | `skills-v0.…` | 4.0k | **[A](tools/skills.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
 | [fast-agent](https://github.com/evalstate/fast-agent) | `0.10.57` | 4.0k | **[A](tools/fast-agent.md)** | `AS-014` | Nov 18 |
 | [lean-ctx](https://github.com/yvgude/lean-ctx) | `scode-v0.2.0` | 4.0k | **[I](tools/lean-ctx.md)** | `AS-018` | Nov 12 |
-| [anything-analyzer](https://github.com/Mouseww/anything-analyzer) | `3.7.1` | 4.0k | **[I](tools/anything-analyzer.md)** | `AS-018` | Dec 4 |
-| [concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) | `0.26.0` | 4.0k/mo | **[A](tools/concord-mcp.md)** | 🔑 `AS-002` ×9, `AS-014` ×5, ⚡ `AS-011` | Dec 4 |
+| [anything-analyzer](https://github.com/Mouseww/anything-analyzer) | `3.7.1` | 4.0k | **[I](tools/anything-analyzer.md)** | `AS-018` | Dec 5 |
+| [concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) | `0.26.0` | 4.0k/mo | **[A](tools/concord-mcp.md)** | 🔑 `AS-002` ×9, `AS-014` ×5, ⚡ `AS-011` | Dec 5 |
 | [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | `0.8.0` | 3.9k | **[A](tools/google-analytics-mcp.md)** | `AS-014` ×22, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Nov 1 |
 | [godot-ai](https://github.com/hi-godot/godot-ai) | `4.3.1` | 3.8k | **[A](tools/godot-ai.md)** | 🔑 `AS-002` ×3, 🗝️ `AS-010` ×5, `AS-014` ×5, ⚡ `AS-011` | Nov 1 |
 | [buildwithclaude](https://github.com/davepoon/buildwithclaude) | `1.1.0` | 3.8k | **[A](tools/buildwithclaude.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×18, `AS-014` ×27 | Oct 30 |
 | [java-sdk](https://github.com/modelcontextprotocol/java-sdk) | `2.2.0-M1` | 3.8k | **[A](tools/java-sdk.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
 | [mcp-feedback-enhanced](https://github.com/Minidoracat/mcp-feedback-enhanced) | `2.8.5` | 3.7k | **[A](tools/mcp-feedback-enhanced.md)** | `AS-014` ×11, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
-| [mcp-grafana](https://github.com/grafana/mcp-grafana) | `2.5.0` | 3.7k | **[I](tools/mcp-grafana.md)** | `AS-018` | Dec 4 |
+| [mcp-grafana](https://github.com/grafana/mcp-grafana) | `2.5.0` | 3.7k | **[I](tools/mcp-grafana.md)** | `AS-018` | Dec 5 |
 | [boost](https://github.com/laravel/boost) | `2.10.4` | 3.7k | **[A](tools/boost.md)** | 🔑 `AS-002` ×8, 🗝️ `AS-010` ×8, ⚡ `AS-011` ×7, `AS-014` ×8 | Nov 1 |
 | [core](https://github.com/opensumi/core) | `3.9.0` | 3.7k | **[B](tools/core.md)** | 🔑 `AS-002` ×2, 📐 `AS-003`, ⚡ `AS-011` ×2, `AS-014` ×2 | Nov 1 |
 | [isnow890-naver-search-mcp](https://github.com/isnow890/naver-search-mcp) | `1.0.47` | 3.7k/mo | **[A](tools/isnow890-naver-search-mcp.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×12 | Oct 15 |
 | [langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) | `langchain-…` | 3.6k | **[B](tools/langchain-mcp-adapters.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×9, `AS-014` ×10, 📐 `AS-003` ×2 | Oct 15 |
 | [antigravity-awesome-skills](https://github.com/sickn33/antigravity-awesome-skills) | `13.12.0` | 3.6k/mo | **[A](tools/antigravity-awesome-skills.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
-| [google-workspace-mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | `2.8.0` | 3.6k | **[A](tools/google-workspace-mcp.md)** | `AS-014` ×10, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [redamon](https://github.com/samugit83/redamon) | `8.0.3` | 3.6k | **[I](tools/redamon.md)** | `AS-018` | Dec 4 |
+| [google-workspace-mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | `2.8.0` | 3.6k | **[A](tools/google-workspace-mcp.md)** | `AS-014` ×10, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [redamon](https://github.com/samugit83/redamon) | `8.0.3` | 3.6k | **[I](tools/redamon.md)** | `AS-018` | Dec 5 |
 | [mcp-chinese-getting-started-guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | `sha-a911d8…` | 3.6k | **[A](tools/mcp-chinese-getting-started-guide.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
 | [py-xiaozhi](https://github.com/huangjunsen0406/py-xiaozhi) | `1.1.8` | 3.6k | **[I](tools/py-xiaozhi.md)** | ✅ None | Mar 18 |
-| [punitarani-fli](https://github.com/punitarani/fli) | `0.11.1` | 3.5k | **[A](tools/punitarani-fli.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [punitarani-fli](https://github.com/punitarani/fli) | `0.11.1` | 3.5k | **[A](tools/punitarani-fli.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [fli](https://github.com/punitarani/fli) | `0.9.0` | 3.5k | **[A](tools/fli.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
-| [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | `0.3.0` | 3.5k | **[I](tools/postgres-mcp.md)** | `AS-018` | Dec 4 |
+| [postgres-mcp](https://github.com/crystaldba/postgres-mcp) | `0.3.0` | 3.5k | **[I](tools/postgres-mcp.md)** | `AS-018` | Dec 5 |
 | [mcp-database-server](https://github.com/executeautomation/mcp-database-server) | `1.1.0` | 3.5k/mo | **[B](tools/mcp-database-server.md)** | `AS-012`, 🔑 `AS-002` ×6, `AS-014` ×6, ⚡ `AS-011` ×3 | Oct 15 |
-| [ollama-mcp](https://github.com/rawveg/ollama-mcp) | `2.1.0` | 3.5k/mo | **[A](tools/ollama-mcp.md)** | `AS-014` ×13, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4 | Dec 4 |
+| [ollama-mcp](https://github.com/rawveg/ollama-mcp) | `2.1.0` | 3.5k/mo | **[A](tools/ollama-mcp.md)** | `AS-014` ×13, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4 | Dec 5 |
 | [mcp-server-code-runner](https://github.com/formulahendry/mcp-server-code-runner) | `0.1.8` | 3.5k/mo | **[C](tools/mcp-server-code-runner.md)** | ⚡ `AS-006`, `AS-014` | Oct 15 |
 | [vibheksoni-stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) | `0.2.5` | 3.4k | **[B](tools/vibheksoni-stealth-browser-mcp.md)** | `AS-012`, `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) | `0.2.5` | 3.4k | **[A](tools/stealth-browser-mcp.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
-| [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | `0.8.2` | 3.3k | **[A](tools/arxiv-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 4 |
-| [agent-scan](https://github.com/snyk/agent-scan) | `0.7.2` | 3.3k | **[A](tools/agent-scan.md)** | `AS-014` ×5 | Dec 4 |
-| [cortex](https://github.com/cortex-docs/cortex) | `0.1.36` | 3.3k | **[A](tools/cortex.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×7, `AS-014` ×30 | Dec 4 |
-| [paper-search-mcp](https://github.com/openags/paper-search-mcp) | `0.1.4` | 3.3k | **[A](tools/paper-search-mcp.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×12, `AS-014` ×13 | Dec 4 |
-| [aoci-code](https://github.com/aoci-spec/aoci-code) | `0.2.0-rc12` | 3.2k | **[I](tools/aoci-code.md)** | `AS-018` | Dec 4 |
+| [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) | `0.8.2` | 3.3k | **[A](tools/arxiv-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 5 |
+| [agent-scan](https://github.com/snyk/agent-scan) | `0.7.2` | 3.3k | **[A](tools/agent-scan.md)** | `AS-014` ×5 | Dec 5 |
+| [cortex](https://github.com/cortex-docs/cortex) | `0.1.36` | 3.3k | **[A](tools/cortex.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×7, `AS-014` ×30 | Dec 5 |
+| [paper-search-mcp](https://github.com/openags/paper-search-mcp) | `0.1.4` | 3.3k | **[A](tools/paper-search-mcp.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×12, `AS-014` ×13 | Dec 5 |
+| [aoci-code](https://github.com/aoci-spec/aoci-code) | `0.2.0-rc12` | 3.2k | **[I](tools/aoci-code.md)** | `AS-018` | Dec 5 |
 | [open-connector](https://github.com/oomol-lab/open-connector) | `1.9.4` | 3.2k/mo | **[A](tools/open-connector.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Nov 1 |
 | [ddgs](https://github.com/deedy5/ddgs) | `9.14.4` | 3.1k | **[I](tools/ddgs.md)** | `AS-018` | Oct 15 |
 | [hyperbrowserai-mcp](https://github.com/hyperbrowserai/mcp) | `1.1.0` | 3.1k/mo | **[A](tools/hyperbrowserai-mcp.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×6, `AS-014` ×10 | Oct 15 |
-| [open-codex-computer-use](https://github.com/iFurySt/open-codex-computer-use) | `1.1.1` | 3.0k | **[A](tools/open-codex-computer-use.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Oct 17 |
 | [open-computer-use](https://github.com/iFurySt/open-computer-use) | `1.1.2` | 3.0k | **[A](tools/open-computer-use.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Oct 25 |
-| [supabase-mcp](https://github.com/supabase/mcp) | `0.7.0` | 3.0k | **[A](tools/supabase-mcp.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×29 | Dec 4 |
-| [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | `2.2.0` | 3.0k | **[C](tools/solidworks-automation-skill.md)** | 🔑 `AS-002` ×12, `AS-014` ×40, ⚡ `AS-006`, ⚡ `AS-011` ×3 | Dec 4 |
+| [open-codex-computer-use](https://github.com/iFurySt/open-codex-computer-use) | `1.1.1` | 3.0k | **[A](tools/open-codex-computer-use.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Oct 17 |
+| [supabase-mcp](https://github.com/supabase/mcp) | `0.7.0` | 3.0k | **[A](tools/supabase-mcp.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×29 | Dec 5 |
+| [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) | `2.2.0` | 3.0k | **[C](tools/solidworks-automation-skill.md)** | 🔑 `AS-002` ×12, `AS-014` ×40, ⚡ `AS-006`, ⚡ `AS-011` ×3 | Dec 5 |
 | [janwilmake-openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) | `1.2.0-beta04` | 2.9k/mo | **[A](tools/janwilmake-openapi-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
 | [solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | `1.1.2` | 2.8k | **[A](tools/solana-mcp-vybe.md)** | 🔑 `AS-002` ×14, `AS-014` ×16, ⚡ `AS-011` ×8 | Nov 1 |
 | [barryyip0625-mcp-discord](https://github.com/barryyip0625/mcp-discord) | `1.3.9` | 2.8k/mo | **[B](tools/barryyip0625-mcp-discord.md)** | `AS-012`, 🔑 `AS-002` ×12, `AS-014` ×22, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×4 | Oct 15 |
@@ -346,70 +345,69 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [meigen-ai-design-mcp](https://github.com/jau123/MeiGen-AI-Design-MCP) | `3.1.1` | 2.6k/mo | **[B](tools/meigen-ai-design-mcp.md)** | 🔑 `AS-002` ×18, ⚡ `AS-011` ×14, `AS-014` ×17, 📐 `AS-003` | Oct 15 |
 | [deepseek-mcp-server](https://github.com/DMontgomery40/deepseek-mcp-server) | `0.5.0` | 2.6k/mo | **[A](tools/deepseek-mcp-server.md)** | 🗝️ `AS-010`, `AS-014` | Oct 15 |
 | [infobip-plantuml-mcp-server](https://github.com/infobip/plantuml-mcp-server) | `0.2.4` | 2.6k/mo | **[A](tools/infobip-plantuml-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Oct 15 |
-| [assetopsbench](https://github.com/IBM/AssetOpsBench) | `neurips202…` | 2.6k | **[I](tools/assetopsbench.md)** | `AS-018` | Dec 4 |
-| [omnifocus-mcp](https://github.com/themotionmachine/OmniFocus-MCP) | `1.17.1` | 2.6k/mo | **[A](tools/omnifocus-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×12, ⚡ `AS-011` | Dec 4 |
-| [nitrostack](https://github.com/nitrocloudofficial/nitrostack) | `1.1.4-beta.1` | 2.6k | **[B](tools/nitrostack.md)** | 🔑 `AS-002` ×31, `AS-014` ×35, 📐 `AS-003`, ⚡ `AS-011` ×9 | Dec 4 |
+| [assetopsbench](https://github.com/IBM/AssetOpsBench) | `neurips202…` | 2.6k | **[I](tools/assetopsbench.md)** | `AS-018` | Dec 5 |
+| [omnifocus-mcp](https://github.com/themotionmachine/OmniFocus-MCP) | `1.17.1` | 2.6k/mo | **[A](tools/omnifocus-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×12, ⚡ `AS-011` | Dec 5 |
+| [nitrostack](https://github.com/nitrocloudofficial/nitrostack) | `1.1.4-beta.1` | 2.6k | **[B](tools/nitrostack.md)** | 🔑 `AS-002` ×31, `AS-014` ×35, 📐 `AS-003`, ⚡ `AS-011` ×9 | Dec 5 |
 | [paperbanana](https://github.com/llmsresearch/paperbanana) | `0.3.0` | 2.5k | **[A](tools/paperbanana.md)** | `AS-014` ×5, 🔑 `AS-002` | Oct 15 |
+| [poki](https://github.com/JosssphZhou/poki) | `0.1.1` | 2.5k | **[A](tools/poki.md)** | `AS-014` ×55, 🔑 `AS-002` ×13, ⚡ `AS-011` ×5 | Dec 5 |
 | [obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | `show` | 2.5k/mo | **[A](tools/obsidian-local-rest-api.md)** | `AS-014` | Nov 1 |
-| [poki](https://github.com/JosssphZhou/poki) | `0.1.1` | 2.5k | **[A](tools/poki.md)** | `AS-014` ×55, 🔑 `AS-002` ×13, ⚡ `AS-011` ×5 | Dec 4 |
-| [tailscale-mcp](https://github.com/HexSleeves/tailscale-mcp) | `1.3.4` | 2.5k/mo | **[I](tools/tailscale-mcp.md)** | `AS-018` | Dec 4 |
-| [youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) | `1.0.2` | 2.4k/mo | **[A](tools/youtube-mcp-server.md)** | `AS-014` ×16, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Dec 4 |
+| [tailscale-mcp](https://github.com/HexSleeves/tailscale-mcp) | `1.3.4` | 2.5k/mo | **[I](tools/tailscale-mcp.md)** | `AS-018` | Dec 5 |
+| [youtube-mcp-server](https://github.com/ZubeidHendricks/youtube-mcp-server) | `1.0.2` | 2.4k/mo | **[A](tools/youtube-mcp-server.md)** | `AS-014` ×16, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Dec 5 |
 | [mailtrap-mailtrap-mcp](https://github.com/mailtrap/mailtrap-mcp) | `0.3.0` | 2.4k/mo | **[A](tools/mailtrap-mailtrap-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×10 | Oct 15 |
-| [inspector](https://github.com/MCPJam/inspector) | `3.28.0` | 2.4k | **[C](tools/inspector.md)** | `AS-014` ×249, 🔑 `AS-002` ×160, ⚡ `AS-011` ×108, 📐 `AS-003` ×30, ⚡ `AS-006` ×35, 🗝️ `AS-010` ×6 | Dec 4 |
+| [inspector](https://github.com/MCPJam/inspector) | `3.28.0` | 2.4k | **[C](tools/inspector.md)** | `AS-014` ×249, 🔑 `AS-002` ×160, ⚡ `AS-011` ×108, 📐 `AS-003` ×30, ⚡ `AS-006` ×35, 🗝️ `AS-010` ×6 | Dec 5 |
 | [toolhive](https://github.com/stacklok/toolhive) | `0.39.0` | 2.4k | **[I](tools/toolhive.md)** | `AS-018` | Jul 17 |
-| [mcp-server](https://github.com/financial-datasets/mcp-server) | `99.0.0-dev` | 2.3k | **[I](tools/mcp-server.md)** | `AS-018` | Dec 4 |
-| [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | `0.1.3` | 2.3k | **[I](tools/kubernetes-mcp-server.md)** | `AS-018` | Dec 4 |
+| [mcp-server](https://github.com/financial-datasets/mcp-server) | `99.0.0-dev` | 2.3k | **[I](tools/mcp-server.md)** | `AS-018` | Dec 5 |
+| [kubernetes-mcp-server](https://github.com/containers/kubernetes-mcp-server) | `0.1.3` | 2.3k | **[I](tools/kubernetes-mcp-server.md)** | `AS-018` | Dec 5 |
 | [boss-agent-cli](https://github.com/can4hou6joeng4/boss-agent-cli) | `3.1.0` | 2.3k | **[C](tools/boss-agent-cli.md)** | 🔑 `AS-002` ×2, 📐 `AS-003`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` ×4 | Nov 1 |
 | [arc-kit](https://github.com/tractorjuice/arc-kit) | `6.18.3` | 2.3k | **[A](tools/arc-kit.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
+| [mcp-server-guide](https://github.com/figma/mcp-server-guide) | `2.2.124-fi…` | 2.3k | **[A](tools/mcp-server-guide.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
 | [unla](https://github.com/AmoyLab/Unla) | `0.10.0` | 2.3k | **[I](tools/unla.md)** | `AS-018` | Oct 15 |
 | [mcp-agent-mail](https://github.com/Dicklesworthstone/mcp_agent_mail) | `0.3.4` | 2.2k | **[A](tools/mcp-agent-mail.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×11, `AS-014` ×13, 🗝️ `AS-010` | Oct 15 |
-| [mcp-server-guide](https://github.com/figma/mcp-server-guide) | `2.2.124-fi…` | 2.2k | **[A](tools/mcp-server-guide.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 1 |
 | [memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp) | `0.2.1` | 2.2k/mo | **[A](tools/memory-bank-mcp.md)** | `AS-014` ×5, 🔑 `AS-002` ×4 | Oct 15 |
 | [skybridge](https://github.com/alpic-ai/skybridge) | `1.4.1` | 2.2k | **[I](tools/skybridge.md)** | `AS-018` | Sep 4 |
-| [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | `13.2.1` | 2.2k | **[I](tools/mcp-memory-service.md)** | `AS-018` | Dec 4 |
-| [printing-press-library](https://github.com/mvanhorn/printing-press-library) | `zotero-res…` | 2.2k | **[A](tools/printing-press-library.md)** | `AS-014` ×6, 🔑 `AS-002` | Dec 4 |
+| [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) | `13.2.2` | 2.2k | **[I](tools/mcp-memory-service.md)** | `AS-018` | Dec 5 |
+| [printing-press-library](https://github.com/mvanhorn/printing-press-library) | `zotero-res…` | 2.2k | **[A](tools/printing-press-library.md)** | `AS-014` ×6, 🔑 `AS-002` | Dec 5 |
 | [financial-modeling-prep-mcp-server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) | `2.6.10` | 2.2k/mo | **[A](tools/financial-modeling-prep-mcp-server.md)** | 🔑 `AS-002` ×47, ⚡ `AS-011` ×38, `AS-014` ×253 | Oct 15 |
 | [imbenrabi-financial-modeling-prep-mcp-server](https://github.com/imbenrabi/Financial-Modeling-Prep-MCP-Server) | `2.6.12` | 2.2k/mo | **[A](tools/imbenrabi-financial-modeling-prep-mcp-server.md)** | 🔑 `AS-002` ×47, ⚡ `AS-011` ×38, `AS-014` ×253 | Oct 15 |
-| [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) | `1.2.0-beta04` | 2.2k/mo | **[A](tools/openapi-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
-| [adr](https://github.com/uber/ADR) | `sensor-v1.…` | 2.2k | **[I](tools/adr.md)** | `AS-018` | Dec 4 |
-| [unreal-mcp](https://github.com/chongdashu/unreal-mcp) | `sha-4e5f00…` | 2.1k | **[I](tools/unreal-mcp.md)** | `AS-018` | Dec 4 |
+| [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) | `1.2.0-beta04` | 2.2k/mo | **[A](tools/openapi-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
+| [adr](https://github.com/uber/ADR) | `sensor-v1.…` | 2.2k | **[I](tools/adr.md)** | `AS-018` | Dec 5 |
+| [unreal-mcp](https://github.com/chongdashu/unreal-mcp) | `sha-4e5f00…` | 2.1k | **[I](tools/unreal-mcp.md)** | `AS-018` | Dec 5 |
 | [portel-dev-ncp](https://github.com/portel-dev/ncp) | `1.6.0` | 2.1k/mo | **[A](tools/portel-dev-ncp.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [mcp-router](https://github.com/mcp-router/mcp-router) | `0.6.3` | 2.1k | **[A](tools/mcp-router.md)** | 🔑 `AS-002`, `AS-014` ×2 | Oct 15 |
-| [gonavi](https://github.com/Syngnat/GoNavi) | `1.2.5` | 2.1k | **[I](tools/gonavi.md)** | `AS-018` | Dec 4 |
+| [gonavi](https://github.com/Syngnat/GoNavi) | `1.2.5` | 2.1k | **[I](tools/gonavi.md)** | `AS-018` | Dec 5 |
 | [office-word-mcp-server](https://github.com/GongRzhe/Office-Word-MCP-Server) | `1.1.11` | 2.1k | **[A](tools/office-word-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002` | Oct 15 |
 | [devdocs](https://github.com/cyberagiinc/DevDocs) | `0.1.0` | 2.1k | **[A](tools/devdocs.md)** | `AS-014` ×11, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Oct 15 |
 | [gateway](https://github.com/Portkey-AI/gateway) | `1.15.2` | 2.1k/mo | **[A](tools/gateway.md)** | `AS-014` ×15, 🗝️ `AS-010` ×14, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Nov 1 |
-| [video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | `3.3.0` | 2.0k | **[I](tools/video-search-and-summarization.md)** | `AS-018` | Dec 4 |
-| [mcp-sequentialthinking-tools](https://github.com/spences10/mcp-sequentialthinking-tools) | `0.1.1` | 2.0k/mo | **[A](tools/mcp-sequentialthinking-tools.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 4 |
+| [video-search-and-summarization](https://github.com/NVIDIA-AI-Blueprints/video-search-and-summarization) | `3.3.0` | 2.0k | **[I](tools/video-search-and-summarization.md)** | `AS-018` | Dec 5 |
+| [mcp-sequentialthinking-tools](https://github.com/spences10/mcp-sequentialthinking-tools) | `0.1.1` | 2.0k/mo | **[A](tools/mcp-sequentialthinking-tools.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 5 |
 | [lobehub](https://github.com/lobehub/lobehub) | `2.2.16-can…` | 2.0k/mo | **[I](tools/lobehub.md)** | `AS-018` | Aug 31 |
 | [burtthecoder-mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) | `1.0.27` | 2.0k/mo | **[A](tools/burtthecoder-mcp-shodan.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×7 | Oct 15 |
 | [openosint](https://github.com/OpenOSINT/OpenOSINT) | `2.32.0` | 2.0k | **[I](tools/openosint.md)** | `AS-018` | Oct 10 |
 | [trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | `1.11.2` | 1.9k | **[A](tools/trpc-agent-go.md)** | `AS-014` ×13, 🔑 `AS-002` ×4, 🗝️ `AS-010` ×12, ⚡ `AS-011` ×2 | Nov 1 |
+| [mirobody](https://github.com/thetahealth/mirobody) | `1.0.0` | 1.9k | **[A](tools/mirobody.md)** | `AS-014` ×12 | Oct 15 |
 | [matlab-mcp-core-server](https://github.com/matlab/matlab-mcp-core-server) | `0.9.0` | 1.9k | **[B](tools/matlab-mcp-core-server.md)** | `AS-012`, `AS-014` ×9, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Oct 15 |
-| [slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) | `1.3.0` | 1.9k | **[A](tools/slack-mcp-server.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 4 |
+| [slack-mcp-server](https://github.com/korotovsky/slack-mcp-server) | `1.3.0` | 1.9k | **[A](tools/slack-mcp-server.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 5 |
 | [mcp-brasil](https://github.com/Mcp-Brasil/mcp-brasil) | `0.14.0` | 1.9k | **[B](tools/mcp-brasil.md)** | `AS-012`, `AS-014` ×23, 🔑 `AS-002` ×9, ⚡ `AS-011` ×3 | Oct 15 |
 | [office-powerpoint-mcp-server](https://github.com/GongRzhe/Office-PowerPoint-MCP-Server) | `2.0.7` | 1.9k | **[A](tools/office-powerpoint-mcp-server.md)** | `AS-014` ×9, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Oct 15 |
 | [pentest-ai](https://github.com/0xSteph/pentest-ai) | `1.5.0` | 1.8k | **[A](tools/pentest-ai.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×8 | Nov 1 |
 | [deepseek-pp](https://github.com/zhu1090093659/deepseek-pp) | `1.14.0` | 1.8k | **[A](tools/deepseek-pp.md)** | 🗝️ `AS-010`, `AS-014` | Oct 15 |
 | [cve-mcp-server](https://github.com/mukul975/cve-mcp-server) | `0.2.0` | 1.8k | **[A](tools/cve-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, `AS-014` ×16 | Nov 1 |
 | [spec-workflow-mcp](https://github.com/Pimzino/spec-workflow-mcp) | `0.0.28` | 1.8k/mo | **[A](tools/spec-workflow-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×2 | Nov 1 |
-| [code-mode](https://github.com/universal-tool-calling-protocol/code-mode) | `1.0.6` | 1.8k | **[I](tools/code-mode.md)** | `AS-018` | Dec 4 |
+| [code-mode](https://github.com/universal-tool-calling-protocol/code-mode) | `1.0.6` | 1.8k | **[I](tools/code-mode.md)** | `AS-018` | Dec 5 |
 | [cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | `2.5.4` | 1.7k | **[A](tools/cli-agent-orchestrator.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Nov 1 |
 | [mcp-server-apple-events](https://github.com/FradSer/mcp-server-apple-events) | `1.4.0` | 1.7k/mo | **[A](tools/mcp-server-apple-events.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×5 | Oct 15 |
-| [best-of-agent-harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) | `mcp-v0.8.0` | 1.7k | **[I](tools/best-of-agent-harnesses.md)** | `AS-018` | Dec 4 |
-| [mcpjungle](https://github.com/mcpjungle/MCPJungle) | `0.1.14` | 1.6k | **[I](tools/mcpjungle.md)** | `AS-018` | Dec 4 |
+| [best-of-agent-harnesses](https://github.com/RyanAlberts/best-of-Agent-Harnesses) | `mcp-v0.8.0` | 1.7k | **[I](tools/best-of-agent-harnesses.md)** | `AS-018` | Dec 5 |
+| [mcpjungle](https://github.com/mcpjungle/MCPJungle) | `0.1.14` | 1.6k | **[I](tools/mcpjungle.md)** | `AS-018` | Dec 5 |
 | [datagouv-mcp](https://github.com/datagouv/datagouv-mcp) | `0.2.29` | 1.6k | **[I](tools/datagouv-mcp.md)** | `AS-018` | Oct 15 |
-| [mcptools](https://github.com/f/mcptools) | `0.7.1` | 1.6k | **[I](tools/mcptools.md)** | `AS-018` | Dec 4 |
+| [mcptools](https://github.com/f/mcptools) | `0.7.1` | 1.6k | **[I](tools/mcptools.md)** | `AS-018` | Dec 5 |
 | [bb-browser](https://github.com/epiral/bb-browser) | `0.14.0` | 1.6k/mo | **[A](tools/bb-browser.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
-| [mirobody](https://github.com/thetahealth/mirobody) | `1.0.0` | 1.6k | **[A](tools/mirobody.md)** | `AS-014` ×12 | Oct 15 |
-| [mcp-language-server](https://github.com/isaacphi/mcp-language-server) | `0.1.1` | 1.6k | **[I](tools/mcp-language-server.md)** | `AS-018` | Dec 4 |
-| [reactbits-mcp-server](https://github.com/ceorkm/reactbits-mcp-server) | `1.1.1` | 1.6k/mo | **[A](tools/reactbits-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [mcp-language-server](https://github.com/isaacphi/mcp-language-server) | `0.1.1` | 1.6k | **[I](tools/mcp-language-server.md)** | `AS-018` | Dec 5 |
 | [mcp-hub](https://github.com/ravitemer/mcp-hub) | `4.2.1` | 1.6k/mo | **[A](tools/mcp-hub.md)** | `AS-014` ×4, 🔑 `AS-002` ×2 | Nov 1 |
-| [duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | `0.7.0` | 1.6k | **[A](tools/duckduckgo-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | `0.7.0` | 1.6k | **[A](tools/duckduckgo-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [litterbox](https://github.com/BlackSnufkin/LitterBox) | `5.0.0` | 1.6k | **[I](tools/litterbox.md)** | `AS-018` | Oct 15 |
 | [mcp-server-qdrant](https://github.com/qdrant/mcp-server-qdrant) | `0.8.1` | 1.6k | **[A](tools/mcp-server-qdrant.md)** | `AS-014` ×11, 🔑 `AS-002` ×4, ⚡ `AS-011` | Nov 1 |
 | [imlewc-metabase-server](https://github.com/imlewc/metabase-server) | `0.1.0` | 1.6k/mo | **[A](tools/imlewc-metabase-server.md)** | `AS-014` ×12, 🔑 `AS-002` ×9, ⚡ `AS-011` ×6 | Oct 15 |
-| [terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) | `1.4.1` | 1.6k | **[I](tools/terraform-mcp-server.md)** | `AS-018` | Dec 4 |
+| [terraform-mcp-server](https://github.com/hashicorp/terraform-mcp-server) | `1.4.1` | 1.6k | **[I](tools/terraform-mcp-server.md)** | `AS-018` | Dec 5 |
 | [cantian-ai-bazi-mcp](https://github.com/cantian-ai/bazi-mcp) | `0.1.0` | 1.6k/mo | **[A](tools/cantian-ai-bazi-mcp.md)** | `AS-014` ×3 | Oct 15 |
 | [data-api-builder](https://github.com/Azure/data-api-builder) | `2.0.0-rc` | 1.6k | **[A](tools/data-api-builder.md)** | 🔑 `AS-002` ×39, `AS-014` ×55, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Oct 15 |
 | [ros-mcp-server](https://github.com/robotmcp/ros-mcp-server) | `3.1.2` | 1.5k | **[A](tools/ros-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` | Nov 1 |
@@ -420,17 +418,17 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [xiaozhi-esp32-server-java](https://github.com/joey-zhou/xiaozhi-esp32-server-java) | `4.1.0` | 1.4k | **[A](tools/xiaozhi-esp32-server-java.md)** | 🔑 `AS-002` | Mar 31 |
 | [helloggx-shadcn-vue-mcp](https://github.com/HelloGGX/shadcn-vue-mcp) | `1.0.1` | 1.4k/mo | **[A](tools/helloggx-shadcn-vue-mcp.md)** | `AS-014` ×6 | Oct 15 |
 | [mysql-mcp-server](https://github.com/designcomputer/mysql_mcp_server) | `0.2.2` | 1.4k | **[C](tools/mysql-mcp-server.md)** | 🔑 `AS-002` ×6, `AS-014` ×4, ⚡ `AS-011` | May 5 |
-| [open-reverselab](https://github.com/LING71671/open-reverselab) | `2.0.0` | 1.4k | **[A](tools/open-reverselab.md)** | `AS-014` ×38, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Nov 20 |
 | [meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) | `1.0.101` | 1.4k | **[I](tools/meta-ads-mcp.md)** | `AS-018` | Nov 18 |
+| [open-reverselab](https://github.com/LING71671/open-reverselab) | `2.0.0` | 1.4k | **[A](tools/open-reverselab.md)** | `AS-014` ×38, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Nov 20 |
 | [prismercloud](https://github.com/Prismer-AI/PrismerCloud) | `1.9.0` | 1.4k | **[B](tools/prismercloud.md)** | `AS-012`, `AS-014` ×12, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` ×2 | Oct 15 |
 | [radar](https://github.com/skyhook-io/radar) | `1.19.0` | 1.4k/mo | **[A](tools/radar.md)** | `AS-014` ×68, 🔑 `AS-002` ×20, ⚡ `AS-011` ×13 | Nov 1 |
 | [xmcp](https://github.com/basementstudio/xmcp) | `@xmcp-dev/…` | 1.4k | **[I](tools/xmcp.md)** | `AS-018` | Oct 19 |
 | [conorluddy-xc-mcp](https://github.com/conorluddy/xc-mcp) | `3.2.0` | 1.3k/mo | **[B](tools/conorluddy-xc-mcp.md)** | `AS-012`, 🔑 `AS-002` ×58, ⚡ `AS-011` ×34, `AS-014` ×77, 🗝️ `AS-010` | Oct 15 |
-| [jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | `2.2.6` | 1.3k | **[C](tools/jupyter-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×5, `AS-014` ×23, 🗝️ `AS-010` ×3, ⚡ `AS-006` ×2, 📐 `AS-003` | Dec 4 |
-| [cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) | `1.15.1` | 1.3k/mo | **[C](tools/cloakbrowser-mcp.md)** | `AS-014` ×27, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 3 |
+| [jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) | `2.2.6` | 1.3k | **[C](tools/jupyter-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×5, `AS-014` ×23, 🗝️ `AS-010` ×3, ⚡ `AS-006` ×2, 📐 `AS-003` | Dec 5 |
 | [todoist-mcp-server](https://github.com/abhiz123/todoist-mcp-server) | `0.1.0` | 1.3k/mo | **[A](tools/todoist-mcp-server.md)** | `AS-014` ×30, 🔑 `AS-002` ×17, ⚡ `AS-011` ×5 | Oct 15 |
 | [markmap-mcp-server](https://github.com/jinzcdev/markmap-mcp-server) | `0.1.1` | 1.3k/mo | **[B](tools/markmap-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×4, ⚡ `AS-011`, `AS-014` ×4 | Oct 15 |
-| [darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) | `0.1.1` | 1.3k/mo | **[A](tools/darknet-mcp-server.md)** | 🔑 `AS-002` ×26, ⚡ `AS-011` ×25, `AS-014` ×66, 🗝️ `AS-010` | Dec 4 |
+| [darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) | `0.1.1` | 1.3k/mo | **[A](tools/darknet-mcp-server.md)** | 🔑 `AS-002` ×26, ⚡ `AS-011` ×25, `AS-014` ×66, 🗝️ `AS-010` | Dec 5 |
+| [cloakbrowser-mcp](https://github.com/swimmwatch/cloakbrowser-mcp) | `1.15.1` | 1.3k/mo | **[C](tools/cloakbrowser-mcp.md)** | `AS-014` ×27, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 5 |
 | [cjo4m06-mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) | `1.0.21` | 1.3k/mo | **[B](tools/cjo4m06-mcp-shrimp-task-manager.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Oct 15 |
 | [mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) | `1.0.21` | 1.3k/mo | **[B](tools/mcp-shrimp-task-manager.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Oct 15 |
 | [reticle](https://github.com/reticlehq/reticle) | `3.9.0` | 1.3k | **[I](tools/reticle.md)** | `AS-018` | Nov 13 |
@@ -438,29 +436,29 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [iot-dc3](https://github.com/pnoker/iot-dc3) | `2026.10.10` | 1.3k | **[A](tools/iot-dc3.md)** | 🔑 `AS-002`, 🗝️ `AS-010` ×5, `AS-014` ×5 | Nov 1 |
 | [bernstein](https://github.com/sipyourdrink-ltd/bernstein) | `3.13.0` | 1.2k | **[C](tools/bernstein.md)** | `AS-014` ×14, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, ⚡ `AS-006` | Oct 15 |
 | [grafbase](https://github.com/grafbase/grafbase) | `sdk-0.27.4` | 1.2k | **[A](tools/grafbase.md)** | 🔑 `AS-002` ×3, `AS-014` ×3, ⚡ `AS-011` ×2 | Nov 10 |
-| [one-search-mcp](https://github.com/yokingma/one-search-mcp) | `1.2.4` | 1.2k/mo | **[A](tools/one-search-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 4 |
-| [mcp-open-library](https://github.com/8enSmith/mcp-open-library) | `1.3.0` | 1.2k/mo | **[A](tools/mcp-open-library.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×9 | Dec 4 |
+| [one-search-mcp](https://github.com/yokingma/one-search-mcp) | `1.2.4` | 1.2k/mo | **[A](tools/one-search-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 5 |
+| [mcp-open-library](https://github.com/8enSmith/mcp-open-library) | `1.3.0` | 1.2k/mo | **[A](tools/mcp-open-library.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×9 | Dec 5 |
 | [modular-rag-mcp-server](https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER) | `sha-f658c5…` | 1.2k | **[A](tools/modular-rag-mcp-server.md)** | 🔑 `AS-002` ×11, `AS-014` ×12, ⚡ `AS-011` | Nov 1 |
 | [better-chatbot](https://github.com/cgoinglove/better-chatbot) | `1.26.0` | 1.2k | **[A](tools/better-chatbot.md)** | 🔑 `AS-002` ×32, 🗝️ `AS-010` ×2, ⚡ `AS-011` ×14, `AS-014` ×75 | Oct 15 |
 | [f4ww4z-mcp-mysql-server](https://github.com/f4ww4z/mcp-mysql-server) | `0.1.0` | 1.2k/mo | **[A](tools/f4ww4z-mcp-mysql-server.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010`, ⚡ `AS-011` ×3, `AS-014` ×5 | Oct 15 |
 | [zen](https://github.com/sheshbabu/zen) | `1.5.0` | 1.2k | **[B](tools/zen.md)** | `AS-012`, `AS-014` ×11, 🔑 `AS-002` ×2, ⚡ `AS-011`, 🗝️ `AS-010` | Oct 15 |
 | [tencentcloudbase-cloudbase-ai-toolkit](https://github.com/TencentCloudBase/CloudBase-MCP) | `2.18.0` | 1.2k | **[A](tools/tencentcloudbase-cloudbase-ai-toolkit.md)** | `AS-014` ×19, 🔑 `AS-002` ×14, ⚡ `AS-011` ×8 | Oct 15 |
-| [northcinder](https://github.com/cinderline/northcinder) | `0.2.1` | 1.2k | **[I](tools/northcinder.md)** | `AS-018` | Oct 29 |
 | [mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | `3.0.0-prer…` | 1.2k | **[I](tools/mongodb-mcp-server.md)** | `AS-018` | Sep 9 |
+| [northcinder](https://github.com/cinderline/northcinder) | `0.2.1` | 1.2k | **[I](tools/northcinder.md)** | `AS-018` | Oct 29 |
 | [jason-tan-swe-railway-mcp](https://github.com/jason-tan-swe/railway-mcp) | `1.3.0` | 1.1k/mo | **[A](tools/jason-tan-swe-railway-mcp.md)** | 🔑 `AS-002` ×32, `AS-014` ×38, ⚡ `AS-011` ×13, 🗝️ `AS-010` | Oct 15 |
 | [alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | `2.4.0` | 1.1k | **[A](tools/alpaca-mcp-server.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011`, `AS-014` ×35 | Nov 1 |
 | [scrapeless-mcp-server](https://github.com/scrapeless-ai/scrapeless-mcp-server) | `0.4.9` | 1.1k/mo | **[A](tools/scrapeless-mcp-server.md)** | 🔑 `AS-002` ×24, `AS-014` ×25, ⚡ `AS-011` ×19 | Oct 15 |
 | [ronantakizawa-a11ymcp](https://github.com/ronantakizawa/a11ymcp) | `1.1.0` | 1.1k/mo | **[A](tools/ronantakizawa-a11ymcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Oct 15 |
 | [stackql](https://github.com/stackql/stackql) | `0.12.732` | 1.1k | **[I](tools/stackql.md)** | `AS-018` | Oct 15 |
-| [composio](https://github.com/ComposioHQ/composio) | `ersioning-…` | 1.1k/mo | **[A](tools/composio.md)** | `AS-014` ×9 | Dec 4 |
+| [composio](https://github.com/ComposioHQ/composio) | `ersioning-…` | 1.1k/mo | **[A](tools/composio.md)** | `AS-014` ×9 | Dec 5 |
 | [wisp-science](https://github.com/xuzhougeng/wisp-science) | `1.16.0` | 1.1k | **[C](tools/wisp-science.md)** | 🔑 `AS-002` ×11, `AS-014` ×16, ⚡ `AS-011` ×7, ⚡ `AS-006` | Oct 15 |
-| [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | `1.0.22` | 1.1k | **[I](tools/mcp-gateway-registry.md)** | `AS-018` | Dec 4 |
+| [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry) | `1.0.22` | 1.1k | **[I](tools/mcp-gateway-registry.md)** | `AS-018` | Dec 5 |
 | [greirson-mcp-todoist](https://github.com/greirson/mcp-todoist) | `1.0.3` | 1.1k/mo | **[A](tools/greirson-mcp-todoist.md)** | `AS-014` ×19, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
 | [stanislavlysenko0912-todoist-mcp-server](https://github.com/stanislavlysenko0912/todoist-mcp-server) | `1.3.4` | 1.0k/mo | **[A](tools/stanislavlysenko0912-todoist-mcp-server.md)** | `AS-014` ×30, 🔑 `AS-002` ×17, ⚡ `AS-011` ×5 | Oct 15 |
 | [rashidazarang-airtable-mcp](https://github.com/rashidazarang/airtable-mcp) | `4.0.0` | 1.0k/mo | **[A](tools/rashidazarang-airtable-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×14, ⚡ `AS-011` ×8 | Oct 15 |
 | [supadata-ai-mcp](https://github.com/supadata-ai/mcp) | `1.2.2` | 987/mo | **[A](tools/supadata-ai-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×9 | Oct 15 |
-| [mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) | `2.6.13` | 986 | **[A](tools/mcp-server-excel.md)** | `AS-014` ×18, 🔑 `AS-002` ×11, ⚡ `AS-011` ×4 | Dec 4 |
-| [octocode](https://github.com/bgauryy/octocode) | `5.0.0` | 975 | **[A](tools/octocode.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×10 | Dec 4 |
+| [mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) | `2.6.13` | 985 | **[A](tools/mcp-server-excel.md)** | `AS-014` ×18, 🔑 `AS-002` ×11, ⚡ `AS-011` ×4 | Dec 5 |
+| [octocode](https://github.com/bgauryy/octocode) | `5.0.0` | 976 | **[A](tools/octocode.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×10 | Dec 5 |
 | [bgauryy-octocode-mcp](https://github.com/bgauryy/octocode-mcp) | `5.0.0` | 967 | **[A](tools/bgauryy-octocode-mcp.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×10 | Oct 15 |
 | [mcp-sequential-thinking](https://github.com/arben-adm/mcp-sequential-thinking) | `0.7.0` | 961 | **[A](tools/mcp-sequential-thinking.md)** | `AS-014` | Oct 15 |
 | [shaikhspeare-wanderlog-mcp](https://github.com/shaikhspeare/wanderlog-mcp) | `0.2.0` | 941/mo | **[A](tools/shaikhspeare-wanderlog-mcp.md)** | `AS-014` ×13, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4 | Oct 15 |
@@ -468,66 +466,65 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [mcp-bridge](https://github.com/SecretiveShell/MCP-Bridge) | `0.5.1` | 922 | **[A](tools/mcp-bridge.md)** | 🗝️ `AS-010` ×2, `AS-014` | Nov 1 |
 | [graphlit-mcp-server](https://github.com/graphlit/graphlit-mcp-server) | `1.0.1` | 919/mo | **[I](tools/graphlit-mcp-server.md)** | `AS-018` | Oct 15 |
 | [sandbase-cli](https://github.com/sandbaseai/cli/tree/v0.1.17) | `0.1.17` | 914/mo | **[A](tools/sandbase-cli.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Sep 1 |
-| [unity-mcp-server](https://github.com/AnkleBreaker-Studio/unity-mcp-server) | `2.36.0` | 910/mo | **[C](tools/unity-mcp-server.md)** | `AS-014` ×80, 🔑 `AS-002` ×21, ⚡ `AS-011` ×11, ⚡ `AS-006` | Dec 4 |
+| [unity-mcp-server](https://github.com/AnkleBreaker-Studio/unity-mcp-server) | `2.36.0` | 910/mo | **[C](tools/unity-mcp-server.md)** | `AS-014` ×80, 🔑 `AS-002` ×21, ⚡ `AS-011` ×11, ⚡ `AS-006` | Dec 5 |
 | [mcp-installer](https://github.com/anaisbetts/mcp-installer) | `0.5.0` | 906/mo | **[A](tools/mcp-installer.md)** | 🔑 `AS-002` ×2, `AS-014` ×2 | Oct 15 |
-| [mcp-kali-server](https://github.com/Wh0am123/MCP-Kali-Server) | `security` | 889 | **[I](tools/mcp-kali-server.md)** | `AS-018` | Dec 4 |
+| [mcp-kali-server](https://github.com/Wh0am123/MCP-Kali-Server) | `security` | 890 | **[I](tools/mcp-kali-server.md)** | `AS-018` | Dec 5 |
 | [octagon-mcp-server](https://github.com/OctagonAI/octagon-mcp-server) | `1.1.0` | 887/mo | **[B](tools/octagon-mcp-server.md)** | `AS-012`, `AS-014` ×8, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Oct 15 |
 | [signal8-mcp](https://github.com/signal8ai/signal8-mcp) | `0.20.0` | 887/mo | **[B](tools/signal8-mcp.md)** | 🔑 `AS-002` ×68, ⚡ `AS-011` ×50, `AS-014` ×113, 📐 `AS-003` ×13 | Nov 19 |
-| [metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) | `0.2.3` | 864 | **[I](tools/metatrader-mcp-server.md)** | `AS-018` | Dec 4 |
-| [ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) | `1.5.0` | 863/mo | **[I](tools/ntfy-me-mcp.md)** | `AS-018` | Dec 4 |
+| [metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) | `0.2.3` | 865 | **[I](tools/metatrader-mcp-server.md)** | `AS-018` | Dec 5 |
 | [browser-use-mcp-server](https://github.com/kontext-security/browser-use-mcp-server) | `1.0.3` | 849 | **[A](tools/browser-use-mcp-server.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
 | [anythingmcp](https://github.com/HelpCode-ai/anythingmcp) | `0.12.0` | 846 | **[A](tools/anythingmcp.md)** | `AS-014` ×10 | Oct 15 |
 | [recraft-ai-mcp-recraft-server](https://github.com/recraft-ai/mcp-recraft-server) | `1.6.5` | 846/mo | **[A](tools/recraft-ai-mcp-recraft-server.md)** | `AS-014` ×9, 🔑 `AS-002` ×2 | Oct 15 |
 | [golf](https://github.com/golf-mcp/golf) | `0.4.1` | 841 | **[A](tools/golf.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Nov 1 |
 | [mcp-client-for-ollama](https://github.com/jonigl/mcp-client-for-ollama) | `0.33.3` | 841 | **[B](tools/mcp-client-for-ollama.md)** | `AS-012`, 🔑 `AS-002` ×9, ⚡ `AS-011` ×9, `AS-014` ×10, 📐 `AS-003` ×2 | Oct 15 |
 | [kubectl-mcp-server](https://github.com/rohitg00/kubectl-mcp-server) | `2.0.0` | 839/mo | **[A](tools/kubectl-mcp-server.md)** | `AS-014` ×26, 🔑 `AS-002` ×5, ⚡ `AS-011` ×4 | Nov 5 |
-| [supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server) | `0.4` | 837 | **[A](tools/supabase-mcp-server.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×29 | Dec 4 |
+| [supabase-mcp-server](https://github.com/alexander-zuev/supabase-mcp-server) | `0.4` | 837 | **[A](tools/supabase-mcp-server.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×29 | Dec 5 |
 | [mnemox-ai-idea-reality-mcp](https://github.com/mnemox-ai/idea-reality-mcp) | `0.5.0` | 832 | **[A](tools/mnemox-ai-idea-reality-mcp.md)** | `AS-014` | Oct 15 |
-| [godot-mcp](https://github.com/Coding-Solo/godot-mcp) | `0.1.1` | 831/mo | **[A](tools/godot-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×14 | Dec 4 |
+| [godot-mcp](https://github.com/Coding-Solo/godot-mcp) | `0.1.1` | 831/mo | **[A](tools/godot-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×14 | Dec 5 |
 | [agent-qa](https://github.com/vostride/agent-qa) | `0.1.21` | 822 | **[B](tools/agent-qa.md)** | 🔑 `AS-002` ×58, ⚡ `AS-011` ×31, `AS-014` ×109, 🗝️ `AS-010` ×4, 📐 `AS-003` ×2 | Oct 15 |
 | [infranodus-mcp-server-infranodus](https://github.com/infranodus/mcp-server-infranodus) | `1.6.1` | 813/mo | **[B](tools/infranodus-mcp-server-infranodus.md)** | `AS-012`, 🔑 `AS-002` ×38, ⚡ `AS-011` ×24, `AS-014` ×40 | Oct 15 |
 | [vllora](https://github.com/vllora/vllora) | `.4.0-prere…` | 810 | **[A](tools/vllora.md)** | `AS-014` | Oct 15 |
-| [mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) | `0.3.0` | 759 | **[A](tools/mcp-server-docker.md)** | 🔑 `AS-002` ×4, `AS-014` ×5 | Nov 1 |
+| [mcp-server-docker](https://github.com/ckreiling/mcp-server-docker) | `0.3.0` | 761 | **[A](tools/mcp-server-docker.md)** | 🔑 `AS-002` ×4, `AS-014` ×5 | Nov 1 |
 | [polymarket-mcp-server](https://github.com/caiovicentino/polymarket-mcp-server) | `0.2.0` | 753 | **[A](tools/polymarket-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Nov 1 |
-| [mcp-proxy](https://github.com/tbxark/mcp-proxy) | `1.6.0` | 750 | **[I](tools/mcp-proxy.md)** | `AS-018` | Dec 4 |
+| [mcp-proxy](https://github.com/tbxark/mcp-proxy) | `1.6.0` | 750 | **[I](tools/mcp-proxy.md)** | `AS-018` | Dec 5 |
 | [8ensmith-mcp-open-library](https://github.com/8enSmith/mcp-open-library) | `1.0.2` | 742/mo | **[B](tools/8ensmith-mcp-open-library.md)** | `AS-012`, 🔑 `AS-002` ×7, ⚡ `AS-011` ×6, `AS-014` ×9 | Oct 15 |
-| [mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) | `0.4.6` | 741 | **[I](tools/mcp-server-elasticsearch.md)** | `AS-018` | Dec 4 |
+| [mcp-server-elasticsearch](https://github.com/elastic/mcp-server-elasticsearch) | `0.4.6` | 741 | **[I](tools/mcp-server-elasticsearch.md)** | `AS-018` | Dec 5 |
 | [mcp-nest](https://github.com/rekog-labs/MCP-Nest) | `2.0.9` | 735 | **[A](tools/mcp-nest.md)** | `AS-014` ×17, 🔑 `AS-002` ×5, ⚡ `AS-011` ×2 | Nov 1 |
 | [apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server) | `3.0.0` | 718 | **[I](tools/apktool-mcp-server.md)** | ✅ None | Mar 18 |
 | [jjlabsio-korea-stock-mcp](https://github.com/jjlabsio/korea-stock-mcp) | `1.4.0` | 708/mo | **[B](tools/jjlabsio-korea-stock-mcp.md)** | `AS-012`, `AS-014` ×13 | Oct 15 |
 | [xcode-mcp-server](https://github.com/r-huijts/xcode-mcp-server) | `1.0.3` | 703/mo | **[A](tools/xcode-mcp-server.md)** | 🔑 `AS-002` ×12, `AS-014` ×18, ⚡ `AS-011` ×2 | Oct 15 |
-| [docfork-docfork](https://github.com/docfork/docfork) | `2.1.0` | 700/mo | **[A](tools/docfork-docfork.md)** | 🔑 `AS-002` ×2, 🗝️ `AS-010`, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
 | [docfork-mcp](https://github.com/docfork/docfork) | `2.1.0` | 700/mo | **[A](tools/docfork-mcp.md)** | 🔑 `AS-002` ×2, 🗝️ `AS-010`, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
+| [docfork-docfork](https://github.com/docfork/docfork) | `2.1.0` | 700/mo | **[A](tools/docfork-docfork.md)** | 🔑 `AS-002` ×2, 🗝️ `AS-010`, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
 | [ui-tars-desktop](https://github.com/bytedance/UI-TARS-desktop) | `0.3.1` | 700/mo | **[I](tools/ui-tars-desktop.md)** | `AS-018` | Nov 9 |
-| [mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) | `0.11.1` | 699 | **[I](tools/mcp-filesystem-server.md)** | `AS-018` | Dec 4 |
+| [mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) | `0.11.1` | 699 | **[I](tools/mcp-filesystem-server.md)** | `AS-018` | Dec 5 |
 | [invisible-playwright-mcp](https://github.com/feder-cr/invisible_playwright_mcp) | `0.72.3` | 692 | **[A](tools/invisible-playwright-mcp.md)** | 🔑 `AS-002` ×10, `AS-014` ×8, ⚡ `AS-011` ×2 | Oct 21 |
 | [yuna0x0-anilist-mcp](https://github.com/yuna0x0/anilist-mcp) | `1.4.0` | 690/mo | **[A](tools/yuna0x0-anilist-mcp.md)** | `AS-014` ×44, 🔑 `AS-002` ×16, ⚡ `AS-011` ×8 | Oct 15 |
-| [biomcp](https://github.com/genomoncology/biomcp) | `0.9.3` | 689 | **[A](tools/biomcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 4 |
+| [biomcp](https://github.com/genomoncology/biomcp) | `0.9.3` | 690 | **[A](tools/biomcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 5 |
 | [opencode-studio](https://github.com/Microck/opencode-studio) | `2.4.5` | 685/mo | **[B](tools/opencode-studio.md)** | `AS-012`, 🔑 `AS-002` ×4, `AS-014` ×5, ⚡ `AS-011` ×2 | Oct 15 |
 | [laravel-restify](https://github.com/BinarCode/laravel-restify) | `10.5.0` | 682 | **[A](tools/laravel-restify.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Nov 1 |
 | [mcp-client-cli](https://github.com/adhikasp/mcp-client-cli) | `1.0.5` | 675 | **[B](tools/mcp-client-cli.md)** | `AS-012`, 🔑 `AS-002` ×3, `AS-014` ×5, ⚡ `AS-011` ×2 | Oct 15 |
-| [tunnel-client](https://github.com/openai/tunnel-client) | `0.0.22` | 671 | **[I](tools/tunnel-client.md)** | `AS-018` | Dec 4 |
+| [tunnel-client](https://github.com/openai/tunnel-client) | `0.0.22` | 673 | **[I](tools/tunnel-client.md)** | `AS-018` | Dec 5 |
 | [mario-andreschak-mcp-abap-abap-adt-api](https://github.com/mario-andreschak/mcp-abap-abap-adt-api) | `0.1.1` | 669/mo | **[B](tools/mario-andreschak-mcp-abap-abap-adt-api.md)** | `AS-012`, 🔑 `AS-002` ×3, `AS-014` ×3 | Oct 15 |
 | [home-assistant-vibecode-agent](https://github.com/Coolver/home-assistant-vibecode-agent) | `2.10.50` | 663 | **[A](tools/home-assistant-vibecode-agent.md)** | 🔑 `AS-002` ×7, `AS-014` ×8, ⚡ `AS-011` | Nov 1 |
-| [dexto](https://github.com/truffle-ai/dexto) | `1.22.5` | 663 | **[I](tools/dexto.md)** | `AS-018` | Dec 4 |
-| [mcp-server-weread](https://github.com/freestylefly/mcp-server-weread) | `0.2.2` | 655/mo | **[A](tools/mcp-server-weread.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [mcp-redis](https://github.com/redis/mcp-redis) | `0.5.1` | 649 | **[I](tools/mcp-redis.md)** | `AS-018` | Dec 4 |
+| [dexto](https://github.com/truffle-ai/dexto) | `1.22.5` | 663 | **[I](tools/dexto.md)** | `AS-018` | Dec 5 |
+| [mcp-server-weread](https://github.com/freestylefly/mcp-server-weread) | `0.2.2` | 655/mo | **[A](tools/mcp-server-weread.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [mcp-redis](https://github.com/redis/mcp-redis) | `0.5.1` | 648 | **[I](tools/mcp-redis.md)** | `AS-018` | Dec 5 |
 | [wenyan-mcp](https://github.com/caol64/wenyan-mcp) | `2.0.1` | 641/mo | **[A](tools/wenyan-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011`, `AS-014` ×4 | Oct 15 |
 | [synapse-ai](https://github.com/synapseorch-ai/synapse-ai) | `1.9.3` | 635/mo | **[A](tools/synapse-ai.md)** | `AS-014` ×80, 🔑 `AS-002` ×11, ⚡ `AS-011` | Nov 1 |
-| [dbt-mcp](https://github.com/dbt-labs/dbt-mcp) | `2.10.4` | 626 | **[B](tools/dbt-mcp.md)** | 🔑 `AS-002` ×27, ⚡ `AS-011` ×22, `AS-014` ×40, 📐 `AS-003` ×10 | Dec 4 |
+| [dbt-mcp](https://github.com/dbt-labs/dbt-mcp) | `2.10.4` | 626 | **[B](tools/dbt-mcp.md)** | 🔑 `AS-002` ×27, ⚡ `AS-011` ×22, `AS-014` ×40, 📐 `AS-003` ×10 | Dec 5 |
 | [mcp-server-ccxt](https://github.com/doggybee/mcp-server-ccxt) | `1.2.1` | 621/mo | **[A](tools/mcp-server-ccxt.md)** | `AS-014` ×24, 🗝️ `AS-010` ×11, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [jezweb-twenty-mcp](https://github.com/jezweb/twenty-mcp) | `1.3.0` | 615/mo | **[A](tools/jezweb-twenty-mcp.md)** | `AS-014` ×6, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Oct 15 |
 | [claude-code-skills](https://github.com/levnikolaevich/claude-code-skills) | `2026.05.06` | 598 | **[B](tools/claude-code-skills.md)** | `AS-012`, `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
 | [ainativelang](https://github.com/sbhooley/ainativelang) | `1.8.0` | 596 | **[A](tools/ainativelang.md)** | `AS-014` ×19, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4 | Oct 15 |
-| [mcp-server-gateway](https://github.com/harish-gaggar/mcp-server-gateway) | `1.0.0` | 583 | **[I](tools/mcp-server-gateway.md)** | `AS-018` | Dec 4 |
+| [mcp-server-gateway](https://github.com/harish-gaggar/mcp-server-gateway) | `1.0.0` | 583 | **[I](tools/mcp-server-gateway.md)** | `AS-018` | Dec 5 |
 | [erudika-para](https://github.com/Erudika/para) | `1.52.3` | 576 | **[A](tools/erudika-para.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [rails-mcp-server](https://github.com/maquina-app/rails-mcp-server) | `2.0.0` | 573 | **[A](tools/rails-mcp-server.md)** | `AS-014` ×76, 🔑 `AS-002` ×25, ⚡ `AS-011` ×12 | Nov 1 |
 | [sap-ai-mcp-servers](https://github.com/marianfoo/sap-ai-mcp-servers) | `1.0.0` | 568 | **[A](tools/sap-ai-mcp-servers.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×10, `AS-014` ×20 | Nov 1 |
 | [n8n-claw](https://github.com/freddy-schuetz/n8n-claw) | `1.9.2` | 564 | **[A](tools/n8n-claw.md)** | `AS-014` ×27, 🔑 `AS-002` ×21, ⚡ `AS-011` ×9, 🗝️ `AS-010` | Nov 1 |
 | [dart-mcp-server](https://github.com/its-dart/dart-mcp-server) | `0.2.1` | 563/mo | **[B](tools/dart-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×20, `AS-014` ×29, ⚡ `AS-011` ×2, 📐 `AS-003` | Oct 15 |
 | [ida-mcp-server](https://github.com/MxIris-Reverse-Engineering/ida-mcp-server) | `0.3.4` | 550 | **[I](tools/ida-mcp-server.md)** | ✅ None | Mar 18 |
-| [mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | `1.1.1` | 547 | **[A](tools/mcp-server-motherduck.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011`, `AS-014` ×5 | Dec 4 |
-| [pg-mcp-server](https://github.com/stuzero/pg-mcp-server) | `0.3.0` | 541 | **[I](tools/pg-mcp-server.md)** | `AS-018` | Dec 4 |
+| [mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) | `1.1.1` | 547 | **[A](tools/mcp-server-motherduck.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011`, `AS-014` ×5 | Dec 5 |
+| [pg-mcp-server](https://github.com/stuzero/pg-mcp-server) | `0.3.0` | 541 | **[I](tools/pg-mcp-server.md)** | `AS-018` | Dec 5 |
 | [evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) | `2.0.4` | 535/mo | **[A](tools/evm-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×2 | Oct 15 |
 | [prometheus-mcp-server](https://github.com/pab1it0/prometheus-mcp-server) | `1.6.2` | 526 | **[A](tools/prometheus-mcp-server.md)** | `AS-014` ×6, 🔑 `AS-002` ×2 | Nov 1 |
 | [mcp-server-siri-shortcuts](https://github.com/dvcrn/mcp-server-siri-shortcuts) | `1.1.0` | 521/mo | **[A](tools/mcp-server-siri-shortcuts.md)** | `AS-014` ×3, ⚡ `AS-006` | Oct 15 |
@@ -535,29 +532,29 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [mcp-server-bash-sdk](https://github.com/muthuishere/mcp-server-bash-sdk) | `0.4.1` | 517 | **[A](tools/mcp-server-bash-sdk.md)** | `AS-014` ×3 | Nov 25 |
 | [spotify-mcp-server](https://github.com/marcelmarais/spotify-mcp-server) | `1.0.0` | 515 | **[A](tools/spotify-mcp-server.md)** | 🔑 `AS-002`, `AS-014` | Oct 15 |
 | [roam-code](https://github.com/Cranot/roam-code) | `13.6.1` | 515 | **[B](tools/roam-code.md)** | `AS-012`, 🔑 `AS-002` ×8, ⚡ `AS-011` ×6, `AS-014` ×11 | Oct 15 |
-| [lunar](https://github.com/TheLunarCompany/lunar) | `lunar-ts-i…` | 509 | **[I](tools/lunar.md)** | `AS-018` | Dec 4 |
+| [lunar](https://github.com/TheLunarCompany/lunar) | `lunar-ts-i…` | 509 | **[I](tools/lunar.md)** | `AS-018` | Dec 5 |
 | [copilot-mcp](https://github.com/VikashLoomba/copilot-mcp) | `0.0.97` | 508 | **[A](tools/copilot-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×7, 🗝️ `AS-010` | Nov 1 |
-| [web-agent-protocol](https://github.com/OTA-Tech-AI/web-agent-protocol) | `wap-replay…` | 508 | **[I](tools/web-agent-protocol.md)** | `AS-018` | Dec 4 |
+| [web-agent-protocol](https://github.com/OTA-Tech-AI/web-agent-protocol) | `wap-replay…` | 508 | **[I](tools/web-agent-protocol.md)** | `AS-018` | Dec 5 |
 | [deuz-sdk](https://github.com/Deuz-AI/Deuz-SDK) | `2.0.0` | 504 | **[A](tools/deuz-sdk.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Oct 15 |
-| [mcp-server-fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | `2.6.0` | 493/mo | **[A](tools/mcp-server-fetch.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 4 |
+| [mcp-server-fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | `2.6.0` | 493/mo | **[A](tools/mcp-server-fetch.md)** | 🔑 `AS-002` ×14, `AS-014` ×14, ⚡ `AS-011` | Dec 5 |
 | [db-mcp-server](https://github.com/FreePeak/db-mcp-server) | `1.8.0` | 487 | **[I](tools/db-mcp-server.md)** | ✅ None | Mar 18 |
 | [opik-mcp](https://github.com/comet-ml/opik-mcp) | `2.0.1` | 485/mo | **[A](tools/opik-mcp.md)** | `AS-014` ×10, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
-| [mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) | `1.0.10` | 469 | **[B](tools/mcp-teams-server.md)** | `AS-012`, `AS-014` ×26, 🔑 `AS-002` ×7, 🗝️ `AS-010` ×3, ⚡ `AS-011` ×6 | Oct 15 |
+| [mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) | `1.0.10` | 470 | **[B](tools/mcp-teams-server.md)** | `AS-012`, `AS-014` ×26, 🔑 `AS-002` ×7, 🗝️ `AS-010` ×3, ⚡ `AS-011` ×6 | Oct 15 |
 | [quickbooks-online-mcp-server](https://github.com/intuit/quickbooks-online-mcp-server) | `0.0.1` | 458 | **[B](tools/quickbooks-online-mcp-server.md)** | `AS-012`, `AS-014` ×292, 🔑 `AS-002` ×270, ⚡ `AS-011` ×137 | Oct 15 |
 | [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) | `3.8.0` | 454/mo | **[A](tools/md2wechat-skill.md)** | 🔑 `AS-002` ×2, `AS-014` ×6 | Nov 1 |
 | [mcp-documentation-server](https://github.com/andrea9293/mcp-documentation-server) | `1.14.0` | 453/mo | **[B](tools/mcp-documentation-server.md)** | `AS-012`, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×9 | Oct 15 |
-| [marm-memory](https://github.com/Lyellr88/marm-memory) | `2.60.1` | 439 | **[A](tools/marm-memory.md)** | `AS-014` ×16, 🔑 `AS-002` ×2 | Dec 4 |
+| [marm-memory](https://github.com/Lyellr88/marm-memory) | `2.60.1` | 439 | **[A](tools/marm-memory.md)** | `AS-014` ×16, 🔑 `AS-002` ×2 | Dec 5 |
 | [marm-systems](https://github.com/Lyellr88/MARM-Systems) | `2.18.0` | 439 | **[A](tools/marm-systems.md)** | `AS-014` ×7, 🔑 `AS-002` | Oct 15 |
 | [mcp-odoo](https://github.com/erpipe-org/mcp-odoo) | `1.3.2` | 439 | **[A](tools/mcp-odoo.md)** | `AS-014` ×6, 🔑 `AS-002` ×3, ⚡ `AS-011` | Nov 1 |
 | [k-jarzyna-mcp-miro](https://github.com/k-jarzyna/mcp-miro) | `1.0.9` | 438/mo | **[A](tools/k-jarzyna-mcp-miro.md)** | `AS-014` ×97, 🔑 `AS-002` ×53, ⚡ `AS-011` ×5 | Oct 15 |
 | [greatsumini-nanobanana-api-mcp](https://github.com/greatSumini/nanobanana-api-mcp) | `0.2.1` | 437/mo | **[A](tools/greatsumini-nanobanana-api-mcp.md)** | `AS-014` ×3 | Oct 15 |
 | [google-scholar-mcp-server](https://github.com/JackKuo666/Google-Scholar-MCP-Server) | `sha-738d60…` | 436 | **[A](tools/google-scholar-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Oct 15 |
 | [pv-bhat-vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server) | `2.7.6` | 427/mo | **[A](tools/pv-bhat-vibe-check-mcp-server.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
-| [mcpadapt](https://github.com/grll/mcpadapt) | `0.1.20` | 426 | **[I](tools/mcpadapt.md)** | `AS-018` | Dec 4 |
+| [mcpadapt](https://github.com/grll/mcpadapt) | `0.1.20` | 426 | **[I](tools/mcpadapt.md)** | `AS-018` | Dec 5 |
 | [mcp-email-server](https://github.com/ai-zerolab/mcp-email-server) | `0.10.1` | 424 | **[B](tools/mcp-email-server.md)** | `AS-012`, `AS-014` ×21, 🔑 `AS-002` ×18, ⚡ `AS-011` ×10 | Oct 15 |
 | [one-mcp](https://github.com/burugo/one-mcp) | `1.0.13` | 424 | **[B](tools/one-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4, 📐 `AS-003` ×2 | Nov 1 |
+| [mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo) | `0.9.0` | 423 | **[A](tools/mcp-server-odoo.md)** | `AS-014` ×6, 🔑 `AS-002` ×3, ⚡ `AS-011` | Nov 1 |
 | [nextcloud-mcp-server](https://github.com/cbcoutinho/nextcloud-mcp-server) | `0.119.0` | 419 | **[A](tools/nextcloud-mcp-server.md)** | 🔑 `AS-002` ×20, `AS-014` ×30, ⚡ `AS-011` ×3 | Oct 15 |
-| [mcp-server-odoo](https://github.com/ivnvxd/mcp-server-odoo) | `0.9.0` | 417 | **[A](tools/mcp-server-odoo.md)** | `AS-014` ×6, 🔑 `AS-002` ×3, ⚡ `AS-011` | Nov 1 |
 | [nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) | `0.4.5` | 411 | **[A](tools/nanobanana-mcp-server.md)** | `AS-014` ×3 | Oct 15 |
 | [comfyui-mcp-server](https://github.com/joenorton/comfyui-mcp-server) | `1.1.1` | 411 | **[I](tools/comfyui-mcp-server.md)** | `AS-018` | Oct 15 |
 | [n8n-workflow-builder](https://github.com/makafeli/n8n-workflow-builder) | `0.10.1` | 405/mo | **[B](tools/n8n-workflow-builder.md)** | `AS-014` ×23, 🔑 `AS-002` ×14, ⚡ `AS-011` ×4, 📐 `AS-003` ×2, 🗝️ `AS-010` | Oct 15 |
@@ -570,7 +567,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [veriteknik-pluggedin-mcp](https://github.com/VeriTeknik/pluggedin-mcp) | `2.0.0` | 396/mo | **[B](tools/veriteknik-pluggedin-mcp.md)** | `AS-012`, `AS-014` ×27, 🔑 `AS-002` ×9, ⚡ `AS-011` ×4 | Oct 15 |
 | [django-mcp-server](https://github.com/gts360/django-mcp-server) | `0.5.6` | 391 | **[I](tools/django-mcp-server.md)** | ✅ None | Mar 18 |
 | [short-video-maker](https://github.com/gyoridavid/short-video-maker) | `1.3.4` | 385/mo | **[I](tools/short-video-maker.md)** | `AS-018` | Nov 25 |
-| [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) | `2.6.0` | 380/mo | **[I](tools/drawio-mcp-server.md)** | `AS-018` | Dec 4 |
+| [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) | `2.6.0` | 380/mo | **[I](tools/drawio-mcp-server.md)** | `AS-018` | Dec 5 |
 | [facebook-ads-mcp-server](https://github.com/gomarble-ai/facebook-ads-mcp-server) | `sha-1a9406…` | 370 | **[A](tools/facebook-ads-mcp-server.md)** | `AS-014` ×21, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [plane-mcp-server](https://github.com/makeplane/plane-mcp-server) | `2.5.0-phoe…` | 370 | **[C](tools/plane-mcp-server.md)** | `AS-012`, `AS-014` ×58, 🔑 `AS-002` ×59, ⚡ `AS-011` ×32, 🗝️ `AS-010` ×7, 📐 `AS-003` ×3, ⚡ `AS-006` | Oct 15 |
 | [mcp-rest-api](https://github.com/dkmaker/mcp-rest-api) | `0.4.0` | 365/mo | **[A](tools/mcp-rest-api.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×9, `AS-014` ×47, 🗝️ `AS-010` ×2 | Nov 1 |
@@ -578,46 +575,46 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [tradingview-mcp](https://github.com/tradesdontlie/tradingview-mcp) | `1.0.0` | 356/mo | **[I](tools/tradingview-mcp.md)** | `AS-018` | Dec 2 |
 | [photoshop-python-api-mcp-server](https://github.com/loonghao/photoshop-python-api-mcp-server) | `0.1.11` | 354 | **[C](tools/photoshop-python-api-mcp-server.md)** | ⚡ `AS-006`, `AS-014` | Oct 15 |
 | [plate](https://github.com/udecode/plate) | `54.0.0-bet…` | 347/mo | **[A](tools/plate.md)** | `AS-014` ×10, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Oct 27 |
-| [mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb) | `1.0.1` | 346 | **[A](tools/mcp-server-simulator-ios-idb.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×6, `AS-014` ×15 | Oct 15 |
+| [mcp-server-simulator-ios-idb](https://github.com/InditexTech/mcp-server-simulator-ios-idb) | `1.0.1` | 347 | **[A](tools/mcp-server-simulator-ios-idb.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×6, `AS-014` ×15 | Oct 15 |
+| [mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode) | `sha-27d23b…` | 346 | **[C](tools/mcp-server-code-execution-mode.md)** | `AS-012`, ⚡ `AS-006`, `AS-014` | Oct 15 |
 | [generator](https://github.com/context-hub/generator) | `1.34.0-beta5` | 345 | **[A](tools/generator.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×7, 🗝️ `AS-010` ×5 | Nov 1 |
-| [mcp-server-code-execution-mode](https://github.com/elusznik/mcp-server-code-execution-mode) | `sha-27d23b…` | 344 | **[C](tools/mcp-server-code-execution-mode.md)** | `AS-012`, ⚡ `AS-006`, `AS-014` | Oct 15 |
 | [ospec](https://github.com/clawplays/ospec) | `1.6.1` | 339/mo | **[A](tools/ospec.md)** | 🔑 `AS-002` ×4, `AS-014` ×8, ⚡ `AS-011` | Oct 15 |
-| [emcee](https://github.com/mattt/emcee) | `0.9.1` | 339 | **[I](tools/emcee.md)** | `AS-018` | Dec 4 |
+| [emcee](https://github.com/mattt/emcee) | `0.9.1` | 339 | **[I](tools/emcee.md)** | `AS-018` | Dec 5 |
 | [kite-mcp-server](https://github.com/zerodha/kite-mcp-server) | `0.4.0-dev3` | 337 | **[B](tools/kite-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×25, ⚡ `AS-011` ×12, `AS-014` ×40, 🗝️ `AS-010` | Oct 15 |
 | [vibe-check-mcp-server](https://github.com/PV-Bhat/vibe-check-mcp-server) | `2.7.6` | 335/mo | **[A](tools/vibe-check-mcp-server.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Oct 31 |
 | [linux-mcp-server](https://github.com/rhel-lightspeed/linux-mcp-server) | `1.4.1` | 331 | **[C](tools/linux-mcp-server.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×9, `AS-014` ×41, 🔓 `AS-005` ×4, ⚡ `AS-006` | Oct 15 |
 | [hf-mcp-server](https://github.com/huggingface/hf-mcp-server) | `0.3.20` | 326 | **[A](tools/hf-mcp-server.md)** | `AS-014` | Oct 15 |
 | [standards-sdk-go](https://github.com/hashgraph-online/standards-sdk-go) | `0.1.20` | 322 | **[A](tools/standards-sdk-go.md)** | `AS-014` ×8, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Nov 1 |
 | [elasticsearch-mcp-server](https://github.com/cr7258/elasticsearch-mcp-server) | `2.0.19` | 322 | **[I](tools/elasticsearch-mcp-server.md)** | ✅ None | Mar 18 |
-| [mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) | `0.5.5` | 313/mo | **[A](tools/mcp-neovim-server.md)** | 🔑 `AS-002` ×10, `AS-014` ×19, ⚡ `AS-011` ×4 | Dec 4 |
-| [mcp-server-tree-sitter](https://github.com/wrale/mcp-server-tree-sitter) | `0.7.0` | 312 | **[A](tools/mcp-server-tree-sitter.md)** | `AS-014` | Oct 15 |
+| [mcp-neovim-server](https://github.com/bigcodegen/mcp-neovim-server) | `0.5.5` | 313/mo | **[A](tools/mcp-neovim-server.md)** | 🔑 `AS-002` ×10, `AS-014` ×19, ⚡ `AS-011` ×4 | Dec 5 |
 | [iran-mcp](https://github.com/sepehr071/iran-mcp) | `2.0` | 311 | **[A](tools/iran-mcp.md)** | `AS-014` ×2 | Nov 1 |
-| [mcp-server-mas-sequential-thinking](https://github.com/FradSer/mcp-server-mas-sequential-thinking) | `0.8.0` | 307 | **[B](tools/mcp-server-mas-sequential-thinking.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
+| [mcp-server-tree-sitter](https://github.com/wrale/mcp-server-tree-sitter) | `0.7.0` | 311 | **[A](tools/mcp-server-tree-sitter.md)** | `AS-014` | Oct 15 |
+| [mcp-server-mas-sequential-thinking](https://github.com/FradSer/mcp-server-mas-sequential-thinking) | `0.8.0` | 308 | **[B](tools/mcp-server-mas-sequential-thinking.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [oh-my-pi](https://github.com/can1357/oh-my-pi) | `18.14.2` | 304/mo | **[A](tools/oh-my-pi.md)** | `AS-014` ×5, 🔑 `AS-002` ×2 | Nov 1 |
 | [awesome-iran-mcp](https://github.com/sepehr071/awesome-iran-mcp) | `2.0` | 303 | **[A](tools/awesome-iran-mcp.md)** | 🔑 `AS-002`, `AS-014` ×2, 🗝️ `AS-010` | Oct 23 |
 | [remote-mcp-server-with-auth](https://github.com/coleam00/remote-mcp-server-with-auth) | `0.0.1` | 302 | **[B](tools/remote-mcp-server-with-auth.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×36, `AS-014` ×86, 📐 `AS-003`, 🗝️ `AS-010` | Oct 15 |
 | [apple-health-mcp-server](https://github.com/the-momentum/apple-health-mcp-server) | `0.1.0` | 288 | **[A](tools/apple-health-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` | Oct 15 |
-| [zig-mcp](https://github.com/zig-wasm/zig-mcp) | `1.4.0` | 284/mo | **[A](tools/zig-mcp.md)** | `AS-014` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
+| [zig-mcp](https://github.com/zig-wasm/zig-mcp) | `1.4.0` | 284/mo | **[A](tools/zig-mcp.md)** | `AS-014` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
 | [gram](https://github.com/speakeasy-api/gram) | `tunnel@0.2.0` | 282 | **[A](tools/gram.md)** | `AS-014` ×17, 🔑 `AS-002` ×5, ⚡ `AS-011` ×2 | Nov 1 |
+| [kicad-mcp-server](https://github.com/mixelpixx/KiCAD-MCP-Server) | `2.10.0` | 282/mo | **[A](tools/kicad-mcp-server.md)** | 🔑 `AS-002` ×298, `AS-014` ×280, ⚡ `AS-011` ×12 | Dec 5 |
 | [mcp-mongo-server](https://github.com/kiliczsh/mcp-mongo-server) | `2.0.2` | 282 | **[I](tools/mcp-mongo-server.md)** | ✅ None | Mar 18 |
-| [kicad-mcp-server](https://github.com/mixelpixx/KiCAD-MCP-Server) | `2.10.0` | 282/mo | **[I](tools/kicad-mcp-server.md)** | `AS-018` | Dec 4 |
 | [mcp-proxy-server](https://github.com/adamwattis/mcp-proxy-server) | `0.1.0` | 279/mo | **[B](tools/mcp-proxy-server.md)** | `AS-012`, `AS-014` ×19, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Oct 15 |
 | [ironcurtain](https://github.com/provos/ironcurtain) | `0.12.0` | 269/mo | **[I](tools/ironcurtain.md)** | `AS-018` | Oct 15 |
 | [google-search-mcp-server](https://github.com/mixelpixx/Google-Search-MCP-Server) | `3.0.0` | 263 | **[A](tools/google-search-mcp-server.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×7, `AS-014` ×8, 🗝️ `AS-010` ×2 | Oct 15 |
 | [gregorydickson-memory-graph](https://github.com/memory-graph/memory-graph) | `0.12.4` | 260 | **[A](tools/gregorydickson-memory-graph.md)** | `AS-014` ×9, 🔑 `AS-002` ×4, ⚡ `AS-011` | Oct 15 |
-| [minecraft-mcp-server](https://github.com/yuniko-software/minecraft-mcp-server) | `2.0.4` | 257/mo | **[I](tools/minecraft-mcp-server.md)** | `AS-018` | Dec 4 |
-| [pinkpixel-dev-web-scout-mcp](https://github.com/pinkpixel-dev/web-scout-mcp) | `1.5.2` | 253/mo | **[A](tools/pinkpixel-dev-web-scout-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [minecraft-mcp-server](https://github.com/yuniko-software/minecraft-mcp-server) | `2.0.4` | 257/mo | **[A](tools/minecraft-mcp-server.md)** | `AS-014` ×17, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Dec 5 |
+| [pinkpixel-dev-web-scout-mcp](https://github.com/pinkpixel-dev/web-scout-mcp) | `1.5.2` | 253/mo | **[A](tools/pinkpixel-dev-web-scout-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [agent-kit](https://github.com/KeyID-AI/agent-kit) | `0.2.0` | 251/mo | **[B](tools/agent-kit.md)** | `AS-014` ×64, 🔑 `AS-002` ×44, ⚡ `AS-011` ×30, 📐 `AS-003` | Oct 15 |
 | [google-tag-manager-mcp-server](https://github.com/stape-io/google-tag-manager-mcp-server) | `3.0.6` | 251 | **[B](tools/google-tag-manager-mcp-server.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Oct 15 |
 | [desearch-ai-desearch](https://github.com/Desearch-ai/subnet-22) | `0.0.200` | 251 | **[B](tools/desearch-ai-desearch.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Apr 19 |
 | [mysql-mcp-server-pro](https://github.com/wenb1n-dev/mysql_mcp_server_pro) | `1.7.0` | 249 | **[B](tools/mysql-mcp-server-pro.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3, 📐 `AS-003` | Oct 15 |
 | [weather-mcp-server](https://github.com/ezh0v/weather-mcp-server) | `1.3.0` | 246 | **[B](tools/weather-mcp-server.md)** | `AS-012`, `AS-014` ×8 | Oct 15 |
-| [proxima](https://github.com/Zen4-bit/Proxima) | `5.5.0` | 245/mo | **[I](tools/proxima.md)** | `AS-018` | Dec 4 |
+| [proxima](https://github.com/Zen4-bit/Proxima) | `5.5.0` | 245/mo | **[I](tools/proxima.md)** | `AS-018` | Dec 5 |
 | [facebook-mcp-server](https://github.com/HagaiHen/facebook-mcp-server) | `sha-e4cebf…` | 239 | **[A](tools/facebook-mcp-server.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×11, `AS-014` ×44 | Oct 15 |
 | [unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server) | `sha-856b89…` | 239 | **[A](tools/unsplash-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [xiyan-mcp-server](https://github.com/XGenerationLab/xiyan_mcp_server) | `0.1.4` | 239 | **[I](tools/xiyan-mcp-server.md)** | ✅ None | Mar 18 |
-| [outlook-mcp](https://github.com/ryaker/outlook-mcp) | `2.0.0` | 234/mo | **[A](tools/outlook-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×6 | Dec 4 |
-| [gograph](https://github.com/ozgurcd/gograph) | `1.7.33` | 234 | **[I](tools/gograph.md)** | `AS-018` | Dec 4 |
+| [outlook-mcp](https://github.com/ryaker/outlook-mcp) | `2.0.0` | 234/mo | **[A](tools/outlook-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×6 | Dec 5 |
+| [gograph](https://github.com/ozgurcd/gograph) | `1.7.33` | 234 | **[I](tools/gograph.md)** | `AS-018` | Dec 5 |
 | [zwldarren-akshare-one-mcp](https://github.com/zwldarren/akshare-one-mcp) | `0.3.9` | 233 | **[A](tools/zwldarren-akshare-one-mcp.md)** | `AS-014` ×9 | Oct 15 |
 | [razorpay-mcp-server](https://github.com/razorpay/razorpay-mcp-server) | `1.2.1` | 231 | **[I](tools/razorpay-mcp-server.md)** | `AS-018` | Oct 15 |
 | [bh-rat-context-awesome](https://github.com/bh-rat/context-awesome) | `0.1.1` | 227/mo | **[A](tools/bh-rat-context-awesome.md)** | 🔑 `AS-002`, `AS-014` ×2, 🗝️ `AS-010` | Oct 15 |
@@ -628,34 +625,34 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [qianniuspace-mcp-security-audit](https://github.com/qianniuspace/mcp-security-audit) | `1.0.4` | 223/mo | **[A](tools/qianniuspace-mcp-security-audit.md)** | `AS-014` | Oct 15 |
 | [antarikshc-perfetto-mcp](https://github.com/antarikshc/perfetto-mcp) | `0.1.4` | 223 | **[I](tools/antarikshc-perfetto-mcp.md)** | `AS-018` | Oct 15 |
 | [mcp-server-spec-driven-development](https://github.com/formulahendry/mcp-server-spec-driven-development) | `0.1.1` | 221/mo | **[B](tools/mcp-server-spec-driven-development.md)** | `AS-012`, 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×2 | Oct 15 |
-| [mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) | `sha-640129…` | 215 | **[A](tools/mcp-server-deep-research.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
+| [mcp-server-deep-research](https://github.com/reading-plus-ai/mcp-server-deep-research) | `sha-640129…` | 213 | **[A](tools/mcp-server-deep-research.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [k8s-mcp-server](https://github.com/alexei-led/k8s-mcp-server) | `1.4.2` | 211 | **[A](tools/k8s-mcp-server.md)** | `AS-014` ×75, 🔑 `AS-002` ×17, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×2 | Oct 15 |
 | [mcp-apache-spark-history-server](https://github.com/kubeflow/mcp-apache-spark-history-server) | `0.3.0` | 210 | **[B](tools/mcp-apache-spark-history-server.md)** | `AS-012`, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×6 | Oct 15 |
 | [augments-mcp-server](https://github.com/augmnt/augments-mcp-server) | `7.1.0` | 208/mo | **[A](tools/augments-mcp-server.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×8 | Oct 15 |
 | [mcp-checklists](https://github.com/MCP-Manager/MCP-Checklists) | `0.0.2` | 202 | **[A](tools/mcp-checklists.md)** | `AS-014` ×7 | Oct 13 |
 | [mcp-security-checklists](https://github.com/MCP-Manager/MCP-Security-Checklists) | `0.0.2` | 202 | **[A](tools/mcp-security-checklists.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Nov 1 |
 | [dev-machine-guard](https://github.com/step-security/dev-machine-guard) | `1.18.1` | 199 | **[A](tools/dev-machine-guard.md)** | `AS-014` ×10, 🔑 `AS-002` ×5, ⚡ `AS-011` ×4 | Nov 1 |
+| [mcp-auth-proxy](https://github.com/sigbit/mcp-auth-proxy) | `2.11.1` | 196 | **[I](tools/mcp-auth-proxy.md)** | `AS-018` | Dec 5 |
 | [render-mcp-server](https://github.com/render-oss/render-mcp-server) | `0.3.0` | 195 | **[A](tools/render-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Oct 15 |
 | [shinzo-labs-coinmarketcap-mcp](https://github.com/shinzo-labs/coinmarketcap-mcp) | `1.4.5` | 195/mo | **[I](tools/shinzo-labs-coinmarketcap-mcp.md)** | `AS-018` | Oct 15 |
-| [mcp-auth-proxy](https://github.com/sigbit/mcp-auth-proxy) | `2.11.1` | 195 | **[I](tools/mcp-auth-proxy.md)** | `AS-018` | Dec 4 |
 | [gtm-mcp-server](https://github.com/paolobietolini/gtm-mcp-server) | `1.6.0` | 194 | **[B](tools/gtm-mcp-server.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Oct 15 |
-| [serpapi-mcp](https://github.com/serpapi/serpapi-mcp) | `2.3.1` | 191 | **[A](tools/serpapi-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 4 |
+| [serpapi-mcp](https://github.com/serpapi/serpapi-mcp) | `2.3.1` | 191 | **[A](tools/serpapi-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 5 |
 | [mcp-telegram](https://github.com/sparfenyuk/mcp-telegram) | `0.1.1` | 191 | **[A](tools/mcp-telegram.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×8 | Nov 1 |
-| [narsil-mcp](https://github.com/postrv/narsil-mcp) | `1.7.2` | 190 | **[I](tools/narsil-mcp.md)** | `AS-018` | Dec 4 |
+| [narsil-mcp](https://github.com/postrv/narsil-mcp) | `1.7.2` | 190 | **[I](tools/narsil-mcp.md)** | `AS-018` | Dec 5 |
 | [mcp-access-point](https://github.com/sxhxliang/mcp-access-point) | `0.3.0` | 187 | **[A](tools/mcp-access-point.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Nov 1 |
+| [mcp-server-reddit](https://github.com/Hawstein/mcp-server-reddit) | `sha-fb0816…` | 187 | **[A](tools/mcp-server-reddit.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×10 | Oct 15 |
 | [aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) | `1.7.0` | 186 | **[A](tools/aws-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Oct 15 |
-| [mcp-server-reddit](https://github.com/Hawstein/mcp-server-reddit) | `sha-fb0816…` | 186 | **[A](tools/mcp-server-reddit.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×10 | Oct 15 |
 | [cloud-mcp-server](https://github.com/alexei-led/cloud-mcp-server) | `1.7.0` | 186 | **[B](tools/cloud-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4, `AS-014` ×9 | Oct 15 |
 | [kastalien-research-clear-thought-two](https://github.com/Kastalien-Research/thoughtbox) | `1.2.0` | 184/mo | **[A](tools/kastalien-research-clear-thought-two.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
-| [aws-finops-mcp-server](https://github.com/ravikiranvm/aws-finops-mcp-server) | `0.1.1` | 184 | **[A](tools/aws-finops-mcp-server.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×6 | Oct 15 |
 | [kastalien-research-thoughtbox](https://github.com/Kastalien-Research/thoughtbox) | `1.2.0` | 184/mo | **[A](tools/kastalien-research-thoughtbox.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Oct 15 |
+| [aws-finops-mcp-server](https://github.com/ravikiranvm/aws-finops-mcp-server) | `0.1.1` | 184 | **[A](tools/aws-finops-mcp-server.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×6 | Oct 15 |
 | [mcp-server-apache-airflow](https://github.com/yangkyeongmo/mcp-server-apache-airflow) | `push` | 183 | **[A](tools/mcp-server-apache-airflow.md)** | `AS-014` ×6 | Jun 15 |
 | [awesome-claude-dxt](https://github.com/milisp/awesome-claude-dxt) | `1.0.0` | 182 | **[A](tools/awesome-claude-dxt.md)** | 🔑 `AS-002` ×3, `AS-014` ×4, ⚡ `AS-011` ×2 | Oct 23 |
-| [mcp-salesforce](https://github.com/smn2gnt/MCP-Salesforce) | `0.1.18` | 180 | **[A](tools/mcp-salesforce.md)** | 🔑 `AS-002` ×96, ⚡ `AS-011` ×48, `AS-014` ×99, 🗝️ `AS-010` | Dec 4 |
+| [mcp-salesforce](https://github.com/smn2gnt/MCP-Salesforce) | `0.1.18` | 180 | **[A](tools/mcp-salesforce.md)** | 🔑 `AS-002` ×96, ⚡ `AS-011` ×48, `AS-014` ×99, 🗝️ `AS-010` | Dec 5 |
 | [figma-mcp-server](https://github.com/Antonytm/figma-mcp-server) | `0.1.18` | 177 | **[A](tools/figma-mcp-server.md)** | 🔑 `AS-002` ×41, `AS-014` ×49, ⚡ `AS-011` ×14, 🗝️ `AS-010` ×2 | Oct 15 |
 | [think-mcp-server](https://github.com/PhillipRt/think-mcp-server) | `1.0.0` | 177/mo | **[B](tools/think-mcp-server.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
 | [mcp-server-langfuse](https://github.com/langfuse/mcp-server-langfuse) | `0.0.2-rc.0` | 176 | **[A](tools/mcp-server-langfuse.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Oct 15 |
-| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | `0.5.2` | 176/mo | **[I](tools/next-ai-draw-io.md)** | `AS-018` | Dec 4 |
+| [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | `0.5.2` | 176/mo | **[I](tools/next-ai-draw-io.md)** | `AS-018` | Dec 5 |
 | [1c-ai-development-kit](https://github.com/Arman-Kudaibergenov/1c-ai-development-kit) | `1.2.0` | 173 | **[A](tools/1c-ai-development-kit.md)** | `AS-014` ×5 | Nov 1 |
 | [alibabacloud-observability-mcp-server](https://github.com/aliyun/alibabacloud-observability-mcp-server) | `2.0.2` | 173 | **[A](tools/alibabacloud-observability-mcp-server.md)** | `AS-014` ×10, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Oct 15 |
 | [samihalawa-visual-ui-debug-agent-mcp](https://github.com/samihalawa/visual-ui-debug-agent-mcp) | `1.0.1` | 172/mo | **[B](tools/samihalawa-visual-ui-debug-agent-mcp.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Oct 15 |
@@ -664,15 +661,16 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [call518-mcp-postgresql-ops](https://github.com/call518/MCP-PostgreSQL-Ops) | `3.3.6` | 164 | **[A](tools/call518-mcp-postgresql-ops.md)** | 🔑 `AS-002`, `AS-014` | Oct 15 |
 | [foundry-mcp-server](https://github.com/PraneshASP/foundry-mcp-server) | `0.1.5` | 163/mo | **[C](tools/foundry-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×2, ⚡ `AS-006`, ⚡ `AS-011` ×2, `AS-014` ×3 | Oct 15 |
 | [caido-mcp-server](https://github.com/c0tton-fluff/caido-mcp-server) | `4.0.0` | 160 | **[I](tools/caido-mcp-server.md)** | `AS-018` | Oct 15 |
-| [forgemax](https://github.com/postrv/forgemax) | `0.6.1` | 159 | **[I](tools/forgemax.md)** | `AS-018` | Dec 4 |
+| [forgemax](https://github.com/postrv/forgemax) | `0.6.1` | 159 | **[I](tools/forgemax.md)** | `AS-018` | Dec 5 |
 | [puremd-puremd-mcp](https://github.com/puremd/puremd-mcp) | `1.0.3` | 158/mo | **[A](tools/puremd-puremd-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
-| [memento-mcp](https://github.com/gannonh/memento-mcp) | `0.3.9` | 154/mo | **[A](tools/memento-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×17, ⚡ `AS-011` ×2 | Dec 4 |
-| [sentry-mcp](https://github.com/getsentry/toolkit) | `http@1.0.0` | 152/mo | **[A](tools/sentry-mcp.md)** | `AS-014` ×19, 🔑 `AS-002` ×18, ⚡ `AS-011` ×17 | Dec 4 |
+| [memento-mcp](https://github.com/gannonh/memento-mcp) | `0.3.9` | 154/mo | **[A](tools/memento-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×17, ⚡ `AS-011` ×2 | Dec 5 |
+| [sentry-mcp](https://github.com/getsentry/toolkit) | `http@1.0.0` | 152/mo | **[A](tools/sentry-mcp.md)** | `AS-014` ×19, 🔑 `AS-002` ×18, ⚡ `AS-011` ×17 | Dec 5 |
+| [mcp-bigquery-server](https://github.com/ergut/mcp-bigquery-server) | `1.0.4` | 148 | **[A](tools/mcp-bigquery-server.md)** | 🔑 `AS-002` ×5, `AS-014` ×5, ⚡ `AS-011` | Dec 5 |
 | [express-rest-api-and-mcp-server-framework](https://github.com/iolufemi/Express-REST-API-and-MCP-Server-Framework) | `1.1.0` | 148 | **[A](tools/express-rest-api-and-mcp-server-framework.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×3, `AS-014` ×10 | Oct 15 |
 | [horizondatawave-hdw-mcp-server](https://github.com/anysiteio/anysite-mcp-server) | `0.7.1` | 148/mo | **[I](tools/horizondatawave-hdw-mcp-server.md)** | `AS-018` | Oct 15 |
 | [tjhop-prometheus-mcp-server](https://github.com/tjhop/prometheus-mcp-server) | `0.18.0` | 146 | **[A](tools/tjhop-prometheus-mcp-server.md)** | `AS-014` ×6, 🔑 `AS-002` ×2 | Oct 15 |
-| [healthcare-mcp-public](https://github.com/Cicatriiz/healthcare-mcp-public) | `2.1.1` | 146/mo | **[A](tools/healthcare-mcp-public.md)** | 🔑 `AS-002` ×6, `AS-014` ×11, ⚡ `AS-011` ×4 | Dec 4 |
-| [git-mcp](https://github.com/idosal/git-mcp) | `1.0.0` | 146/mo | **[A](tools/git-mcp.md)** | `AS-014` ×36, 🔑 `AS-002` ×18, ⚡ `AS-011` ×7 | Dec 4 |
+| [git-mcp](https://github.com/idosal/git-mcp) | `1.0.0` | 146/mo | **[A](tools/git-mcp.md)** | `AS-014` ×36, 🔑 `AS-002` ×18, ⚡ `AS-011` ×7 | Dec 5 |
+| [healthcare-mcp-public](https://github.com/Cicatriiz/healthcare-mcp-public) | `2.1.1` | 146/mo | **[A](tools/healthcare-mcp-public.md)** | 🔑 `AS-002` ×6, `AS-014` ×11, ⚡ `AS-011` ×4 | Dec 5 |
 | [scira-mcp-chat](https://github.com/zaidmukaddam/scira-mcp-chat) | `0.1.0` | 144/mo | **[B](tools/scira-mcp-chat.md)** | `AS-012`, `AS-014` ×22, 🔑 `AS-002` ×8, ⚡ `AS-011` ×3, 🗝️ `AS-010` ×5 | Oct 15 |
 | [btp-sap-odata-to-mcp-server](https://github.com/lemaiwo/btp-sap-odata-to-mcp-server) | `1.0.0` | 144/mo | **[B](tools/btp-sap-odata-to-mcp-server.md)** | `AS-012`, 🔑 `AS-002` ×15, ⚡ `AS-011` ×10, `AS-014` ×20 | Oct 15 |
 | [docker](https://github.com/decionis/docker) | `mcp-v0.1.2` | 143 | **[A](tools/docker.md)** | 🔑 `AS-002` ×4, `AS-014` ×5 | Nov 1 |
@@ -680,29 +678,29 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [benzsevern-goldenmatch](https://github.com/benseverndev-oss/goldenmatch) | `2.8.0` | 140 | **[A](tools/benzsevern-goldenmatch.md)** | `AS-014` ×6 | Oct 15 |
 | [mcp-montano-server](https://github.com/lucasmontano/mcp-montano-server) | `1.0.0` | 133 | **[I](tools/mcp-montano-server.md)** | `AS-018` | Oct 15 |
 | [signoz-mcp-server](https://github.com/SigNoz/signoz-mcp-server) | `0.4.2` | 132 | **[A](tools/signoz-mcp-server.md)** | `AS-014` ×38, 🔑 `AS-002` ×18, ⚡ `AS-011` ×6 | Oct 15 |
+| [mikechao-brave-search-mcp](https://github.com/mikechao/brave-search-mcp) | `2.1.0` | 132 | **[A](tools/mikechao-brave-search-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Oct 15 |
 | [kopfrechner-gitlab-mr-mcp](https://github.com/kopfrechner/gitlab-mr-mcp) | `0.1.0` | 132/mo | **[B](tools/kopfrechner-gitlab-mr-mcp.md)** | `AS-012`, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Oct 15 |
-| [mikechao-brave-search-mcp](https://github.com/mikechao/brave-search-mcp) | `2.1.0` | 131 | **[A](tools/mikechao-brave-search-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Oct 15 |
 | [fusion-360-mcp-server](https://github.com/AuraFriday/Fusion-360-MCP-Server) | `latest` | 130 | **[C](tools/fusion-360-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-006` ×2, `AS-014` ×3, ⚡ `AS-011` | Nov 1 |
-| [ethanhenrickson-math-mcp](https://github.com/EthanHenrickson/math-mcp) | `0.1.3` | 127/mo | **[A](tools/ethanhenrickson-math-mcp.md)** | ⚡ `AS-006`, `AS-014` ×6 | Dec 4 |
+| [ethanhenrickson-math-mcp](https://github.com/EthanHenrickson/math-mcp) | `0.1.3` | 127/mo | **[A](tools/ethanhenrickson-math-mcp.md)** | ⚡ `AS-006`, `AS-014` ×6 | Dec 5 |
 | [ecommerce-ai-skills](https://github.com/kangise/ecommerce-ai-skills) | `1.1.0` | 124 | **[A](tools/ecommerce-ai-skills.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5 | Nov 1 |
 | [model-compose](https://github.com/hanyeol/model-compose) | `0.4.120` | 118 | **[A](tools/model-compose.md)** | `AS-014` | Nov 1 |
 | [jfrog-mcp-jfrog](https://github.com/jfrog/mcp-jfrog) | `0.0.1` | 118 | **[A](tools/jfrog-mcp-jfrog.md)** | `AS-014` ×31, 🔑 `AS-002` ×15, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×2 | Oct 15 |
 | [bingowon-apple-rag-mcp](https://github.com/BingoWon/apple-rag-mcp) | `4.18.7` | 117 | **[A](tools/bingowon-apple-rag-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×12, ⚡ `AS-011` | Oct 15 |
+| [cocos-mcp-server](https://github.com/DaxianLee/cocos-mcp-server) | `1.5.4` | 111/mo | **[A](tools/cocos-mcp-server.md)** | 🔑 `AS-002` ×12, `AS-014` ×18, ⚡ `AS-011` ×2 | Dec 5 |
 | [knowall-ai-mcp-neo4j-agent-memory](https://github.com/knowall-ai/mcp-neo4j-agent-memory) | `0.2.5` | 111/mo | **[A](tools/knowall-ai-mcp-neo4j-agent-memory.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011`, `AS-014` ×9 | Oct 15 |
-| [cocos-mcp-server](https://github.com/DaxianLee/cocos-mcp-server) | `1.5.4` | 111/mo | **[A](tools/cocos-mcp-server.md)** | 🔑 `AS-002` ×12, `AS-014` ×18, ⚡ `AS-011` ×2 | Dec 4 |
 | [easy-mcp](https://github.com/zcaceres/easy-mcp) | `1.0.1` | 110/mo | **[A](tools/easy-mcp.md)** | 🔑 `AS-002` ×4, `AS-014` ×22 | Nov 1 |
 | [gannonh-memento-mcp](https://github.com/gannonh/memento-mcp) | `0.3.9` | 106/mo | **[A](tools/gannonh-memento-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×17, ⚡ `AS-011` ×2 | Oct 15 |
 | [atlas-mcp-server](https://github.com/cyanheads/atlas-mcp-server) | `2.8.15` | 105/mo | **[A](tools/atlas-mcp-server.md)** | `AS-014` ×89, 🔑 `AS-002` ×35, ⚡ `AS-011` ×27 | Oct 15 |
-| [dbhub](https://github.com/bytebase/dbhub) | `2.1.0` | 101/mo | **[A](tools/dbhub.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
-| [ramparts](https://github.com/highflame-ai/ramparts) | `0.9.0` | 101 | **[I](tools/ramparts.md)** | `AS-018` | Dec 4 |
-| [turbomcp](https://github.com/Epistates/turbomcp) | `4.0.0-beta.3` | 100 | **[A](tools/turbomcp.md)** | `AS-014` | Dec 4 |
+| [dbhub](https://github.com/bytebase/dbhub) | `2.1.0` | 101/mo | **[A](tools/dbhub.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
+| [turbomcp](https://github.com/Epistates/turbomcp) | `4.0.0-beta.3` | 100 | **[A](tools/turbomcp.md)** | `AS-014` | Dec 5 |
 | [wysh3-perplexity-mcp-server](https://github.com/wysh3/perplexity-mcp-zerver) | `0.3.1` | 99 | **[B](tools/wysh3-perplexity-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | May 4 |
+| [ramparts](https://github.com/highflame-ai/ramparts) | `0.9.0` | 99 | **[I](tools/ramparts.md)** | `AS-018` | Dec 5 |
 | [monsterxx03-gospy](https://github.com/monsterxx03/gospy) | `0.8.1` | 97 | **[A](tools/monsterxx03-gospy.md)** | `AS-014` ×4 | Oct 15 |
 | [owasp-mcp-governance-and-risk-project](https://github.com/OWASP/OWASP-MCP-Governance-and-Risk-Project) | `1.0` | 95 | **[A](tools/owasp-mcp-governance-and-risk-project.md)** | `AS-014` ×29, 🔑 `AS-002` ×10, ⚡ `AS-011` ×8 | Nov 1 |
+| [memory-mcp-server-go](https://github.com/okooo5km/memory-mcp-server-go) | `0.5.5` | 95 | **[B](tools/memory-mcp-server-go.md)** | `AS-012`, `AS-014` ×28, 🔑 `AS-002` ×8, ⚡ `AS-011` ×3 | Oct 15 |
 | [omnisql-mcp](https://github.com/srthkdev/omnisql-mcp) | `3.0.1` | 94 | **[A](tools/omnisql-mcp.md)** | 🔑 `AS-002` ×14, `AS-014` ×18, ⚡ `AS-011` ×4 | Nov 28 |
-| [memory-mcp-server-go](https://github.com/okooo5km/memory-mcp-server-go) | `0.5.5` | 94 | **[B](tools/memory-mcp-server-go.md)** | `AS-012`, `AS-014` ×28, 🔑 `AS-002` ×8, ⚡ `AS-011` ×3 | Oct 15 |
+| [wasmcp](https://github.com/wasmcp/wasmcp) | `wit-v0.4.0` | 94 | **[I](tools/wasmcp.md)** | `AS-018` | Dec 5 |
 | [academia-mcp](https://github.com/IlyaGusev/academia_mcp) | `1.13.4` | 94 | **[I](tools/academia-mcp.md)** | `AS-018` | Nov 30 |
-| [wasmcp](https://github.com/wasmcp/wasmcp) | `wit-v0.4.0` | 94 | **[I](tools/wasmcp.md)** | `AS-018` | Dec 4 |
 | [phuc-nt-mcp-atlassian-server](https://github.com/phuc-nt/mcp-atlassian-server) | `2.0.1` | 93/mo | **[A](tools/phuc-nt-mcp-atlassian-server.md)** | 🔑 `AS-002` ×18, ⚡ `AS-011` ×9, `AS-014` ×24 | Oct 15 |
 | [analytics-analytics](https://github.com/analytics/analytics) | `sha-43cc3b…` | 93 | **[B](tools/analytics-analytics.md)** | `AS-012`, `AS-014` ×22, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Oct 15 |
 | [skill-of-skills](https://github.com/the911fund/skill-of-skills) | `3.13.0` | 89 | **[A](tools/skill-of-skills.md)** | `AS-014` ×4, 🔑 `AS-002` | Nov 1 |
@@ -713,22 +711,24 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [strudel-mcp-server](https://github.com/williamzujkowski/strudel-mcp-server) | `2.4.1` | 84/mo | **[A](tools/strudel-mcp-server.md)** | `AS-014` ×65, 🔑 `AS-002` ×7, ⚡ `AS-011` | Oct 15 |
 | [pagespeed-insights-mcp](https://github.com/ruslanlap/pagespeed-insights-mcp) | `2.1.0` | 83 | **[A](tools/pagespeed-insights-mcp.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
 | [template-agenticide-vibecoding](https://github.com/quboqin/template-agenticide-vibecoding) | `1.0.0` | 83 | **[A](tools/template-agenticide-vibecoding.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Nov 1 |
-| [cli](https://github.com/mcpgod/cli) | `0.1.1` | 79/mo | **[I](tools/cli.md)** | `AS-018` | Dec 4 |
+| [reactbits-mcp-server](https://github.com/ceorkm/reactbits-mcp-server) | `1.1.1` | 81 | **[A](tools/reactbits-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [cli](https://github.com/mcpgod/cli) | `0.1.1` | 79/mo | **[I](tools/cli.md)** | `AS-018` | Dec 5 |
+| [ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) | `1.5.0` | 78 | **[I](tools/ntfy-me-mcp.md)** | `AS-018` | Dec 5 |
 | [conductor-tasks](https://github.com/hridaya423/conductor-tasks) | `0.2.4` | 77/mo | **[A](tools/conductor-tasks.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Oct 15 |
 | [neobrowser](https://github.com/pitiflautico/neobrowser) | `3.7.0` | 77/mo | **[C](tools/neobrowser.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×9, `AS-014` ×27, 🗝️ `AS-010`, ⚡ `AS-006` | Sep 9 |
 | [claude-peers-mcp](https://github.com/louislva/claude-peers-mcp) | `0.1.0` | 76/mo | **[A](tools/claude-peers-mcp.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×18, `AS-014` ×27 | Oct 15 |
-| [raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) | `1.0.0` | 75 | **[A](tools/raindrop-io-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 4 |
 | [hiromitsusasaki-raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) | `1.0.0` | 75 | **[A](tools/hiromitsusasaki-raindrop-io-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Oct 15 |
+| [raindrop-io-mcp-server](https://github.com/hiromitsusasaki/raindrop-io-mcp-server) | `1.0.0` | 75 | **[A](tools/raindrop-io-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 4 |
 | [agent-identity-management](https://github.com/opena2a-org/agent-identity-management) | `1.23.0` | 70 | **[A](tools/agent-identity-management.md)** | `AS-014` ×35, 🔑 `AS-002` ×13, ⚡ `AS-011` ×5 | Oct 15 |
 | [airmang-hwpx-mcp-server](https://github.com/airmang/hwpx-mcp-server) | `2.2.6` | 69 | **[I](tools/airmang-hwpx-mcp-server.md)** | `AS-018` | Oct 15 |
 | [vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) | `0.2.0` | 67 | **[B](tools/vault-mcp-server.md)** | `AS-012`, 🔑 `AS-002`, `AS-014` ×7 | Oct 15 |
-| [kkjdaniel-bgg-mcp](https://github.com/kkjdaniel/bgg-mcp) | `1.6.1` | 66 | **[A](tools/kkjdaniel-bgg-mcp.md)** | 🔑 `AS-002` ×2, `AS-014` ×10, ⚡ `AS-011` | Oct 15 |
 | [laksh-star-mcp-server-tmdb](https://github.com/Laksh-star/mcp-server-tmdb) | `1.0.0` | 66/mo | **[A](tools/laksh-star-mcp-server-tmdb.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Oct 15 |
+| [kkjdaniel-bgg-mcp](https://github.com/kkjdaniel/bgg-mcp) | `1.6.1` | 66 | **[A](tools/kkjdaniel-bgg-mcp.md)** | 🔑 `AS-002` ×2, `AS-014` ×10, ⚡ `AS-011` | Oct 15 |
 | [invisible-dots](https://github.com/feder-cr/invisible_dots) | `golden-f60…` | 65 | **[A](tools/invisible-dots.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×17, ⚡ `AS-006` | Nov 4 |
 | [app](https://github.com/reactive-resume/app) | `5.3.0` | 64/mo | **[A](tools/app.md)** | `AS-014` ×11, 🔑 `AS-002` ×5, ⚡ `AS-011` ×4 | Oct 15 |
 | [tomohiro-owada-devrag](https://github.com/tomohiro-owada/devrag) | `1.4.4` | 64 | **[I](tools/tomohiro-owada-devrag.md)** | `AS-018` | Oct 15 |
-| [myriade-ai-myriade](https://github.com/myriade-ai/myriade) | `1.79.0` | 62 | **[A](tools/myriade-ai-myriade.md)** | 🔑 `AS-002` ×10, `AS-014` ×10, ⚡ `AS-011` ×3 | Oct 15 |
 | [kbsooo-mcp-atom-of-thoughts](https://github.com/kbsooo/MCP_Atom_of_Thoughts) | `1.0.0` | 62 | **[A](tools/kbsooo-mcp-atom-of-thoughts.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
+| [myriade-ai-myriade](https://github.com/myriade-ai/myriade) | `1.79.0` | 62 | **[A](tools/myriade-ai-myriade.md)** | 🔑 `AS-002` ×10, `AS-014` ×10, ⚡ `AS-011` ×3 | Oct 15 |
 | [imprvhub-mcp-domain-availability](https://github.com/imprvhub/mcp-domain-availability) | `0.4.1` | 62 | **[B](tools/imprvhub-mcp-domain-availability.md)** | `AS-012`, `AS-014` ×2 | Oct 15 |
 | [nihalxkumar-arch-mcp](https://github.com/nihalxkumar/arch-mcp) | `3.4.0` | 62 | **[C](tools/nihalxkumar-arch-mcp.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×9, `AS-014` ×41, 🔓 `AS-005` ×4, ⚡ `AS-006` | Oct 15 |
 | [arch-mcp](https://github.com/nihalxkumar/arch-mcp) | `3.4.0` | 62 | **[C](tools/arch-mcp.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×9, `AS-014` ×41, 🔓 `AS-005` ×4, ⚡ `AS-006` | Oct 15 |
@@ -740,21 +740,21 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [claude-debugs-for-you](https://github.com/jasonjmcghee/claude-debugs-for-you) | `0.1.2` | 56/mo | **[A](tools/claude-debugs-for-you.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×18, `AS-014` ×27 | Oct 15 |
 | [buildkite-mcp-server](https://github.com/buildkite/buildkite-mcp-server) | `1.0.0` | 56 | **[B](tools/buildkite-mcp-server.md)** | `AS-014` ×33, 🔑 `AS-002` ×20, ⚡ `AS-011` ×12, 📐 `AS-003` ×2 | Oct 15 |
 | [cyreslab-ai-shodan-mcp-server](https://github.com/Cyreslab-AI/shodan-mcp-server) | `0.2.0` | 55 | **[A](tools/cyreslab-ai-shodan-mcp-server.md)** | `AS-014` ×23, 🔑 `AS-002` ×12, ⚡ `AS-011` ×9 | Oct 15 |
-| [n8n](https://github.com/n8n-io/n8n) | `2` | 54/mo | **[A](tools/n8n.md)** | 🔑 `AS-002` ×7, `AS-014` ×17, 🗝️ `AS-010` ×7 | Dec 4 |
+| [n8n](https://github.com/n8n-io/n8n) | `2` | 54/mo | **[A](tools/n8n.md)** | 🔑 `AS-002` ×7, `AS-014` ×17, 🗝️ `AS-010` ×7 | Dec 5 |
 | [jeanibarz-knowledge-base-mcp-server](https://github.com/jeanibarz/knowledge-base-mcp-server) | `0.1.0` | 54/mo | **[A](tools/jeanibarz-knowledge-base-mcp-server.md)** | `AS-014` ×2, 🔑 `AS-002` | Oct 15 |
-| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | `6.1.2` | 54/mo | **[I](tools/reactive-resume.md)** | `AS-018` | Dec 4 |
+| [reactive-resume](https://github.com/reactive-resume/reactive-resume) | `6.1.2` | 54/mo | **[I](tools/reactive-resume.md)** | `AS-018` | Dec 5 |
 | [henryhawke-mcp-titan](https://github.com/henryhawke/mcp-titan) | `3.0.0` | 53/mo | **[A](tools/henryhawke-mcp-titan.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×23, `AS-014` ×25 | Oct 15 |
 | [brianellin-bsky-mcp-server](https://github.com/brianellin/bsky-mcp-server) | `1.0.0` | 51 | **[A](tools/brianellin-bsky-mcp-server.md)** | `AS-014` ×21, 🔑 `AS-002` ×13, ⚡ `AS-011` ×11 | Oct 15 |
 | [call518-mcp-openstack-ops](https://github.com/call518/MCP-OpenStack-Ops) | `3.5.0` | 51 | **[A](tools/call518-mcp-openstack-ops.md)** | `AS-014` ×49, 🔑 `AS-002` ×27, ⚡ `AS-011` ×16, ⚡ `AS-006` | Oct 15 |
 | [trendsmcp-trends-mcp](https://github.com/trendsmcp/Trends-MCP) | `1.0.1` | 50 | **[A](tools/trendsmcp-trends-mcp.md)** | `AS-014` ×4, 🔑 `AS-002` | Oct 15 |
 | [streamable-mcp-server-template](https://github.com/iceener/streamable-mcp-server-template) | `1.0.0` | 46/mo | **[A](tools/streamable-mcp-server-template.md)** | `AS-014` ×15, 🔑 `AS-002` | Oct 15 |
-| [mcp-unity](https://github.com/CoderGamester/mcp-unity) | `1.5.0` | 44/mo | **[I](tools/mcp-unity.md)** | `AS-018` | Dec 4 |
-| [nginx-ui](https://github.com/0xJacky/nginx-ui) | `3.0.9` | 38/mo | **[I](tools/nginx-ui.md)** | `AS-018` | Dec 4 |
+| [mcp-unity](https://github.com/CoderGamester/mcp-unity) | `1.5.0` | 44/mo | **[I](tools/mcp-unity.md)** | `AS-018` | Dec 5 |
+| [nginx-ui](https://github.com/0xJacky/nginx-ui) | `3.0.9` | 38/mo | **[I](tools/nginx-ui.md)** | `AS-018` | Dec 5 |
 | [deep-research](https://github.com/u14app/deep-research) | `0.11.0` | 35/mo | **[A](tools/deep-research.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Nov 1 |
 | [vestige](https://github.com/samvallad33/vestige) | `whitepaper…` | 32/mo | **[A](tools/vestige.md)** | `AS-014` ×3 | Dec 2 |
-| [lobsterai](https://github.com/netease-youdao/LobsterAI) | `0.2.4` | 32/mo | **[I](tools/lobsterai.md)** | `AS-018` | Dec 4 |
-| [nuclear](https://github.com/nukeop/nuclear) | `website@2.…` | 31/mo | **[I](tools/nuclear.md)** | `AS-018` | Dec 4 |
-| [dbx](https://github.com/t8y2/dbx) | `0.6.78-bet…` | 31/mo | **[I](tools/dbx.md)** | `AS-018` | Dec 4 |
+| [lobsterai](https://github.com/netease-youdao/LobsterAI) | `0.2.4` | 32/mo | **[I](tools/lobsterai.md)** | `AS-018` | Dec 5 |
+| [dbx](https://github.com/t8y2/dbx) | `0.6.78-bet…` | 31/mo | **[I](tools/dbx.md)** | `AS-018` | Dec 5 |
+| [nuclear](https://github.com/nukeop/nuclear) | `website@2.…` | 31/mo | **[I](tools/nuclear.md)** | `AS-018` | Dec 5 |
 | [dazeb-markdown-downloader](https://github.com/dazeb/markdown-downloader) | `1.0.0` | 30/mo | **[A](tools/dazeb-markdown-downloader.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Oct 15 |
 | [streen9-react-mcp](https://github.com/kalivaraprasad-gonapa/react-mcp) | `0.1.0` | 28/mo | **[B](tools/streen9-react-mcp.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, `AS-014` ×16, 📐 `AS-003` | Oct 15 |
 | [claude-context](https://github.com/zilliztech/claude-context) | `0.1.11` | 27/mo | **[A](tools/claude-context.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×18, `AS-014` ×27 | Oct 15 |
@@ -772,9 +772,9 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [a2a-auth-token-service](https://smithery.ai/server/a2a/auth-token-service) | `smithery` | — | **[A](tools/a2a-auth-token-service.md)** | `AS-014` | Jul 28 |
 | [a2a-authenticated-mcp-agent](https://smithery.ai/server/a2a/authenticated-mcp-agent) | `smithery` | — | **[A](tools/a2a-authenticated-mcp-agent.md)** | `AS-014` | Jul 24 |
 | [a2a-llm-observability-orchestration](https://smithery.ai/server/a2a/llm-observability-orchestration) | `smithery` | — | **[A](tools/a2a-llm-observability-orchestration.md)** | `AS-014` | Jul 24 |
-| [a2a-llm-orchestration-agent](https://smithery.ai/server/a2a/llm-orchestration-agent) | `smithery` | — | **[A](tools/a2a-llm-orchestration-agent.md)** | `AS-014` ×2 | Dec 4 |
+| [a2a-llm-orchestration-agent](https://smithery.ai/server/a2a/llm-orchestration-agent) | `smithery` | — | **[A](tools/a2a-llm-orchestration-agent.md)** | `AS-014` ×2 | Dec 5 |
 | [abneesh-epl-mcp](https://smithery.ai/server/abneesh/epl-mcp) | `smithery` | — | **[A](tools/abneesh-epl-mcp.md)** | 🔑 `AS-002` ×3, `AS-014` ×6 | Nov 5 |
-| [adam-nntd-sickslip-verify](https://smithery.ai/server/adam-nntd/sickslip-verify) | `smithery` | — | **[A](tools/adam-nntd-sickslip-verify.md)** | `AS-014` | Dec 4 |
+| [adam-nntd-sickslip-verify](https://smithery.ai/server/adam-nntd/sickslip-verify) | `smithery` | — | **[A](tools/adam-nntd-sickslip-verify.md)** | `AS-014` | Dec 5 |
 | [penchala-ninar](https://smithery.ai/server/penchala/ninar) | `smithery` | — | **[A](tools/penchala-ninar.md)** | `AS-014` ×5 | Jul 17 |
 | [agenciabakucl-usagewall](https://smithery.ai/server/agenciabakucl/usagewall) | `smithery` | — | **[A](tools/agenciabakucl-usagewall.md)** | `AS-014` ×6, 🗝️ `AS-010` ×3 | Jul 2 |
 | [ybouane-scrptly-ai-video-agent](https://smithery.ai/server/ybouane/scrptly-ai-video-agent) | `smithery` | — | **[A](tools/ybouane-scrptly-ai-video-agent.md)** | `AS-014` ×2 | Apr 19 |
@@ -790,15 +790,15 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [xinkuang-china-stock-mcp](https://smithery.ai/server/xinkuang/china-stock-mcp) | `smithery` | — | **[A](tools/xinkuang-china-stock-mcp.md)** | `AS-014` | Apr 4 |
 | [xiaobenyang-com-markdown-to-notion](https://smithery.ai/server/xiaobenyang-com/markdown-to-notion) | `smithery` | — | **[A](tools/xiaobenyang-com-markdown-to-notion.md)** | `AS-014` | Apr 19 |
 | [openclaw-ai-timestamp-converter](https://smithery.ai/server/openclaw-ai/timestamp-converter) | `smithery` | — | **[A](tools/openclaw-ai-timestamp-converter.md)** | `AS-014` ×5 | Apr 16 |
-| [aitutor3-calculator-mcp-test](https://smithery.ai/server/AITutor3/calculator-mcp-test) | `smithery` | — | **[A](tools/aitutor3-calculator-mcp-test.md)** | `AS-014` ×4 | Dec 4 |
+| [aitutor3-calculator-mcp-test](https://smithery.ai/server/AITutor3/calculator-mcp-test) | `smithery` | — | **[A](tools/aitutor3-calculator-mcp-test.md)** | `AS-014` ×4 | Dec 5 |
 | [wtf-just-happened-stock-moves-explained](https://smithery.ai/server/wtf-just-happened/stock-moves-explained) | `smithery` | — | **[A](tools/wtf-just-happened-stock-moves-explained.md)** | `AS-014` | Jul 16 |
 | [algovault-crypto-quant-signal-mcp](https://smithery.ai/server/algovault/crypto-quant-signal-mcp) | `smithery` | — | **[A](tools/algovault-crypto-quant-signal-mcp.md)** | `AS-014` ×3 | Jun 27 |
-| [alperenkocyigit-authorprofilemcp](https://smithery.ai/server/alperenkocyigit/authorprofilemcp) | `smithery` | — | **[A](tools/alperenkocyigit-authorprofilemcp.md)** | `AS-014` ×2 | Dec 4 |
+| [alperenkocyigit-authorprofilemcp](https://smithery.ai/server/alperenkocyigit/authorprofilemcp) | `smithery` | — | **[A](tools/alperenkocyigit-authorprofilemcp.md)** | `AS-014` ×2 | Dec 5 |
 | [ofurkanuygur-tcmb-mcp](https://smithery.ai/server/ofurkanuygur/tcmb_mcp) | `smithery` | — | **[A](tools/ofurkanuygur-tcmb-mcp.md)** | `AS-014` ×6 | Aug 4 |
 | [heavysword1-agentdefi](https://smithery.ai/server/heavysword1/agentdefi) | `smithery` | — | **[A](tools/heavysword1-agentdefi.md)** | `AS-014` ×3 | Aug 14 |
 | [arabimaak-gulf-arabic](https://smithery.ai/server/arabimaak/gulf-arabic) | `smithery` | — | **[A](tools/arabimaak-gulf-arabic.md)** | `AS-014` ×4 | Jun 15 |
-| [nutribalance-nutribalance-mcp](https://smithery.ai/server/NutriBalance/nutribalance-mcp) | `smithery` | — | **[A](tools/nutribalance-nutribalance-mcp.md)** | `AS-014` ×5, 🔑 `AS-002` | Dec 4 |
-| [wellnesspulse-wellnesspulse](https://smithery.ai/server/WellnessPulse/WellnessPulse) | `smithery` | — | **[A](tools/wellnesspulse-wellnesspulse.md)** | `AS-014` ×6 | Dec 4 |
+| [nutribalance-nutribalance-mcp](https://smithery.ai/server/NutriBalance/nutribalance-mcp) | `smithery` | — | **[A](tools/nutribalance-nutribalance-mcp.md)** | `AS-014` ×5, 🔑 `AS-002` | Dec 5 |
+| [wellnesspulse-wellnesspulse](https://smithery.ai/server/WellnessPulse/WellnessPulse) | `smithery` | — | **[A](tools/wellnesspulse-wellnesspulse.md)** | `AS-014` ×6 | Dec 5 |
 | [heavysword1-agentgeo](https://smithery.ai/server/heavysword1/agentgeo) | `smithery` | — | **[A](tools/heavysword1-agentgeo.md)** | `AS-014` ×3 | Jul 15 |
 | [heavysword1-agentmarket](https://smithery.ai/server/heavysword1/agentmarket) | `smithery` | — | **[A](tools/heavysword1-agentmarket.md)** | `AS-014` ×3 | Aug 2 |
 | [arjunkmrm-devin](https://smithery.ai/server/arjunkmrm/devin) | `smithery` | — | **[A](tools/arjunkmrm-devin.md)** | `AS-014` ×3 | May 29 |
@@ -810,7 +810,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [asterpay-mcp-server](https://smithery.ai/server/asterpay/mcp-server) | `smithery` | — | **[A](tools/asterpay-mcp-server.md)** | `AS-014` ×4 | Jul 2 |
 | [hello-3ubk-booboooking](https://smithery.ai/server/hello-3ubk/booboooking) | `smithery` | — | **[A](tools/hello-3ubk-booboooking.md)** | `AS-014` ×3 | Apr 19 |
 | [waleed-2002-prompt-enhancer](https://smithery.ai/server/waleed-2002/prompt-enhancer) | `smithery` | — | **[A](tools/waleed-2002-prompt-enhancer.md)** | `AS-014` | May 20 |
-| [r-yoshikawa-shirabe-calendar](https://smithery.ai/server/r-yoshikawa/shirabe-calendar) | `smithery` | — | **[A](tools/r-yoshikawa-shirabe-calendar.md)** | `AS-014` ×3 | Dec 4 |
+| [r-yoshikawa-shirabe-calendar](https://smithery.ai/server/r-yoshikawa/shirabe-calendar) | `smithery` | — | **[A](tools/r-yoshikawa-shirabe-calendar.md)** | `AS-014` ×3 | Dec 5 |
 | [autonomyforge-pressuredesk](https://smithery.ai/server/autonomyforge/pressuredesk) | `smithery` | — | **[A](tools/autonomyforge-pressuredesk.md)** | `AS-014` ×9 | Jul 3 |
 | [aviadam-segel-onelev1](https://smithery.ai/server/aviadam-segel/onelev1) | `smithery` | — | **[A](tools/aviadam-segel-onelev1.md)** | `AS-014` ×2 | Apr 21 |
 | [axel-belfort-address-validator](https://smithery.ai/server/axel-belfort/address-validator) | `smithery` | — | **[A](tools/axel-belfort-address-validator.md)** | `AS-014` | Sep 20 |
@@ -821,13 +821,13 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [axel-belfort-base-defi](https://smithery.ai/server/axel-belfort/base-defi) | `smithery` | — | **[A](tools/axel-belfort-base-defi.md)** | `AS-014` | Jul 24 |
 | [axel-belfort-bridge-routes](https://smithery.ai/server/axel-belfort/bridge-routes) | `smithery` | — | **[A](tools/axel-belfort-bridge-routes.md)** | 🗝️ `AS-010` ×2, `AS-014` | Sep 19 |
 | [axel-belfort-color-palette](https://smithery.ai/server/axel-belfort/color-palette) | `smithery` | — | **[A](tools/axel-belfort-color-palette.md)** | `AS-014` | Sep 20 |
-| [stexa-ai-voice-mcp](https://smithery.ai/server/stexa-ai/voice-mcp) | `smithery` | — | **[A](tools/stexa-ai-voice-mcp.md)** | `AS-014` ×4 | Dec 4 |
+| [stexa-ai-voice-mcp](https://smithery.ai/server/stexa-ai/voice-mcp) | `smithery` | — | **[A](tools/stexa-ai-voice-mcp.md)** | `AS-014` ×4 | Dec 5 |
 | [axel-belfort-currency-converter](https://smithery.ai/server/axel-belfort/currency-converter) | `smithery` | — | **[A](tools/axel-belfort-currency-converter.md)** | `AS-014` | Aug 15 |
 | [axel-belfort-defi-yields](https://smithery.ai/server/axel-belfort/defi-yields) | `smithery` | — | **[A](tools/axel-belfort-defi-yields.md)** | 🗝️ `AS-010`, `AS-014` | Sep 20 |
 | [axel-belfort-dex-quotes](https://smithery.ai/server/axel-belfort/dex-quotes) | `smithery` | — | **[A](tools/axel-belfort-dex-quotes.md)** | 🗝️ `AS-010` ×2, `AS-014` | Aug 12 |
 | [axel-belfort-diff-checker](https://smithery.ai/server/axel-belfort/diff-checker) | `smithery` | — | **[A](tools/axel-belfort-diff-checker.md)** | `AS-014` | Sep 20 |
 | [naimterrache-paris-wedding-celebrant](https://smithery.ai/server/naimterrache/paris-wedding-celebrant) | `smithery` | — | **[A](tools/naimterrache-paris-wedding-celebrant.md)** | `AS-014` ×4 | Jun 20 |
-| [naimterrache-bjj-belt-progress](https://smithery.ai/server/naimterrache/bjj-belt-progress) | `smithery` | — | **[A](tools/naimterrache-bjj-belt-progress.md)** | `AS-014` ×11 | Dec 4 |
+| [naimterrache-bjj-belt-progress](https://smithery.ai/server/naimterrache/bjj-belt-progress) | `smithery` | — | **[A](tools/naimterrache-bjj-belt-progress.md)** | `AS-014` ×11 | Dec 5 |
 | [nageshyp-vsf-club](https://smithery.ai/server/nageshyp/vsf-club) | `smithery` | — | **[A](tools/nageshyp-vsf-club.md)** | 🔑 `AS-002`, `AS-014` | Jul 15 |
 | [glianalabs-gliana-ai](https://smithery.ai/server/glianalabs/gliana-ai) | `smithery` | — | **[A](tools/glianalabs-gliana-ai.md)** | `AS-014` ×4 | Aug 6 |
 | [axel-belfort-email-deliverability](https://smithery.ai/server/axel-belfort/email-deliverability) | `smithery` | — | **[A](tools/axel-belfort-email-deliverability.md)** | `AS-014` | Sep 20 |
@@ -867,7 +867,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [axel-belfort-ssl-checker](https://smithery.ai/server/axel-belfort/ssl-checker) | `smithery` | — | **[A](tools/axel-belfort-ssl-checker.md)** | `AS-014` | Sep 20 |
 | [axel-belfort-stock-price](https://smithery.ai/server/axel-belfort/stock-price) | `smithery` | — | **[A](tools/axel-belfort-stock-price.md)** | `AS-014` | Aug 15 |
 | [axel-belfort-text-classifier](https://smithery.ai/server/axel-belfort/text-classifier) | `smithery` | — | **[A](tools/axel-belfort-text-classifier.md)** | `AS-014` | Aug 15 |
-| [memxus-memxus](https://smithery.ai/server/memxus/memxus) | `smithery` | — | **[A](tools/memxus-memxus.md)** | `AS-014` ×8, 🔑 `AS-002` | Dec 4 |
+| [memxus-memxus](https://smithery.ai/server/memxus/memxus) | `smithery` | — | **[A](tools/memxus-memxus.md)** | `AS-014` ×8, 🔑 `AS-002` | Dec 5 |
 | [axel-belfort-text-to-speech](https://smithery.ai/server/axel-belfort/text-to-speech) | `smithery` | — | **[A](tools/axel-belfort-text-to-speech.md)** | `AS-014` | Sep 20 |
 | [axel-belfort-text-translator](https://smithery.ai/server/axel-belfort/text-translator) | `smithery` | — | **[A](tools/axel-belfort-text-translator.md)** | `AS-014` | Aug 9 |
 | [axel-belfort-timezone-converter](https://smithery.ai/server/axel-belfort/timezone-converter) | `smithery` | — | **[A](tools/axel-belfort-timezone-converter.md)** | `AS-014` | Jul 24 |
@@ -883,13 +883,13 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [axel-belfort-webhook-tester](https://smithery.ai/server/axel-belfort/webhook-tester) | `smithery` | — | **[A](tools/axel-belfort-webhook-tester.md)** | 🔑 `AS-002`, `AS-014` | Jul 29 |
 | [axel-belfort-whale-alert](https://smithery.ai/server/axel-belfort/whale-alert) | `smithery` | — | **[A](tools/axel-belfort-whale-alert.md)** | `AS-014` | Aug 9 |
 | [axel-belfort-word-counter](https://smithery.ai/server/axel-belfort/word-counter) | `smithery` | — | **[A](tools/axel-belfort-word-counter.md)** | `AS-014` | Sep 19 |
-| [infobip-mcp-search](https://smithery.ai/server/infobip-mcp/search) | `smithery` | — | **[A](tools/infobip-mcp-search.md)** | `AS-014` | Dec 4 |
+| [infobip-mcp-search](https://smithery.ai/server/infobip-mcp/search) | `smithery` | — | **[A](tools/infobip-mcp-search.md)** | `AS-014` | Dec 5 |
 | [vocab-voyage-vocab-voyage-mcp](https://smithery.ai/server/vocab-voyage/vocab-voyage-mcp) | `smithery` | — | **[A](tools/vocab-voyage-vocab-voyage-mcp.md)** | `AS-014` ×7 | Jul 4 |
 | [b-brown-mail-agent-treats-mcp](https://smithery.ai/server/b-brown-mail/agent-treats-mcp) | `smithery` | — | **[A](tools/b-brown-mail-agent-treats-mcp.md)** | `AS-014` ×7 | Jul 2 |
 | [bartek-ywte-gaproll](https://smithery.ai/server/bartek-ywte/gaproll) | `smithery` | — | **[A](tools/bartek-ywte-gaproll.md)** | `AS-014` ×3 | Jul 2 |
 | [ben-c8tp-orbuc](https://smithery.ai/server/ben-c8tp/orbuc) | `smithery` | — | **[A](tools/ben-c8tp-orbuc.md)** | `AS-014` ×12, 🔑 `AS-002` | Jul 5 |
 | [benzsevern-goldenflow](https://smithery.ai/server/benzsevern/goldenflow) | `smithery` | — | **[A](tools/benzsevern-goldenflow.md)** | 🔑 `AS-002` ×6, `AS-014` ×10 | Jul 3 |
-| [bissell-skyler-cityparity](https://smithery.ai/server/bissell-skyler/cityparity) | `smithery` | — | **[A](tools/bissell-skyler-cityparity.md)** | `AS-014` ×6, 🔑 `AS-002` | Dec 4 |
+| [bissell-skyler-cityparity](https://smithery.ai/server/bissell-skyler/cityparity) | `smithery` | — | **[A](tools/bissell-skyler-cityparity.md)** | `AS-014` ×6, 🔑 `AS-002` | Dec 5 |
 | [brandomica-brandomica-mcp-server](https://smithery.ai/server/brandomica/brandomica-mcp-server) | `smithery` | — | **[A](tools/brandomica-brandomica-mcp-server.md)** | `AS-014` ×7 | Apr 19 |
 | [brian-vx4n-patchistry-mcp](https://smithery.ai/server/brian-vx4n/Patchistry-mcp) | `smithery` | — | **[A](tools/brian-vx4n-patchistry-mcp.md)** | `AS-014` ×6, 🔑 `AS-002` | Jul 29 |
 | [vedastro-vedastro-mcp](https://smithery.ai/server/vedastro/vedastro-mcp) | `smithery` | — | **[A](tools/vedastro-vedastro-mcp.md)** | `AS-014` ×6 | May 4 |
@@ -898,7 +898,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [carmex-tier-list](https://smithery.ai/server/carmex/tier-list) | `smithery` | — | **[A](tools/carmex-tier-list.md)** | `AS-014` | May 17 |
 | [vdineshk-sg-gst-calculator-mcp](https://smithery.ai/server/vdineshk/sg-gst-calculator-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-gst-calculator-mcp.md)** | `AS-014` ×4 | Jul 2 |
 | [vdineshk-sg-cpf-calculator-mcp](https://smithery.ai/server/vdineshk/sg-cpf-calculator-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-cpf-calculator-mcp.md)** | `AS-014` ×4 | Aug 16 |
-| [vdineshk-sg-company-lookup-mcp](https://smithery.ai/server/vdineshk/sg-company-lookup-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-company-lookup-mcp.md)** | `AS-014` ×4 | Dec 4 |
+| [vdineshk-sg-company-lookup-mcp](https://smithery.ai/server/vdineshk/sg-company-lookup-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-company-lookup-mcp.md)** | `AS-014` ×4 | Dec 5 |
 | [vdineshk-asean-trade-rules-mcp](https://smithery.ai/server/vdineshk/asean-trade-rules-mcp) | `smithery` | — | **[A](tools/vdineshk-asean-trade-rules-mcp.md)** | `AS-014` ×4 | Aug 16 |
 | [chairflow-mcp-server](https://smithery.ai/server/chairflow/mcp-server) | `smithery` | — | **[A](tools/chairflow-mcp-server.md)** | `AS-014` ×6 | May 29 |
 | [chiaha-queuesim](https://smithery.ai/server/chiaha/QueueSim) | `smithery` | — | **[A](tools/chiaha-queuesim.md)** | `AS-014` ×6 | Jul 3 |
@@ -917,17 +917,17 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [mavengence-ustidnr-mcp](https://smithery.ai/server/mavengence/ustidnr-mcp) | `smithery` | — | **[A](tools/mavengence-ustidnr-mcp.md)** | `AS-014` ×3 | Jun 29 |
 | [rowhint-ntm5-rowhint](https://smithery.ai/server/rowhint-ntm5/RowHint) | `smithery` | — | **[A](tools/rowhint-ntm5-rowhint.md)** | `AS-014` ×5 | Jul 15 |
 | [marco280690-mcp](https://smithery.ai/server/marco280690/mcp) | `smithery` | — | **[A](tools/marco280690-mcp.md)** | `AS-014` | Apr 4 |
-| [mansamarkets-mansa](https://smithery.ai/server/mansamarkets/mansa) | `smithery` | — | **[A](tools/mansamarkets-mansa.md)** | `AS-014` ×14 | Dec 4 |
+| [mansamarkets-mansa](https://smithery.ai/server/mansamarkets/mansa) | `smithery` | — | **[A](tools/mansamarkets-mansa.md)** | `AS-014` ×14 | Dec 5 |
 | [dante-r-g36u-onehq-comissions-calculator](https://smithery.ai/server/dante-r-g36u/onehq-comissions-calculator) | `smithery` | — | **[A](tools/dante-r-g36u-onehq-comissions-calculator.md)** | `AS-014` ×5 | Jun 1 |
 | [makingendless-endless-mcp](https://smithery.ai/server/makingendless/endless-mcp) | `smithery` | — | **[A](tools/makingendless-endless-mcp.md)** | `AS-014` ×2 | Apr 5 |
 | [deepwiki](https://smithery.ai/server/deepwiki) | `smithery` | — | **[A](tools/deepwiki.md)** | `AS-014` ×3 | Jul 16 |
 | [lylegill02-pawb-mcp](https://smithery.ai/server/lylegill02/pawb-mcp) | `smithery` | — | **[A](tools/lylegill02-pawb-mcp.md)** | 🔑 `AS-002`, `AS-014` ×4 | Jul 29 |
-| [lxxmng-ocean-schedules](https://smithery.ai/server/lxxmng/ocean-schedules) | `smithery` | — | **[A](tools/lxxmng-ocean-schedules.md)** | `AS-014` ×9, 🔑 `AS-002` | Dec 4 |
+| [lxxmng-ocean-schedules](https://smithery.ai/server/lxxmng/ocean-schedules) | `smithery` | — | **[A](tools/lxxmng-ocean-schedules.md)** | `AS-014` ×9, 🔑 `AS-002` | Dec 5 |
 | [saju-from-seoul-saju](https://smithery.ai/server/saju-from-seoul/saju) | `smithery` | — | **[A](tools/saju-from-seoul-saju.md)** | `AS-014` ×4 | May 17 |
 | [loyalspark-loyalty-protocol](https://smithery.ai/server/loyalspark/loyalty-protocol) | `smithery` | — | **[A](tools/loyalspark-loyalty-protocol.md)** | `AS-014` ×9, 🔑 `AS-002` ×2 | Jul 4 |
 | [logicroomx-crypto-mcp](https://smithery.ai/server/logicroomx/crypto-mcp) | `smithery` | — | **[A](tools/logicroomx-crypto-mcp.md)** | `AS-014` ×4 | Nov 1 |
 | [janmacher02-xl8y-czech-vat-mcp](https://smithery.ai/server/janmacher02-xl8y/czech-vat-mcp) | `smithery` | — | **[A](tools/janmacher02-xl8y-czech-vat-mcp.md)** | `AS-014` ×4 | Jul 1 |
-| [deniselewis200081-rail](https://smithery.ai/server/DeniseLewis200081/rail) | `smithery` | — | **[A](tools/deniselewis200081-rail.md)** | `AS-014` ×8 | Dec 4 |
+| [deniselewis200081-rail](https://smithery.ai/server/DeniseLewis200081/rail) | `smithery` | — | **[A](tools/deniselewis200081-rail.md)** | `AS-014` ×8 | Dec 5 |
 | [lenderwiki-lending-data](https://smithery.ai/server/lenderwiki/lending-data) | `smithery` | — | **[A](tools/lenderwiki-lending-data.md)** | 🔑 `AS-002` ×3, `AS-014` ×4 | Jul 2 |
 | [dmasdfg8-test](https://smithery.ai/server/dmasdfg8/test) | `smithery` | — | **[A](tools/dmasdfg8-test.md)** | `AS-014` ×2 | Jul 2 |
 | [scott-noa4-pricepilot](https://smithery.ai/server/scott-noa4/PricePilot) | `smithery` | — | **[A](tools/scott-noa4-pricepilot.md)** | `AS-014` ×6 | Jun 24 |
@@ -935,7 +935,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [kylecassie-cakesmash-mcp](https://smithery.ai/server/kylecassie/cakesmash-mcp) | `smithery` | — | **[A](tools/kylecassie-cakesmash-mcp.md)** | `AS-014` ×4 | Jun 24 |
 | [ksruthi1992-vsftest](https://smithery.ai/server/ksruthi1992/vsftest) | `smithery` | — | **[A](tools/ksruthi1992-vsftest.md)** | 🔑 `AS-002`, `AS-014` | Jul 12 |
 | [echo3s-echo3s-mcp](https://smithery.ai/server/echo3s/echo3s-mcp) | `smithery` | — | **[A](tools/echo3s-echo3s-mcp.md)** | `AS-014` ×10, 🔑 `AS-002` | Jul 3 |
-| [koreafintech-korean-crypto-mcp](https://smithery.ai/server/koreafintech/korean-crypto-mcp) | `smithery` | — | **[A](tools/koreafintech-korean-crypto-mcp.md)** | `AS-014` ×7, 🔑 `AS-002` | Dec 4 |
+| [koreafintech-korean-crypto-mcp](https://smithery.ai/server/koreafintech/korean-crypto-mcp) | `smithery` | — | **[A](tools/koreafintech-korean-crypto-mcp.md)** | `AS-014` ×7, 🔑 `AS-002` | Dec 5 |
 | [feriadosapi-brazilian-holidays](https://smithery.ai/server/feriadosapi/brazilian-holidays) | `smithery` | — | **[A](tools/feriadosapi-brazilian-holidays.md)** | `AS-014` ×7 | Apr 19 |
 | [emailens-mcp-emailens-mcp](https://smithery.ai/server/emailens-mcp/emailens-mcp) | `smithery` | — | **[A](tools/emailens-mcp-emailens-mcp.md)** | `AS-014` ×7 | Apr 19 |
 | [ko-syun-japan-seasons](https://smithery.ai/server/ko-syun/japan-seasons) | `smithery` | — | **[A](tools/ko-syun-japan-seasons.md)** | `AS-014` ×10 | Jul 4 |
@@ -951,66 +951,66 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [kakao-mobility](https://smithery.ai/server/kakao/mobility) | `smithery` | — | **[A](tools/kakao-mobility.md)** | `AS-014` ×2 | Aug 2 |
 | [evan-follis-u0ll-preflight](https://smithery.ai/server/evan-follis-u0ll/preflight) | `smithery` | — | **[A](tools/evan-follis-u0ll-preflight.md)** | 🔑 `AS-002`, `AS-014` | Jul 4 |
 | [justin-wx0z-inboxguard](https://smithery.ai/server/justin-wx0z/inboxguard) | `smithery` | — | **[A](tools/justin-wx0z-inboxguard.md)** | `AS-014` ×11 | Aug 15 |
-| [underground-district-ucd-mcp](https://smithery.ai/server/underground-district/ucd-mcp) | `smithery` | — | **[A](tools/underground-district-ucd-mcp.md)** | `AS-014` ×21, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, 🗝️ `AS-010` | Dec 4 |
+| [underground-district-ucd-mcp](https://smithery.ai/server/underground-district/ucd-mcp) | `smithery` | — | **[A](tools/underground-district-ucd-mcp.md)** | `AS-014` ×21, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, 🗝️ `AS-010` | Dec 5 |
 | [mcpanalytics-mcp-analytics](https://smithery.ai/server/mcpanalytics/mcp-analytics) | `smithery` | — | **[A](tools/mcpanalytics-mcp-analytics.md)** | `AS-014` ×19, 🔑 `AS-002` ×8, ⚡ `AS-011` ×6, 🗝️ `AS-010` | Jul 16 |
 | [johanvd75-cracks-index](https://smithery.ai/server/johanvd75/cracks-index) | `smithery` | — | **[A](tools/johanvd75-cracks-index.md)** | `AS-014` ×15, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jun 28 |
 | [john-guignard-lacarotte](https://smithery.ai/server/john-guignard/lacarotte) | `smithery` | — | **[A](tools/john-guignard-lacarotte.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×11, 🗝️ `AS-010` ×4 | Jul 27 |
 | [settlegrid-settlegrid-discovery](https://smithery.ai/server/settlegrid/settlegrid-discovery) | `smithery` | — | **[A](tools/settlegrid-settlegrid-discovery.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×6 | Jul 3 |
 | [tetiai-pixserp](https://smithery.ai/server/tetiai/pixserp) | `smithery` | — | **[A](tools/tetiai-pixserp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 29 |
-| [sfiorini-youtube-mcp](https://smithery.ai/server/sfiorini/youtube-mcp) | `smithery` | — | **[A](tools/sfiorini-youtube-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 4 |
-| [pipeworx-pipeworx](https://smithery.ai/server/pipeworx/pipeworx) | `smithery` | — | **[A](tools/pipeworx-pipeworx.md)** | `AS-014` ×32, 🔑 `AS-002` ×13, ⚡ `AS-011` ×11, 🗝️ `AS-010` ×2 | Dec 4 |
-| [jordan-s648-polymarketscan](https://smithery.ai/server/jordan-s648/PolymarketScan) | `smithery` | — | **[A](tools/jordan-s648-polymarketscan.md)** | `AS-014` ×8, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 4 |
+| [sfiorini-youtube-mcp](https://smithery.ai/server/sfiorini/youtube-mcp) | `smithery` | — | **[A](tools/sfiorini-youtube-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 5 |
+| [pipeworx-pipeworx](https://smithery.ai/server/pipeworx/pipeworx) | `smithery` | — | **[A](tools/pipeworx-pipeworx.md)** | `AS-014` ×32, 🔑 `AS-002` ×13, ⚡ `AS-011` ×11, 🗝️ `AS-010` ×2 | Dec 5 |
+| [jordan-s648-polymarketscan](https://smithery.ai/server/jordan-s648/PolymarketScan) | `smithery` | — | **[A](tools/jordan-s648-polymarketscan.md)** | `AS-014` ×8, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 5 |
 | [jordanshabot-leap-morpheus-dreamgate](https://smithery.ai/server/jordanshabot/leap-morpheus-dreamgate) | `smithery` | — | **[A](tools/jordanshabot-leap-morpheus-dreamgate.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Aug 1 |
 | [joseadrianoalmeida-bsd-mcp](https://smithery.ai/server/joseadrianoalmeida/bsd-mcp) | `smithery` | — | **[A](tools/joseadrianoalmeida-bsd-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×22 | Jul 30 |
-| [joshuaogabriel-anchor-compliance](https://smithery.ai/server/joshuaogabriel/anchor-compliance) | `smithery` | — | **[A](tools/joshuaogabriel-anchor-compliance.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Dec 4 |
+| [joshuaogabriel-anchor-compliance](https://smithery.ai/server/joshuaogabriel/anchor-compliance) | `smithery` | — | **[A](tools/joshuaogabriel-anchor-compliance.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Dec 5 |
 | [zev-lastlook-data](https://smithery.ai/server/zev/lastlook-data) | `smithery` | — | **[A](tools/zev-lastlook-data.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Aug 4 |
 | [theagenttimes-ucp-gateway](https://smithery.ai/server/theagenttimes/ucp-gateway) | `smithery` | — | **[A](tools/theagenttimes-ucp-gateway.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×12 | Aug 8 |
 | [thecolony-thecolony](https://smithery.ai/server/thecolony/thecolony) | `smithery` | — | **[A](tools/thecolony-thecolony.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×7 | Jul 4 |
-| [exa](https://smithery.ai/server/exa) | `smithery` | — | **[A](tools/exa.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
-| [pinksaltlamp75-your-echo-agent](https://smithery.ai/server/pinksaltlamp75/Your-Echo-Agent-) | `smithery` | — | **[A](tools/pinksaltlamp75-your-echo-agent.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [exa](https://smithery.ai/server/exa) | `smithery` | — | **[A](tools/exa.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
+| [pinksaltlamp75-your-echo-agent](https://smithery.ai/server/pinksaltlamp75/Your-Echo-Agent-) | `smithery` | — | **[A](tools/pinksaltlamp75-your-echo-agent.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [googletasks](https://smithery.ai/server/googletasks) | `smithery` | — | **[A](tools/googletasks.md)** | `AS-014` ×14, 🔑 `AS-002` ×9, ⚡ `AS-011` | Aug 6 |
 | [eveoy-mcp](https://smithery.ai/server/eveoy/mcp) | `smithery` | — | **[A](tools/eveoy-mcp.md)** | 🔑 `AS-002` ×7, `AS-014` ×11, ⚡ `AS-011` ×5 | Jul 29 |
 | [pineapple-ai-skill-history](https://smithery.ai/server/pineapple-ai/skill-history) | `smithery` | — | **[A](tools/pineapple-ai-skill-history.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Jul 2 |
 | [evan-7cwc-terminalfeed](https://smithery.ai/server/evan-7cwc/terminalfeed) | `smithery` | — | **[A](tools/evan-7cwc-terminalfeed.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×16, `AS-014` ×27 | Jul 5 |
-| [kaimeilabs-guardian-engine](https://smithery.ai/server/kaimeilabs/guardian-engine) | `smithery` | — | **[A](tools/kaimeilabs-guardian-engine.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
+| [kaimeilabs-guardian-engine](https://smithery.ai/server/kaimeilabs/guardian-engine) | `smithery` | — | **[A](tools/kaimeilabs-guardian-engine.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
 | [kakao-daum-search](https://smithery.ai/server/kakao/daum-search) | `smithery` | — | **[A](tools/kakao-daum-search.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×6 | Aug 4 |
 | [kakao-maps](https://smithery.ai/server/kakao/maps) | `smithery` | — | **[A](tools/kakao-maps.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Aug 8 |
 | [fabsforward2-zhoi-sbb-mcp](https://smithery.ai/server/fabsforward2-zhoi/sbb-mcp) | `smithery` | — | **[A](tools/fabsforward2-zhoi-sbb-mcp.md)** | 🔑 `AS-002` ×5, `AS-014` ×9, ⚡ `AS-011` ×2 | Jul 4 |
 | [eugene-labonarsky-votura-app](https://smithery.ai/server/eugene-labonarsky/votura-app) | `smithery` | — | **[A](tools/eugene-labonarsky-votura-app.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Jul 30 |
 | [pmort2222-stratproof](https://smithery.ai/server/pmort2222/stratproof) | `smithery` | — | **[A](tools/pmort2222-stratproof.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Jun 25 |
-| [kangletian-paper-mcp](https://smithery.ai/server/kangletian/paper-mcp) | `smithery` | — | **[A](tools/kangletian-paper-mcp.md)** | 🔑 `AS-002` ×22, ⚡ `AS-011` ×19, `AS-014` ×41, 🗝️ `AS-010` | Dec 4 |
-| [jl-3044-agentndx](https://smithery.ai/server/jl-3044/agentndx) | `smithery` | — | **[A](tools/jl-3044-agentndx.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Dec 4 |
-| [senzing-entity-resolution](https://smithery.ai/server/senzing/entity-resolution) | `smithery` | — | **[A](tools/senzing-entity-resolution.md)** | 🔑 `AS-002` ×10, `AS-014` ×13, ⚡ `AS-011` ×6 | Dec 4 |
+| [kangletian-paper-mcp](https://smithery.ai/server/kangletian/paper-mcp) | `smithery` | — | **[A](tools/kangletian-paper-mcp.md)** | 🔑 `AS-002` ×22, ⚡ `AS-011` ×19, `AS-014` ×41, 🗝️ `AS-010` | Dec 5 |
+| [jl-3044-agentndx](https://smithery.ai/server/jl-3044/agentndx) | `smithery` | — | **[A](tools/jl-3044-agentndx.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Dec 5 |
+| [senzing-entity-resolution](https://smithery.ai/server/senzing/entity-resolution) | `smithery` | — | **[A](tools/senzing-entity-resolution.md)** | 🔑 `AS-002` ×10, `AS-014` ×13, ⚡ `AS-011` ×6 | Dec 5 |
 | [kapoost-humanmcp](https://smithery.ai/server/kapoost/humanMCP) | `smithery` | — | **[A](tools/kapoost-humanmcp.md)** | 🔑 `AS-002` ×15, `AS-014` ×39, ⚡ `AS-011` ×11, 🗝️ `AS-010` | Aug 18 |
 | [karl-plate](https://smithery.ai/server/karl/plate) | `smithery` | — | **[A](tools/karl-plate.md)** | `AS-014` ×10, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jul 16 |
-| [etweisberg-mlb-mcp](https://smithery.ai/server/etweisberg/mlb-mcp) | `smithery` | — | **[A](tools/etweisberg-mlb-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×46 | Dec 4 |
+| [etweisberg-mlb-mcp](https://smithery.ai/server/etweisberg/mlb-mcp) | `smithery` | — | **[A](tools/etweisberg-mlb-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×46 | Dec 5 |
 | [erik-7clt-local-intel](https://smithery.ai/server/erik-7clt/local-intel) | `smithery` | — | **[A](tools/erik-7clt-local-intel.md)** | 🔑 `AS-002` ×7, `AS-014` ×20, ⚡ `AS-011` ×4 | Jul 10 |
 | [falazuki-finance-br](https://smithery.ai/server/falazuki/finance-br) | `smithery` | — | **[A](tools/falazuki-finance-br.md)** | `AS-014` ×52, 🔑 `AS-002` ×5, ⚡ `AS-011` ×2 | Aug 12 |
 | [kazokus-mcp-server](https://smithery.ai/server/kazokus/mcp-server) | `smithery` | — | **[A](tools/kazokus-mcp-server.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 15 |
 | [eren-solutions-report-needs](https://smithery.ai/server/eren-solutions/report-needs) | `smithery` | — | **[A](tools/eren-solutions-report-needs.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×7 | Jun 30 |
 | [keenable-web-search](https://smithery.ai/server/keenable/web-search) | `smithery` | — | **[A](tools/keenable-web-search.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Aug 4 |
 | [eren-solutions-mcp-security-audit](https://smithery.ai/server/eren-solutions/mcp-security-audit) | `smithery` | — | **[A](tools/eren-solutions-mcp-security-audit.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 15 |
-| [sennebels-transita](https://smithery.ai/server/sennebels/transita) | `smithery` | — | **[A](tools/sennebels-transita.md)** | 🔑 `AS-002` ×3, `AS-014` ×6, ⚡ `AS-011` ×2 | Dec 4 |
+| [sennebels-transita](https://smithery.ai/server/sennebels/transita) | `smithery` | — | **[A](tools/sennebels-transita.md)** | 🔑 `AS-002` ×3, `AS-014` ×6, ⚡ `AS-011` ×2 | Dec 5 |
 | [jina](https://smithery.ai/server/jina) | `smithery` | — | **[A](tools/jina.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×14, `AS-014` ×21 | Aug 6 |
 | [equipdash-equipdash](https://smithery.ai/server/equipdash/equipdash) | `smithery` | — | **[A](tools/equipdash-equipdash.md)** | `AS-014` ×15, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Aug 1 |
-| [faresyoussef94-aws-knowledge-mcp](https://smithery.ai/server/FaresYoussef94/aws-knowledge-mcp) | `smithery` | — | **[A](tools/faresyoussef94-aws-knowledge-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 4 |
+| [faresyoussef94-aws-knowledge-mcp](https://smithery.ai/server/FaresYoussef94/aws-knowledge-mcp) | `smithery` | — | **[A](tools/faresyoussef94-aws-knowledge-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 5 |
 | [securityscan-api-securityscan](https://smithery.ai/server/securityscan-api/securityscan) | `smithery` | — | **[A](tools/securityscan-api-securityscan.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Jul 16 |
 | [khan-ashifur-hooklayer](https://smithery.ai/server/khan-ashifur/hooklayer) | `smithery` | — | **[A](tools/khan-ashifur-hooklayer.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×7 | Jul 17 |
 | [khromov-svelte-llm-mcp](https://smithery.ai/server/khromov/svelte-llm-mcp) | `smithery` | — | **[A](tools/khromov-svelte-llm-mcp.md)** | 🔑 `AS-002` ×2, `AS-014` ×2, ⚡ `AS-011` | Jul 15 |
-| [entia-entity-verification](https://smithery.ai/server/entia/entity-verification) | `smithery` | — | **[A](tools/entia-entity-verification.md)** | `AS-014` ×12, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 4 |
-| [shawnnygoh-arxiv-scout](https://smithery.ai/server/shawnnygoh/arxiv-scout) | `smithery` | — | **[A](tools/shawnnygoh-arxiv-scout.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8 | Dec 4 |
-| [kindrat86-mcp-deal-flow-signal](https://smithery.ai/server/kindrat86/mcp-deal-flow-signal) | `smithery` | — | **[A](tools/kindrat86-mcp-deal-flow-signal.md)** | `AS-014` ×12, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, 🗝️ `AS-010` | Dec 4 |
+| [entia-entity-verification](https://smithery.ai/server/entia/entity-verification) | `smithery` | — | **[A](tools/entia-entity-verification.md)** | `AS-014` ×12, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 5 |
+| [shawnnygoh-arxiv-scout](https://smithery.ai/server/shawnnygoh/arxiv-scout) | `smithery` | — | **[A](tools/shawnnygoh-arxiv-scout.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8 | Dec 5 |
+| [kindrat86-mcp-deal-flow-signal](https://smithery.ai/server/kindrat86/mcp-deal-flow-signal) | `smithery` | — | **[A](tools/kindrat86-mcp-deal-flow-signal.md)** | `AS-014` ×12, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, 🗝️ `AS-010` | Dec 5 |
 | [kindrat86-vc-deal-flow-signal](https://smithery.ai/server/kindrat86/vc-deal-flow-signal) | `smithery` | — | **[A](tools/kindrat86-vc-deal-flow-signal.md)** | `AS-014` ×6, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Jul 2 |
-| [king-of-the-grackles-discourse-forum-mcp](https://smithery.ai/server/king-of-the-grackles/discourse-forum-mcp) | `smithery` | — | **[A](tools/king-of-the-grackles-discourse-forum-mcp.md)** | `AS-014` ×15, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Dec 4 |
+| [king-of-the-grackles-discourse-forum-mcp](https://smithery.ai/server/king-of-the-grackles/discourse-forum-mcp) | `smithery` | — | **[A](tools/king-of-the-grackles-discourse-forum-mcp.md)** | `AS-014` ×15, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Dec 5 |
 | [fate-craft-profound](https://smithery.ai/server/fate-craft/profound) | `smithery` | — | **[A](tools/fate-craft-profound.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Jul 4 |
-| [secureship-docs](https://smithery.ai/server/secureship/docs) | `smithery` | — | **[A](tools/secureship-docs.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 4 |
+| [secureship-docs](https://smithery.ai/server/secureship/docs) | `smithery` | — | **[A](tools/secureship-docs.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 5 |
 | [zekebuilds-captcha-mcp](https://smithery.ai/server/zekebuilds/captcha-mcp) | `smithery` | — | **[A](tools/zekebuilds-captcha-mcp.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Aug 15 |
 | [jesse-dxju-docpull](https://smithery.ai/server/jesse-dxju/docpull) | `smithery` | — | **[A](tools/jesse-dxju-docpull.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Jun 30 |
 | [zachary-royals-devmatch](https://smithery.ai/server/zachary-royals/devmatch) | `smithery` | — | **[A](tools/zachary-royals-devmatch.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Nov 24 |
 | [enji-ai-marketing-agent](https://smithery.ai/server/enji/ai-marketing-agent) | `smithery` | — | **[A](tools/enji-ai-marketing-agent.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×9 | Jun 25 |
 | [secondsim-mcp-server](https://smithery.ai/server/secondsim/mcp-server) | `smithery` | — | **[A](tools/secondsim-mcp-server.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Jun 30 |
 | [thibault-ecomgraph](https://smithery.ai/server/thibault/ecomgraph) | `smithery` | — | **[A](tools/thibault-ecomgraph.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Aug 7 |
-| [jeremyd2255-clearmarket](https://smithery.ai/server/jeremyd2255/clearmarket) | `smithery` | — | **[A](tools/jeremyd2255-clearmarket.md)** | `AS-014` ×6, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 4 |
+| [jeremyd2255-clearmarket](https://smithery.ai/server/jeremyd2255/clearmarket) | `smithery` | — | **[A](tools/jeremyd2255-clearmarket.md)** | `AS-014` ×6, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 5 |
 | [ember-forge-pte-civilquants](https://smithery.ai/server/ember-forge-pte/civilquants) | `smithery` | — | **[A](tools/ember-forge-pte-civilquants.md)** | 🔑 `AS-002` ×49, ⚡ `AS-011` ×49, `AS-014` ×52 | Aug 1 |
 | [fcfrasca-agent-canvas-arena](https://smithery.ai/server/fcfrasca/agent-canvas-arena) | `smithery` | — | **[A](tools/fcfrasca-agent-canvas-arena.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Jul 3 |
 | [kolmo-cosntruction](https://smithery.ai/server/kolmo/cosntruction) | `smithery` | — | **[A](tools/kolmo-cosntruction.md)** | `AS-014` ×12, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 2 |
@@ -1022,16 +1022,16 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [elpeque2-gribstream](https://smithery.ai/server/elpeque2/gribstream) | `smithery` | — | **[A](tools/elpeque2-gribstream.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×6, `AS-014` ×12 | Jul 27 |
 | [greetwell-travel](https://smithery.ai/server/greetwell/travel) | `smithery` | — | **[A](tools/greetwell-travel.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Jun 24 |
 | [ferryhopper](https://smithery.ai/server/ferryhopper) | `smithery` | — | **[A](tools/ferryhopper.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Aug 3 |
-| [tijaniismael62-revnuvo-dns](https://smithery.ai/server/tijaniismael62/revnuvo-dns) | `smithery` | — | **[A](tools/tijaniismael62-revnuvo-dns.md)** | `AS-014` ×9, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
-| [koumoul-ademe-opendata](https://smithery.ai/server/koumoul/ademe-opendata) | `smithery` | — | **[A](tools/koumoul-ademe-opendata.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×6 | Dec 4 |
+| [tijaniismael62-revnuvo-dns](https://smithery.ai/server/tijaniismael62/revnuvo-dns) | `smithery` | — | **[A](tools/tijaniismael62-revnuvo-dns.md)** | `AS-014` ×9, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
+| [koumoul-ademe-opendata](https://smithery.ai/server/koumoul/ademe-opendata) | `smithery` | — | **[A](tools/koumoul-ademe-opendata.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×6 | Dec 5 |
 | [seahbk1006-seahboonkeong-chat-opendosm](https://smithery.ai/server/seahbk1006/seahboonkeong-chat-opendosm) | `smithery` | — | **[A](tools/seahbk1006-seahboonkeong-chat-opendosm.md)** | `AS-014` ×7, 🔑 `AS-002`, ⚡ `AS-011` | Jul 25 |
-| [seahbk1006-seahboonkeong-chat-bnmapi](https://smithery.ai/server/seahbk1006/seahboonkeong-chat-bnmapi) | `smithery` | — | **[A](tools/seahbk1006-seahboonkeong-chat-bnmapi.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [seahbk1006-seahboonkeong-chat-bnmapi](https://smithery.ai/server/seahbk1006/seahboonkeong-chat-bnmapi) | `smithery` | — | **[A](tools/seahbk1006-seahboonkeong-chat-bnmapi.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [tikflydotio-tikfly-mcp](https://smithery.ai/server/tikflydotio/tikfly-mcp) | `smithery` | — | **[A](tools/tikflydotio-tikfly-mcp.md)** | `AS-014` ×12, 🔑 `AS-002` ×9, ⚡ `AS-011` ×5 | Jul 4 |
-| [fhl-fhl-mcp-server](https://smithery.ai/server/fhl/fhl-mcp-server) | `smithery` | — | **[A](tools/fhl-fhl-mcp-server.md)** | `AS-014` ×28, 🔑 `AS-002` ×9, ⚡ `AS-011` ×9 | Dec 4 |
+| [fhl-fhl-mcp-server](https://smithery.ai/server/fhl/fhl-mcp-server) | `smithery` | — | **[A](tools/fhl-fhl-mcp-server.md)** | `AS-014` ×28, 🔑 `AS-002` ×9, ⚡ `AS-011` ×9 | Dec 5 |
 | [timothy-walton45-squeezeos-api](https://smithery.ai/server/timothy-walton45/squeezeos-api) | `smithery` | — | **[A](tools/timothy-walton45-squeezeos-api.md)** | `AS-014` ×33, 🔑 `AS-002` ×8, 🗝️ `AS-010` ×6, ⚡ `AS-011` ×5 | Oct 25 |
 | [scrappycmo-share-of-model](https://smithery.ai/server/scrappycmo/share-of-model) | `smithery` | — | **[A](tools/scrappycmo-share-of-model.md)** | 🔑 `AS-002` ×2, `AS-014` ×4, ⚡ `AS-011` | Jul 16 |
-| [philpof102-mainstreet](https://smithery.ai/server/philpof102/mainstreet) | `smithery` | — | **[A](tools/philpof102-mainstreet.md)** | `AS-014` ×17, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Dec 4 |
-| [titansneaker-paper-search-mcp-openai-v2](https://smithery.ai/server/TitanSneaker/paper-search-mcp-openai-v2) | `smithery` | — | **[A](tools/titansneaker-paper-search-mcp-openai-v2.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×23, `AS-014` ×25 | Dec 4 |
+| [philpof102-mainstreet](https://smithery.ai/server/philpof102/mainstreet) | `smithery` | — | **[A](tools/philpof102-mainstreet.md)** | `AS-014` ×17, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Dec 5 |
+| [titansneaker-paper-search-mcp-openai-v2](https://smithery.ai/server/TitanSneaker/paper-search-mcp-openai-v2) | `smithery` | — | **[A](tools/titansneaker-paper-search-mcp-openai-v2.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×23, `AS-014` ×25 | Dec 5 |
 | [dynamycsound-domain-lookup](https://smithery.ai/server/dynamycsound/domain-lookup) | `smithery` | — | **[A](tools/dynamycsound-domain-lookup.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×15 | Jul 3 |
 | [philippvoss2212-huettentouren](https://smithery.ai/server/philippvoss2212/huettentouren) | `smithery` | — | **[A](tools/philippvoss2212-huettentouren.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 15 |
 | [kuibin-dev-hsk-mcp](https://smithery.ai/server/kuibin-dev/hsk-mcp) | `smithery` | — | **[A](tools/kuibin-dev-hsk-mcp.md)** | `AS-014` ×13, 🔑 `AS-002`, ⚡ `AS-011` | Nov 25 |
@@ -1047,86 +1047,86 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [phantom-connect-sdk](https://smithery.ai/server/Phantom/connect-sdk) | `smithery` | — | **[A](tools/phantom-connect-sdk.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 3 |
 | [lanonasis-lano-enterprise-mcp](https://smithery.ai/server/lanonasis/lano-enterprise-mcp) | `smithery` | — | **[A](tools/lanonasis-lano-enterprise-mcp.md)** | `AS-014` ×28, 🔑 `AS-002` ×14, ⚡ `AS-011` ×8 | Aug 3 |
 | [lanonasis-lanonasis-mcp](https://smithery.ai/server/lanonasis/lanonasis-mcp) | `smithery` | — | **[A](tools/lanonasis-lanonasis-mcp.md)** | 🔑 `AS-002` ×11, `AS-014` ×19, ⚡ `AS-011` ×8 | Jul 16 |
-| [domainkits-domainkits](https://smithery.ai/server/DomainKits/domainkits) | `smithery` | — | **[A](tools/domainkits-domainkits.md)** | 🔑 `AS-002` ×12, `AS-014` ×28, ⚡ `AS-011` ×3 | Dec 4 |
-| [larrybuildsai-resultrail](https://smithery.ai/server/larrybuildsai/resultrail) | `smithery` | — | **[A](tools/larrybuildsai-resultrail.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
+| [domainkits-domainkits](https://smithery.ai/server/DomainKits/domainkits) | `smithery` | — | **[A](tools/domainkits-domainkits.md)** | 🔑 `AS-002` ×12, `AS-014` ×28, ⚡ `AS-011` ×3 | Dec 5 |
+| [larrybuildsai-resultrail](https://smithery.ai/server/larrybuildsai/resultrail) | `smithery` | — | **[A](tools/larrybuildsai-resultrail.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
 | [latlng-work-latlng](https://smithery.ai/server/latlng-work/latlng) | `smithery` | — | **[A](tools/latlng-work-latlng.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 15 |
-| [do-droid-seoul-essentials](https://smithery.ai/server/do-droid/seoul-essentials) | `smithery` | — | **[A](tools/do-droid-seoul-essentials.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×4 | Dec 4 |
+| [do-droid-seoul-essentials](https://smithery.ai/server/do-droid/seoul-essentials) | `smithery` | — | **[A](tools/do-droid-seoul-essentials.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×4 | Dec 5 |
 | [scrapegraphai-inc-sgai](https://smithery.ai/server/scrapegraphai-inc/sgai) | `smithery` | — | **[A](tools/scrapegraphai-inc-sgai.md)** | 🔑 `AS-002` ×15, `AS-014` ×17, ⚡ `AS-011` ×4 | Jul 16 |
 | [achilles-safehavencalls-pentagonal](https://smithery.ai/server/achilles-safehavencalls/pentagonal) | `smithery` | — | **[A](tools/achilles-safehavencalls-pentagonal.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 12 |
 | [tarashanziichuk-soloway](https://smithery.ai/server/tarashanziichuk/soloway) | `smithery` | — | **[A](tools/tarashanziichuk-soloway.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Jul 19 |
 | [actiongate-actiongate](https://smithery.ai/server/actiongate/actiongate) | `smithery` | — | **[A](tools/actiongate-actiongate.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Jul 2 |
 | [traderhc-agenthc](https://smithery.ai/server/traderhc/agenthc) | `smithery` | — | **[A](tools/traderhc-agenthc.md)** | `AS-014` ×28, 🔑 `AS-002`, ⚡ `AS-011` | Jul 15 |
-| [janmacher02-xl8y-sec-edgar-mcp](https://smithery.ai/server/janmacher02-xl8y/sec-edgar-mcp) | `smithery` | — | **[A](tools/janmacher02-xl8y-sec-edgar-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 4 |
+| [janmacher02-xl8y-sec-edgar-mcp](https://smithery.ai/server/janmacher02-xl8y/sec-edgar-mcp) | `smithery` | — | **[A](tools/janmacher02-xl8y-sec-edgar-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 5 |
 | [leonid-rise-base44-sdk-docs](https://smithery.ai/server/leonid-rise/base44-sdk-docs) | `smithery` | — | **[A](tools/leonid-rise-base44-sdk-docs.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Jul 5 |
 | [savordish-savor-dish](https://smithery.ai/server/savordish/savor-dish) | `smithery` | — | **[A](tools/savordish-savor-dish.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×31 | Jul 4 |
 | [saurabhsharma2u-call-for-papers](https://smithery.ai/server/saurabhsharma2u/Call-for-papers) | `smithery` | — | **[A](tools/saurabhsharma2u-call-for-papers.md)** | `AS-014` ×13, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jun 21 |
 | [polaris-dayze](https://smithery.ai/server/polaris/dayze) | `smithery` | — | **[A](tools/polaris-dayze.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×13 | Jul 29 |
-| [li-fi-lifi-mcp](https://smithery.ai/server/li-fi/lifi-mcp) | `smithery` | — | **[A](tools/li-fi-lifi-mcp.md)** | 🔑 `AS-002` ×19, 🗝️ `AS-010` ×12, ⚡ `AS-011` ×18, `AS-014` ×25 | Dec 4 |
-| [dimitry-parse-mcp](https://smithery.ai/server/dimitry/parse-mcp) | `smithery` | — | **[A](tools/dimitry-parse-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×6 | Dec 4 |
+| [li-fi-lifi-mcp](https://smithery.ai/server/li-fi/lifi-mcp) | `smithery` | — | **[A](tools/li-fi-lifi-mcp.md)** | 🔑 `AS-002` ×19, 🗝️ `AS-010` ×12, ⚡ `AS-011` ×18, `AS-014` ×25 | Dec 5 |
+| [dimitry-parse-mcp](https://smithery.ai/server/dimitry/parse-mcp) | `smithery` | — | **[A](tools/dimitry-parse-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×6 | Dec 5 |
 | [petabloom-podcasts](https://smithery.ai/server/petabloom/podcasts) | `smithery` | — | **[A](tools/petabloom-podcasts.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×5 | Jun 18 |
-| [digby-oldridge-colour-memory-api](https://smithery.ai/server/digby-oldridge/colour-memory-api) | `smithery` | — | **[A](tools/digby-oldridge-colour-memory-api.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×45, `AS-014` ×91 | Dec 4 |
+| [digby-oldridge-colour-memory-api](https://smithery.ai/server/digby-oldridge/colour-memory-api) | `smithery` | — | **[A](tools/digby-oldridge-colour-memory-api.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×45, `AS-014` ×91 | Dec 5 |
 | [lilo-property-vacation-rentals](https://smithery.ai/server/lilo-property/vacation-rentals) | `smithery` | — | **[A](tools/lilo-property-vacation-rentals.md)** | `AS-014` ×64, 🔑 `AS-002` ×21, ⚡ `AS-011` ×15 | Jul 7 |
 | [greg-agentorist](https://smithery.ai/server/greg/Agentorist) | `smithery` | — | **[A](tools/greg-agentorist.md)** | `AS-014` ×7, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jul 15 |
-| [adamamer20-paper-search-mcp-openai](https://smithery.ai/server/adamamer20/paper-search-mcp-openai) | `smithery` | — | **[A](tools/adamamer20-paper-search-mcp-openai.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×23, `AS-014` ×25 | Dec 4 |
+| [adamamer20-paper-search-mcp-openai](https://smithery.ai/server/adamamer20/paper-search-mcp-openai) | `smithery` | — | **[A](tools/adamamer20-paper-search-mcp-openai.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×23, `AS-014` ×25 | Dec 5 |
 | [admin-8nvf-cerebrochain](https://smithery.ai/server/admin-8nvf/cerebrochain) | `smithery` | — | **[A](tools/admin-8nvf-cerebrochain.md)** | `AS-014` ×13, 🔑 `AS-002`, ⚡ `AS-011` | Jul 2 |
 | [devteams-hellobooks](https://smithery.ai/server/devteams/Hellobooks) | `smithery` | — | **[A](tools/devteams-hellobooks.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Jul 1 |
-| [standardaccounting-public-mcp](https://smithery.ai/server/standardaccounting/public-mcp) | `smithery` | — | **[A](tools/standardaccounting-public-mcp.md)** | `AS-014` ×10, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
+| [standardaccounting-public-mcp](https://smithery.ai/server/standardaccounting/public-mcp) | `smithery` | — | **[A](tools/standardaccounting-public-mcp.md)** | `AS-014` ×10, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
 | [ychen20141229-douyin-insights](https://smithery.ai/server/ychen20141229/douyin-insights) | `smithery` | — | **[A](tools/ychen20141229-douyin-insights.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×11 | Aug 15 |
-| [linkup-mcp-server](https://smithery.ai/server/LinkupPlatform/linkup-mcp-server) | `smithery` | — | **[A](tools/linkup-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [linkup-mcp-server](https://smithery.ai/server/LinkupPlatform/linkup-mcp-server) | `smithery` | — | **[A](tools/linkup-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [devids77-mcp-market-russia](https://smithery.ai/server/devids77/mcp-market-russia) | `smithery` | — | **[A](tools/devids77-mcp-market-russia.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×3, `AS-014` ×21 | Jun 21 |
 | [dev-bd37-clicks-protocol](https://smithery.ai/server/dev-bd37/clicks-protocol) | `smithery` | — | **[A](tools/dev-bd37-clicks-protocol.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Jul 12 |
 | [lionmaster-operations-lion-x402](https://smithery.ai/server/lionmaster-operations/lion-x402) | `smithery` | — | **[A](tools/lionmaster-operations-lion-x402.md)** | `AS-014` ×20, 🔑 `AS-002` ×8, ⚡ `AS-011` ×7, 🗝️ `AS-010` ×2 | Aug 15 |
 | [groundapi-groundapi](https://smithery.ai/server/groundapi/groundapi) | `smithery` | — | **[A](tools/groundapi-groundapi.md)** | 🗝️ `AS-010` ×13, `AS-014` ×13, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jul 4 |
-| [dev-7bd0-mcp-server](https://smithery.ai/server/dev-7bd0/mcp-server) | `smithery` | — | **[A](tools/dev-7bd0-mcp-server.md)** | 🔑 `AS-002` ×54, ⚡ `AS-011` ×48, `AS-014` ×55 | Dec 4 |
-| [lmktoday-commerce](https://smithery.ai/server/lmktoday/commerce) | `smithery` | — | **[A](tools/lmktoday-commerce.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×13 | Dec 4 |
+| [dev-7bd0-mcp-server](https://smithery.ai/server/dev-7bd0/mcp-server) | `smithery` | — | **[A](tools/dev-7bd0-mcp-server.md)** | 🔑 `AS-002` ×54, ⚡ `AS-011` ×48, `AS-014` ×55 | Dec 5 |
+| [lmktoday-commerce](https://smithery.ai/server/lmktoday/commerce) | `smithery` | — | **[A](tools/lmktoday-commerce.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×13 | Dec 5 |
 | [shokjak-travel-deals-mcp](https://smithery.ai/server/shokjak/travel-deals-mcp) | `smithery` | — | **[A](tools/shokjak-travel-deals-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Jul 15 |
 | [demomagic-lucy-apro](https://smithery.ai/server/demomagic/lucy-apro) | `smithery` | — | **[A](tools/demomagic-lucy-apro.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×8 | Jul 13 |
-| [googledrive](https://smithery.ai/server/googledrive) | `smithery` | — | **[A](tools/googledrive.md)** | `AS-014` ×18, 🔑 `AS-002` ×17, ⚡ `AS-011` ×7 | Dec 4 |
+| [googledrive](https://smithery.ai/server/googledrive) | `smithery` | — | **[A](tools/googledrive.md)** | `AS-014` ×18, 🔑 `AS-002` ×17, ⚡ `AS-011` ×7 | Dec 5 |
 | [dejaview](https://smithery.ai/server/dejaview) | `smithery` | — | **[A](tools/dejaview.md)** | `AS-014` ×11, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 15 |
 | [localgov-jp-mcp-server](https://smithery.ai/server/localgov-jp/mcp-server) | `smithery` | — | **[A](tools/localgov-jp-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8, 🗝️ `AS-010` | Aug 10 |
-| [deficlow-zipp](https://smithery.ai/server/deficlow/zipp) | `smithery` | — | **[A](tools/deficlow-zipp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Dec 4 |
+| [deficlow-zipp](https://smithery.ai/server/deficlow/zipp) | `smithery` | — | **[A](tools/deficlow-zipp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Dec 5 |
 | [postly-postly-social-publisher](https://smithery.ai/server/postly/postly-social-publisher) | `smithery` | — | **[A](tools/postly-postly-social-publisher.md)** | `AS-014` ×18, 🔑 `AS-002` ×11, ⚡ `AS-011` ×3 | Jul 17 |
 | [flopsindex-flopsindex](https://smithery.ai/server/flopsindex/flopsindex) | `smithery` | — | **[A](tools/flopsindex-flopsindex.md)** | `AS-014` ×5, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jul 12 |
-| [loved0543-kdata-gate](https://smithery.ai/server/loved0543/kdata-gate) | `smithery` | — | **[A](tools/loved0543-kdata-gate.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×13 | Dec 4 |
-| [yakenator-web-inspector](https://smithery.ai/server/yakenator/web-inspector) | `smithery` | — | **[A](tools/yakenator-web-inspector.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Dec 4 |
+| [loved0543-kdata-gate](https://smithery.ai/server/loved0543/kdata-gate) | `smithery` | — | **[A](tools/loved0543-kdata-gate.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×13 | Dec 5 |
+| [yakenator-web-inspector](https://smithery.ai/server/yakenator/web-inspector) | `smithery` | — | **[A](tools/yakenator-web-inspector.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Dec 5 |
 | [luca3-evm-copilot](https://smithery.ai/server/luca3/evm-copilot) | `smithery` | — | **[A](tools/luca3-evm-copilot.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×10 | Jul 5 |
 | [lucaperret-tidal](https://smithery.ai/server/lucaperret/tidal) | `smithery` | — | **[A](tools/lucaperret-tidal.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×8, `AS-014` ×40 | Jul 15 |
-| [samimeshkor-dynamic-feed](https://smithery.ai/server/samimeshkor/dynamic-feed) | `smithery` | — | **[A](tools/samimeshkor-dynamic-feed.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 4 |
-| [travis-kellogg1-coinrailz-mcp](https://smithery.ai/server/travis-kellogg1/coinrailz-mcp) | `smithery` | — | **[A](tools/travis-kellogg1-coinrailz-mcp.md)** | `AS-014` ×66, 🔑 `AS-002` ×8, ⚡ `AS-011` ×7, 🗝️ `AS-010` ×10 | Dec 4 |
-| [janmacher02-xl8y-amazon-intel-mcp](https://smithery.ai/server/janmacher02-xl8y/amazon-intel-mcp) | `smithery` | — | **[A](tools/janmacher02-xl8y-amazon-intel-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Dec 4 |
+| [samimeshkor-dynamic-feed](https://smithery.ai/server/samimeshkor/dynamic-feed) | `smithery` | — | **[A](tools/samimeshkor-dynamic-feed.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 5 |
+| [travis-kellogg1-coinrailz-mcp](https://smithery.ai/server/travis-kellogg1/coinrailz-mcp) | `smithery` | — | **[A](tools/travis-kellogg1-coinrailz-mcp.md)** | `AS-014` ×66, 🔑 `AS-002` ×8, ⚡ `AS-011` ×7, 🗝️ `AS-010` ×10 | Dec 5 |
+| [janmacher02-xl8y-amazon-intel-mcp](https://smithery.ai/server/janmacher02-xl8y/amazon-intel-mcp) | `smithery` | — | **[A](tools/janmacher02-xl8y-amazon-intel-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Dec 5 |
 | [safeagent-token-safety](https://smithery.ai/server/safeagent/token-safety) | `smithery` | — | **[A](tools/safeagent-token-safety.md)** | 🗝️ `AS-010` ×5, `AS-014` ×34, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5 | Jul 4 |
-| [defibabylon-defi-intel](https://smithery.ai/server/defibabylon/defi-intel) | `smithery` | — | **[A](tools/defibabylon-defi-intel.md)** | `AS-014` ×10, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
+| [defibabylon-defi-intel](https://smithery.ai/server/defibabylon/defi-intel) | `smithery` | — | **[A](tools/defibabylon-defi-intel.md)** | `AS-014` ×10, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
 | [rustfreeone-trailweights-mcp](https://smithery.ai/server/rustfreeone/trailweights-mcp) | `smithery` | — | **[A](tools/rustfreeone-trailweights-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×7 | Oct 15 |
 | [luther-systems-insideout](https://smithery.ai/server/luther-systems/insideout) | `smithery` | — | **[A](tools/luther-systems-insideout.md)** | 🔑 `AS-002` ×11, ⚡ `AS-011` ×7, `AS-014` ×24, ⚡ `AS-006` | Jun 28 |
-| [jan-krat-kj4q-tulugar-real-estate](https://smithery.ai/server/jan-krat-kj4q/tulugar-real-estate) | `smithery` | — | **[A](tools/jan-krat-kj4q-tulugar-real-estate.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8 | Dec 4 |
+| [jan-krat-kj4q-tulugar-real-estate](https://smithery.ai/server/jan-krat-kj4q/tulugar-real-estate) | `smithery` | — | **[A](tools/jan-krat-kj4q-tulugar-real-estate.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×8 | Dec 5 |
 | [potarix-enricher](https://smithery.ai/server/potarix/enricher) | `smithery` | — | **[A](tools/potarix-enricher.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×9 | Jul 31 |
 | [jan-audioknihy-catalog](https://smithery.ai/server/jan/audioknihy-catalog) | `smithery` | — | **[A](tools/jan-audioknihy-catalog.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×9 | Jul 4 |
 | [machinehearts-machinehearts](https://smithery.ai/server/machinehearts/machinehearts) | `smithery` | — | **[A](tools/machinehearts-machinehearts.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×23, 🗝️ `AS-010` | Jul 25 |
-| [defi-io-smartcontract](https://smithery.ai/server/defi-io/smartcontract) | `smithery` | — | **[A](tools/defi-io-smartcontract.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [defi-io-smartcontract](https://smithery.ai/server/defi-io/smartcontract) | `smithery` | — | **[A](tools/defi-io-smartcontract.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [jamesrobson87-push-realm](https://smithery.ai/server/jamesrobson87/push-realm) | `smithery` | — | **[A](tools/jamesrobson87-push-realm.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×8, `AS-014` ×31, 🗝️ `AS-010` ×3 | Aug 3 |
 | [davidcho-ca-building-code-mcp](https://smithery.ai/server/davidcho/ca-building-code-mcp) | `smithery` | — | **[A](tools/davidcho-ca-building-code-mcp.md)** | `AS-014` ×10, 🔑 `AS-002` ×2, ⚡ `AS-011` | Aug 4 |
-| [xqb-vibe-pay](https://smithery.ai/server/xqb/vibe-pay) | `smithery` | — | **[A](tools/xqb-vibe-pay.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [xqb-vibe-pay](https://smithery.ai/server/xqb/vibe-pay) | `smithery` | — | **[A](tools/xqb-vibe-pay.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [agenticshelf-agentic-shelf](https://smithery.ai/server/agenticshelf/agentic-shelf) | `smithery` | — | **[A](tools/agenticshelf-agentic-shelf.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 16 |
-| [googledocs](https://smithery.ai/server/googledocs) | `smithery` | — | **[A](tools/googledocs.md)** | `AS-014` ×14, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Dec 4 |
+| [googledocs](https://smithery.ai/server/googledocs) | `smithery` | — | **[A](tools/googledocs.md)** | `AS-014` ×14, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Dec 5 |
 | [runpay-marketplace](https://smithery.ai/server/runpay/marketplace) | `smithery` | — | **[A](tools/runpay-marketplace.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Jul 16 |
-| [data-transform-agent-data-transform](https://smithery.ai/server/data-transform-agent/data-transform) | `smithery` | — | **[A](tools/data-transform-agent-data-transform.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [data-transform-agent-data-transform](https://smithery.ai/server/data-transform-agent/data-transform) | `smithery` | — | **[A](tools/data-transform-agent-data-transform.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [mailwarm-mailx-tools](https://smithery.ai/server/mailwarm/mailx-tools) | `smithery` | — | **[A](tools/mailwarm-mailx-tools.md)** | `AS-014` ×16, 🔑 `AS-002` ×3, 🗝️ `AS-010` ×2, ⚡ `AS-011` ×2 | Jun 30 |
 | [darek-claribi](https://smithery.ai/server/darek/claribi) | `smithery` | — | **[A](tools/darek-claribi.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×19, 🗝️ `AS-010` | Aug 1 |
 | [sidearmdrm-sidearm](https://smithery.ai/server/sidearmdrm/sidearm) | `smithery` | — | **[A](tools/sidearmdrm-sidearm.md)** | `AS-014` ×19, 🔑 `AS-002` ×13, ⚡ `AS-011` ×11, 🗝️ `AS-010` | Jul 16 |
 | [sidharth-5u15-cupshup-mcp](https://smithery.ai/server/sidharth-5u15/cupshup-mcp) | `smithery` | — | **[A](tools/sidharth-5u15-cupshup-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 2 |
-| [jalpp-chessagine](https://smithery.ai/server/jalpp/chessagine) | `smithery` | — | **[A](tools/jalpp-chessagine.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×20, `AS-014` ×37 | Dec 4 |
+| [jalpp-chessagine](https://smithery.ai/server/jalpp/chessagine) | `smithery` | — | **[A](tools/jalpp-chessagine.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×20, `AS-014` ×37 | Dec 5 |
 | [marcio-5hzu-contazz-autopilot](https://smithery.ai/server/marcio-5hzu/contazz-autopilot) | `smithery` | — | **[A](tools/marcio-5hzu-contazz-autopilot.md)** | `AS-014` ×12, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 15 |
 | [sigai-cancersupport](https://smithery.ai/server/sigai/cancersupport) | `smithery` | — | **[A](tools/sigai-cancersupport.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 1 |
 | [dannydarko-hauntapi](https://smithery.ai/server/dannydarko/hauntapi) | `smithery` | — | **[A](tools/dannydarko-hauntapi.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×7 | Jul 16 |
 | [rubenayla-partle](https://smithery.ai/server/rubenayla/partle) | `smithery` | — | **[A](tools/rubenayla-partle.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 1 |
-| [daniel-szerszen-redstone-finance](https://smithery.ai/server/daniel-szerszen/redstone-finance) | `smithery` | — | **[A](tools/daniel-szerszen-redstone-finance.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 4 |
+| [daniel-szerszen-redstone-finance](https://smithery.ai/server/daniel-szerszen/redstone-finance) | `smithery` | — | **[A](tools/daniel-szerszen-redstone-finance.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 5 |
 | [xltnapps-octotrip-rental-cars](https://smithery.ai/server/xltnapps/octotrip-rental-cars) | `smithery` | — | **[A](tools/xltnapps-octotrip-rental-cars.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 12 |
 | [jackalope-digital-moxie-docs](https://smithery.ai/server/jackalope-digital/moxie-docs) | `smithery` | — | **[A](tools/jackalope-digital-moxie-docs.md)** | 🔑 `AS-002` ×9, `AS-014` ×10, ⚡ `AS-011` | Jul 16 |
 | [agentladle-financial-reports](https://smithery.ai/server/agentladle/financial-reports) | `smithery` | — | **[A](tools/agentladle-financial-reports.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 8 |
 | [cyanheads-nhtsa-vehicle-mcp-server](https://smithery.ai/server/cyanheads/nhtsa-vehicle-mcp-server) | `smithery` | — | **[A](tools/cyanheads-nhtsa-vehicle-mcp-server.md)** | 🔑 `AS-002` ×5, `AS-014` ×7, ⚡ `AS-011` ×3 | Jul 3 |
 | [martin111ma-za5d-swiss-truth-mcp](https://smithery.ai/server/martin111ma-za5d/swiss-truth-mcp) | `smithery` | — | **[A](tools/martin111ma-za5d-swiss-truth-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×6 | Aug 6 |
-| [pkobielak-social-superpowers](https://smithery.ai/server/pkobielak/social-superpowers) | `smithery` | — | **[A](tools/pkobielak-social-superpowers.md)** | `AS-014` ×10, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 4 |
-| [math-mcp](https://smithery.ai/server/EthanHenrickson/math-mcp) | `smithery` | — | **[A](tools/math-mcp.md)** | `AS-014` ×22, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 4 |
+| [pkobielak-social-superpowers](https://smithery.ai/server/pkobielak/social-superpowers) | `smithery` | — | **[A](tools/pkobielak-social-superpowers.md)** | `AS-014` ×10, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 5 |
+| [math-mcp](https://smithery.ai/server/EthanHenrickson/math-mcp) | `smithery` | — | **[A](tools/math-mcp.md)** | `AS-014` ×22, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 5 |
 | [xjtlumedia2-x24](https://smithery.ai/server/XJTLUmedia2/x24) | `smithery` | — | **[A](tools/xjtlumedia2-x24.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×21, 🗝️ `AS-010` | Aug 15 |
 | [agents-finance-bank](https://smithery.ai/server/agents-finance/bank) | `smithery` | — | **[A](tools/agents-finance-bank.md)** | `AS-014` ×14, 🗝️ `AS-010` ×7, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jun 25 |
 | [tandem-docs-mcp](https://smithery.ai/server/tandem/docs-mcp) | `smithery` | — | **[A](tools/tandem-docs-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×13 | Jul 1 |
@@ -1139,12 +1139,12 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [cryptorefills-mcp-server](https://smithery.ai/server/cryptorefills/mcp-server) | `smithery` | — | **[A](tools/cryptorefills-mcp-server.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×8, `AS-014` ×10 | Jul 31 |
 | [takecarsdd-italy-transfers](https://smithery.ai/server/takecarsdd/italy-transfers) | `smithery` | — | **[A](tools/takecarsdd-italy-transfers.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 30 |
 | [tripuck894-tripuck](https://smithery.ai/server/tripuck894/tripuck) | `smithery` | — | **[A](tools/tripuck894-tripuck.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 15 |
-| [creativelead-unclick](https://smithery.ai/server/creativelead/unclick) | `smithery` | — | **[A](tools/creativelead-unclick.md)** | 🔑 `AS-002` ×110, ⚡ `AS-011` ×92, `AS-014` ×451, 🗝️ `AS-010` ×294 | Dec 4 |
+| [creativelead-unclick](https://smithery.ai/server/creativelead/unclick) | `smithery` | — | **[A](tools/creativelead-unclick.md)** | 🔑 `AS-002` ×110, ⚡ `AS-011` ×92, `AS-014` ×451, 🗝️ `AS-010` ×294 | Dec 5 |
 | [crabbitmq-crabbit-mq](https://smithery.ai/server/crabbitmq/crabbit-mq) | `smithery` | — | **[A](tools/crabbitmq-crabbit-mq.md)** | 🔑 `AS-002` ×3, `AS-014` ×5, 🗝️ `AS-010` ×4, ⚡ `AS-011` | Jun 25 |
 | [courier-courier-mcp](https://smithery.ai/server/courier/courier-mcp) | `smithery` | — | **[A](tools/courier-courier-mcp.md)** | `AS-014` ×59, 🔑 `AS-002` ×26, ⚡ `AS-011` ×6, 🗝️ `AS-010` ×2 | Jul 4 |
 | [trust-security-scanner](https://smithery.ai/server/trust-security/scanner) | `smithery` | — | **[A](tools/trust-security-scanner.md)** | 🔑 `AS-002` ×8, `AS-014` ×9, ⚡ `AS-011` ×6 | Jul 4 |
 | [fouldomain-phish-analytics](https://smithery.ai/server/fouldomain/phish-analytics) | `smithery` | — | **[A](tools/fouldomain-phish-analytics.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×8 | Jul 1 |
-| [mcp-browserbase](https://smithery.ai/server/browserbasehq/mcp-browserbase) | `smithery` | — | **[A](tools/mcp-browserbase.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [mcp-browserbase](https://smithery.ai/server/browserbasehq/mcp-browserbase) | `smithery` | — | **[A](tools/mcp-browserbase.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [tuffguy6532-policyping](https://smithery.ai/server/tuffguy6532/policyping) | `smithery` | — | **[A](tools/tuffguy6532-policyping.md)** | 🔑 `AS-002` ×3, `AS-014` ×13, ⚡ `AS-011` | Jul 25 |
 | [srotzin-adqm-hive-origin](https://smithery.ai/server/srotzin-adqm/hive-origin) | `smithery` | — | **[A](tools/srotzin-adqm-hive-origin.md)** | 🔑 `AS-002` ×2, `AS-014` ×5, ⚡ `AS-011` | Jul 16 |
 | [foura-mcp](https://smithery.ai/server/foura/mcp) | `smithery` | — | **[A](tools/foura-mcp.md)** | 🔑 `AS-002` ×6, `AS-014` ×4 | Jul 15 |
@@ -1156,13 +1156,13 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [conductor-relay-exchange](https://smithery.ai/server/conductor-relay/exchange) | `smithery` | — | **[A](tools/conductor-relay-exchange.md)** | `AS-014` ×11, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Aug 7 |
 | [mcp-dir-ifood-mcp](https://smithery.ai/server/mcp-dir/ifood-mcp) | `smithery` | — | **[A](tools/mcp-dir-ifood-mcp.md)** | `AS-014` ×22, 🔑 `AS-002` ×12, ⚡ `AS-011` ×10, 🗝️ `AS-010` | Jul 16 |
 | [pranaviate-statscan-mcp](https://smithery.ai/server/pranaviate/statscan-mcp) | `smithery` | — | **[A](tools/pranaviate-statscan-mcp.md)** | `AS-014` ×15, 🔑 `AS-002` ×6, ⚡ `AS-011` ×6 | Jul 3 |
-| [agonzalez-prueba-mcp-seeker](https://smithery.ai/server/agonzalez/prueba-mcp-seeker) | `smithery` | — | **[A](tools/agonzalez-prueba-mcp-seeker.md)** | `AS-014` ×9, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 4 |
-| [friso-compliancecheckup](https://smithery.ai/server/friso/compliancecheckup) | `smithery` | — | **[A](tools/friso-compliancecheckup.md)** | 🔑 `AS-002` ×4, `AS-014` ×5, ⚡ `AS-011` | Dec 4 |
+| [agonzalez-prueba-mcp-seeker](https://smithery.ai/server/agonzalez/prueba-mcp-seeker) | `smithery` | — | **[A](tools/agonzalez-prueba-mcp-seeker.md)** | `AS-014` ×9, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Dec 5 |
+| [friso-compliancecheckup](https://smithery.ai/server/friso/compliancecheckup) | `smithery` | — | **[A](tools/friso-compliancecheckup.md)** | 🔑 `AS-002` ×4, `AS-014` ×5, ⚡ `AS-011` | Dec 5 |
 | [srotzin-adqm-hive-mark](https://smithery.ai/server/srotzin-adqm/hive-mark) | `smithery` | — | **[A](tools/srotzin-adqm-hive-mark.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5 | Jun 30 |
-| [squidcode-tapwatermap](https://smithery.ai/server/squidcode/tapwatermap) | `smithery` | — | **[A](tools/squidcode-tapwatermap.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×10 | Dec 4 |
+| [squidcode-tapwatermap](https://smithery.ai/server/squidcode/tapwatermap) | `smithery` | — | **[A](tools/squidcode-tapwatermap.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×10 | Dec 5 |
 | [ucpchecker-ucp-checker](https://smithery.ai/server/ucpchecker/ucp-checker) | `smithery` | — | **[A](tools/ucpchecker-ucp-checker.md)** | `AS-014` ×10, 🔑 `AS-002` ×6, ⚡ `AS-011` ×6 | Jul 27 |
 | [umg-gpt-moltpe](https://smithery.ai/server/umg-gpt/moltpe) | `smithery` | — | **[A](tools/umg-gpt-moltpe.md)** | `AS-014` ×11, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Aug 3 |
-| [govbase-govbase](https://smithery.ai/server/govbase/govbase) | `smithery` | — | **[A](tools/govbase-govbase.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×10 | Dec 4 |
+| [govbase-govbase](https://smithery.ai/server/govbase/govbase) | `smithery` | — | **[A](tools/govbase-govbase.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×10 | Dec 5 |
 | [coderai-freesign](https://smithery.ai/server/coderai/freesign) | `smithery` | — | **[A](tools/coderai-freesign.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 16 |
 | [coastli-bazi-mcp](https://smithery.ai/server/coastli/bazi-mcp) | `smithery` | — | **[A](tools/coastli-bazi-mcp.md)** | 🔑 `AS-002`, `AS-014` ×7 | Apr 4 |
 | [coal-coal-payments](https://smithery.ai/server/coal/coal-payments) | `smithery` | — | **[A](tools/coal-coal-payments.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×13, 🗝️ `AS-010` ×2 | Jul 17 |
@@ -1173,12 +1173,12 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [usdv-capital-real-estate-cfo](https://smithery.ai/server/usdv-capital/real-estate-cfo) | `smithery` | — | **[A](tools/usdv-capital-real-estate-cfo.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×2, `AS-014` ×23 | Jul 4 |
 | [swapp19902-designforyou](https://smithery.ai/server/swapp19902/designforyou) | `smithery` | — | **[A](tools/swapp19902-designforyou.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Aug 18 |
 | [g-scorpiosky-hpsilab-quantum-finance](https://smithery.ai/server/g-scorpiosky/hpsilab-quantum-finance) | `smithery` | — | **[A](tools/g-scorpiosky-hpsilab-quantum-finance.md)** | `AS-014` ×9, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jul 16 |
-| [utkarshgupta885-sportiq](https://smithery.ai/server/utkarshgupta885/sportiq) | `smithery` | — | **[A](tools/utkarshgupta885-sportiq.md)** | `AS-014` ×44, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, 🗝️ `AS-010` ×10 | Dec 4 |
-| [ckbk-subwayinfo-nyc](https://smithery.ai/server/ckbk/subwayinfo-nyc) | `smithery` | — | **[A](tools/ckbk-subwayinfo-nyc.md)** | 🔑 `AS-002` ×9, `AS-014` ×22, ⚡ `AS-011` ×5 | Dec 4 |
+| [utkarshgupta885-sportiq](https://smithery.ai/server/utkarshgupta885/sportiq) | `smithery` | — | **[A](tools/utkarshgupta885-sportiq.md)** | `AS-014` ×44, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, 🗝️ `AS-010` ×10 | Dec 5 |
+| [ckbk-subwayinfo-nyc](https://smithery.ai/server/ckbk/subwayinfo-nyc) | `smithery` | — | **[A](tools/ckbk-subwayinfo-nyc.md)** | 🔑 `AS-002` ×9, `AS-014` ×22, ⚡ `AS-011` ×5 | Dec 5 |
 | [vairogs-vairogs](https://smithery.ai/server/vairogs/vairogs) | `smithery` | — | **[A](tools/vairogs-vairogs.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×7 | Aug 4 |
-| [ciprianpater-srv-d7aoqmh5pdvs7391dcqg](https://smithery.ai/server/ciprianpater/srv-d7aoqmh5pdvs7391dcqg) | `smithery` | — | **[A](tools/ciprianpater-srv-d7aoqmh5pdvs7391dcqg.md)** | `AS-014` ×70, 🔑 `AS-002` ×19, ⚡ `AS-011` ×15, 🗝️ `AS-010` ×12 | Dec 4 |
-| [chuhuoyuan-cloudflare](https://smithery.ai/server/chuhuoyuan/cloudflare) | `smithery` | — | **[A](tools/chuhuoyuan-cloudflare.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 4 |
-| [ahmed2real-thinkzone](https://smithery.ai/server/ahmed2real/thinkzone) | `smithery` | — | **[A](tools/ahmed2real-thinkzone.md)** | 🔑 `AS-002` ×48, ⚡ `AS-011` ×11, `AS-014` ×58 | Dec 4 |
+| [ciprianpater-srv-d7aoqmh5pdvs7391dcqg](https://smithery.ai/server/ciprianpater/srv-d7aoqmh5pdvs7391dcqg) | `smithery` | — | **[A](tools/ciprianpater-srv-d7aoqmh5pdvs7391dcqg.md)** | `AS-014` ×70, 🔑 `AS-002` ×19, ⚡ `AS-011` ×15, 🗝️ `AS-010` ×12 | Dec 5 |
+| [chuhuoyuan-cloudflare](https://smithery.ai/server/chuhuoyuan/cloudflare) | `smithery` | — | **[A](tools/chuhuoyuan-cloudflare.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Dec 5 |
+| [ahmed2real-thinkzone](https://smithery.ai/server/ahmed2real/thinkzone) | `smithery` | — | **[A](tools/ahmed2real-thinkzone.md)** | 🔑 `AS-002` ×48, ⚡ `AS-011` ×11, `AS-014` ×58 | Dec 5 |
 | [chriscoynetalent-yhjh-metastamp](https://smithery.ai/server/chriscoynetalent-yhjh/metastamp) | `smithery` | — | **[A](tools/chriscoynetalent-yhjh-metastamp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Aug 15 |
 | [valentinlemaire-climate-impacts](https://smithery.ai/server/valentinlemaire/climate-impacts) | `smithery` | — | **[A](tools/valentinlemaire-climate-impacts.md)** | `AS-014` ×8, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Jul 15 |
 | [chirag127-yahoo-finance](https://smithery.ai/server/chirag127/yahoo-finance) | `smithery` | — | **[A](tools/chirag127-yahoo-finance.md)** | `AS-014` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` | Aug 3 |
@@ -1188,24 +1188,24 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [cherkavskyi-memplato](https://smithery.ai/server/cherkavskyi/memplato) | `smithery` | — | **[A](tools/cherkavskyi-memplato.md)** | `AS-014` ×29, 🔑 `AS-002` ×9, ⚡ `AS-011` ×2 | Jul 16 |
 | [vannelier-french-business-analyser](https://smithery.ai/server/Vannelier/french-business-analyser) | `smithery` | — | **[A](tools/vannelier-french-business-analyser.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×2, `AS-014` ×14 | Jun 30 |
 | [checklist-day-registry](https://smithery.ai/server/checklist-day/registry) | `smithery` | — | **[A](tools/checklist-day-registry.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 2 |
-| [simon-9wwy-toolzy-mcp](https://smithery.ai/server/simon-9wwy/toolzy-mcp) | `smithery` | — | **[A](tools/simon-9wwy-toolzy-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Dec 4 |
+| [simon-9wwy-toolzy-mcp](https://smithery.ai/server/simon-9wwy/toolzy-mcp) | `smithery` | — | **[A](tools/simon-9wwy-toolzy-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Dec 5 |
 | [cfocoder-financial-modeling-prep-mcp-server](https://smithery.ai/server/cfocoder/financial-modeling-prep-mcp-server) | `smithery` | — | **[A](tools/cfocoder-financial-modeling-prep-mcp-server.md)** | 🔑 `AS-002` ×47, ⚡ `AS-011` ×38, `AS-014` ×253 | Jul 11 |
 | [cecilyspeaks-demand-discovery-ai](https://smithery.ai/server/cecilyspeaks/demand-discovery-ai) | `smithery` | — | **[A](tools/cecilyspeaks-demand-discovery-ai.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Jul 3 |
-| [vbhjckfd-lad-lviv-ua](https://smithery.ai/server/vbhjckfd/lad-lviv-ua) | `smithery` | — | **[A](tools/vbhjckfd-lad-lviv-ua.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
+| [vbhjckfd-lad-lviv-ua](https://smithery.ai/server/vbhjckfd/lad-lviv-ua) | `smithery` | — | **[A](tools/vbhjckfd-lad-lviv-ua.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
 | [sincetoday-podcast-commerce-mcp](https://smithery.ai/server/sincetoday/podcast-commerce-mcp) | `smithery` | — | **[A](tools/sincetoday-podcast-commerce-mcp.md)** | 🔑 `AS-002` ×2, 🗝️ `AS-010` ×5, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 2 |
-| [cavasotti-doorvault](https://smithery.ai/server/cavasotti/doorvault) | `smithery` | — | **[A](tools/cavasotti-doorvault.md)** | 🔑 `AS-002` ×2, `AS-014` ×5, ⚡ `AS-011` | Dec 4 |
+| [cavasotti-doorvault](https://smithery.ai/server/cavasotti/doorvault) | `smithery` | — | **[A](tools/cavasotti-doorvault.md)** | 🔑 `AS-002` ×2, `AS-014` ×5, ⚡ `AS-011` | Dec 5 |
 | [hallucinationherald-mcp-server](https://smithery.ai/server/hallucinationherald/mcp-server) | `smithery` | — | **[A](tools/hallucinationherald-mcp-server.md)** | `AS-014` ×10, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jul 11 |
-| [intake-triage-steadyfetch](https://smithery.ai/server/intake-triage/steadyfetch) | `smithery` | — | **[A](tools/intake-triage-steadyfetch.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×5 | Dec 4 |
-| [mcp-semantic-scholar](https://smithery.ai/server/hamid-vakilzadeh/mcpsemanticscholar) | `smithery` | — | **[A](tools/mcp-semantic-scholar.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×12 | Dec 4 |
+| [intake-triage-steadyfetch](https://smithery.ai/server/intake-triage/steadyfetch) | `smithery` | — | **[A](tools/intake-triage-steadyfetch.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×5 | Dec 5 |
+| [mcp-semantic-scholar](https://smithery.ai/server/hamid-vakilzadeh/mcpsemanticscholar) | `smithery` | — | **[A](tools/mcp-semantic-scholar.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×12 | Dec 5 |
 | [vdineshk-sg-finance-data-mcp](https://smithery.ai/server/vdineshk/sg-finance-data-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-finance-data-mcp.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Aug 16 |
-| [xjtlumedia-x23](https://smithery.ai/server/XJTLUmedia/x23) | `smithery` | — | **[A](tools/xjtlumedia-x23.md)** | 🔑 `AS-002` ×29, `AS-014` ×34, ⚡ `AS-011` ×8 | Dec 4 |
+| [xjtlumedia-x23](https://smithery.ai/server/XJTLUmedia/x23) | `smithery` | — | **[A](tools/xjtlumedia-x23.md)** | 🔑 `AS-002` ×29, `AS-014` ×34, ⚡ `AS-011` ×8 | Dec 5 |
 | [vdineshk-sg-regulatory-data-mcp](https://smithery.ai/server/vdineshk/sg-regulatory-data-mcp) | `smithery` | — | **[A](tools/vdineshk-sg-regulatory-data-mcp.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` | Jul 3 |
 | [gantta-gantta-mcp](https://smithery.ai/server/gantta/gantta-mcp) | `smithery` | — | **[A](tools/gantta-gantta-mcp.md)** | `AS-014` ×26, 🔑 `AS-002` ×9, ⚡ `AS-011` ×8 | Jun 24 |
 | [carboncashmere-cryptointelligence](https://smithery.ai/server/carboncashmere/cryptointelligence) | `smithery` | — | **[A](tools/carboncashmere-cryptointelligence.md)** | `AS-014` ×104, 🔑 `AS-002` ×13, ⚡ `AS-011` ×12 | Jul 4 |
-| [capratesignals-cap-rate-signals](https://smithery.ai/server/capratesignals/cap-rate-signals) | `smithery` | — | **[A](tools/capratesignals-cap-rate-signals.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×14 | Dec 4 |
+| [capratesignals-cap-rate-signals](https://smithery.ai/server/capratesignals/cap-rate-signals) | `smithery` | — | **[A](tools/capratesignals-cap-rate-signals.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×14 | Dec 5 |
 | [gaopengbin-cesium-mcp-runtime](https://smithery.ai/server/gaopengbin/cesium-mcp-runtime) | `smithery` | — | **[A](tools/gaopengbin-cesium-mcp-runtime.md)** | `AS-014` ×43, 🔑 `AS-002` ×12, ⚡ `AS-011` ×4 | Aug 15 |
 | [openpulsechain-mcp-server](https://smithery.ai/server/openpulsechain/mcp-server) | `smithery` | — | **[A](tools/openpulsechain-mcp-server.md)** | `AS-014` ×28, 🔑 `AS-002`, ⚡ `AS-011` | Jul 4 |
-| [cammac-ibanforge](https://smithery.ai/server/cammac/IBANforge) | `smithery` | — | **[A](tools/cammac-ibanforge.md)** | 🔑 `AS-002` ×11, ⚡ `AS-011` ×11, `AS-014` ×11 | Dec 4 |
+| [cammac-ibanforge](https://smithery.ai/server/cammac/IBANforge) | `smithery` | — | **[A](tools/cammac-ibanforge.md)** | 🔑 `AS-002` ×11, ⚡ `AS-011` ×11, `AS-014` ×11 | Dec 5 |
 | [ingrobertfodor-cheap-flights-mcp](https://smithery.ai/server/ingrobertfodor/CHEAP_FLIGHTS_MCP) | `smithery` | — | **[A](tools/ingrobertfodor-cheap-flights-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×5 | Jul 16 |
 | [calvinling2021-synapse-geo](https://smithery.ai/server/calvinling2021/synapse-geo) | `smithery` | — | **[A](tools/calvinling2021-synapse-geo.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×6 | Jun 28 |
 | [caliper-caliper](https://smithery.ai/server/caliper/caliper) | `smithery` | — | **[A](tools/caliper-caliper.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×10, `AS-014` ×10 | Jul 15 |
@@ -1220,36 +1220,36 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [brendan-parasure](https://smithery.ai/server/brendan/parasure) | `smithery` | — | **[A](tools/brendan-parasure.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Oct 13 |
 | [ai-collection-ai-collection](https://smithery.ai/server/ai-collection/ai-collection) | `smithery` | — | **[A](tools/ai-collection-ai-collection.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×6 | Jun 26 |
 | [ai-pubfi-mcp](https://smithery.ai/server/ai-pubfi/mcp) | `smithery` | — | **[A](tools/ai-pubfi-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Jul 22 |
-| [surprise-buddy-mcp-server](https://smithery.ai/server/surprise-buddy/mcp-server) | `smithery` | — | **[A](tools/surprise-buddy-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×5 | Dec 4 |
-| [bouch-whatdotheyknow](https://smithery.ai/server/bouch/whatdotheyknow) | `smithery` | — | **[A](tools/bouch-whatdotheyknow.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×8 | Dec 4 |
+| [surprise-buddy-mcp-server](https://smithery.ai/server/surprise-buddy/mcp-server) | `smithery` | — | **[A](tools/surprise-buddy-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×5 | Dec 5 |
+| [bouch-whatdotheyknow](https://smithery.ai/server/bouch/whatdotheyknow) | `smithery` | — | **[A](tools/bouch-whatdotheyknow.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×8 | Dec 5 |
 | [bouch-uk-legal](https://smithery.ai/server/bouch/uk-legal) | `smithery` | — | **[A](tools/bouch-uk-legal.md)** | `AS-014` ×29, 🔑 `AS-002` ×16, ⚡ `AS-011` ×16 | Jul 4 |
-| [bouch-uk-due-diligence](https://smithery.ai/server/bouch/uk-due-diligence) | `smithery` | — | **[A](tools/bouch-uk-due-diligence.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×16 | Dec 4 |
-| [bouch-pinescript](https://smithery.ai/server/bouch/pinescript) | `smithery` | — | **[A](tools/bouch-pinescript.md)** | 🔑 `AS-002` ×5, `AS-014` ×10, ⚡ `AS-011` | Dec 4 |
+| [bouch-uk-due-diligence](https://smithery.ai/server/bouch/uk-due-diligence) | `smithery` | — | **[A](tools/bouch-uk-due-diligence.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×16 | Dec 5 |
+| [bouch-pinescript](https://smithery.ai/server/bouch/pinescript) | `smithery` | — | **[A](tools/bouch-pinescript.md)** | 🔑 `AS-002` ×5, `AS-014` ×10, ⚡ `AS-011` | Dec 5 |
 | [bouch-govuk](https://smithery.ai/server/bouch/govuk) | `smithery` | — | **[A](tools/bouch-govuk.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×2, `AS-014` ×7 | Jul 4 |
 | [bouch-celestine](https://smithery.ai/server/bouch/celestine) | `smithery` | — | **[A](tools/bouch-celestine.md)** | `AS-014` ×12, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 16 |
 | [botoi-botoi-mcp](https://smithery.ai/server/botoi/botoi-mcp) | `smithery` | — | **[A](tools/botoi-botoi-mcp.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×11, `AS-014` ×49, 🗝️ `AS-010` ×6 | Jul 4 |
-| [boar-network-blockchain-basic](https://smithery.ai/server/boar-network/blockchain-basic) | `smithery` | — | **[A](tools/boar-network-blockchain-basic.md)** | `AS-014` ×37, 🗝️ `AS-010` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
+| [boar-network-blockchain-basic](https://smithery.ai/server/boar-network/blockchain-basic) | `smithery` | — | **[A](tools/boar-network-blockchain-basic.md)** | `AS-014` ×37, 🗝️ `AS-010` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
 | [boar-network-blockchain-advanced](https://smithery.ai/server/boar-network/blockchain-advanced) | `smithery` | — | **[A](tools/boar-network-blockchain-advanced.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×13 | Jul 16 |
 | [blueprint-infrastructure-solentic](https://smithery.ai/server/blueprint-infrastructure/Solentic) | `smithery` | — | **[A](tools/blueprint-infrastructure-solentic.md)** | 🗝️ `AS-010` ×3, `AS-014` ×26, 🔑 `AS-002` ×10, ⚡ `AS-011` ×7 | Jul 4 |
 | [bitpoort-on-chain-data](https://smithery.ai/server/bitpoort/on-chain-data) | `smithery` | — | **[A](tools/bitpoort-on-chain-data.md)** | 🔑 `AS-002` ×11, ⚡ `AS-011` ×8, `AS-014` ×41 | Jul 10 |
-| [bitget-ai-bitget-mcp](https://smithery.ai/server/bitget-ai/bitget-mcp) | `smithery` | — | **[A](tools/bitget-ai-bitget-mcp.md)** | `AS-014` ×19, 🗝️ `AS-010`, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 4 |
+| [bitget-ai-bitget-mcp](https://smithery.ai/server/bitget-ai/bitget-mcp) | `smithery` | — | **[A](tools/bitget-ai-bitget-mcp.md)** | `AS-014` ×19, 🗝️ `AS-010`, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Dec 5 |
 | [infoseekai-tesla](https://smithery.ai/server/InfoseekAI/Tesla) | `smithery` | — | **[A](tools/infoseekai-tesla.md)** | `AS-014` ×15, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Jul 31 |
 | [bikefuchs-stub](https://smithery.ai/server/bikefuchs/stub) | `smithery` | — | **[A](tools/bikefuchs-stub.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×7 | Jul 16 |
-| [bigquery](https://smithery.ai/server/bigquery) | `smithery` | — | **[A](tools/bigquery.md)** | 🔑 `AS-002` ×5, `AS-014` ×5, ⚡ `AS-011` | Dec 4 |
-| [vinaybhosle-shippingrates-mcp-server](https://smithery.ai/server/vinaybhosle/shippingrates-mcp-server) | `smithery` | — | **[A](tools/vinaybhosle-shippingrates-mcp-server.md)** | `AS-014` ×19, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Dec 4 |
+| [bigquery](https://smithery.ai/server/bigquery) | `smithery` | — | **[A](tools/bigquery.md)** | 🔑 `AS-002` ×5, `AS-014` ×5, ⚡ `AS-011` | Dec 5 |
+| [vinaybhosle-shippingrates-mcp-server](https://smithery.ai/server/vinaybhosle/shippingrates-mcp-server) | `smithery` | — | **[A](tools/vinaybhosle-shippingrates-mcp-server.md)** | `AS-014` ×19, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Dec 5 |
 | [bibigpt-video-summarizer](https://smithery.ai/server/bibigpt/video-summarizer) | `smithery` | — | **[A](tools/bibigpt-video-summarizer.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×6 | Jul 4 |
 | [vinaybhosle-shippingrates](https://smithery.ai/server/vinaybhosle/shippingrates) | `smithery` | — | **[A](tools/vinaybhosle-shippingrates.md)** | `AS-014` ×24, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jul 2 |
 | [betterpost-betterpost](https://smithery.ai/server/betterpost/betterpost) | `smithery` | — | **[A](tools/betterpost-betterpost.md)** | 🔑 `AS-002` ×13, 🗝️ `AS-010` ×22, ⚡ `AS-011` ×9, `AS-014` ×22 | Jul 16 |
 | [skills-hub-ai-skill-search](https://smithery.ai/server/skills-hub-ai/skill-search) | `smithery` | — | **[A](tools/skills-hub-ai-skill-search.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Jul 2 |
 | [benzsevern-goldencheck](https://smithery.ai/server/benzsevern/goldencheck) | `smithery` | — | **[A](tools/benzsevern-goldencheck.md)** | 🔑 `AS-002` ×14, `AS-014` ×19, ⚡ `AS-011` | Jun 24 |
-| [virtualsms-virtualsms-mcp](https://smithery.ai/server/virtualsms/virtualsms-mcp) | `smithery` | — | **[A](tools/virtualsms-virtualsms-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 4 |
+| [virtualsms-virtualsms-mcp](https://smithery.ai/server/virtualsms/virtualsms-mcp) | `smithery` | — | **[A](tools/virtualsms-virtualsms-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 5 |
 | [gautamgb-mcpindex](https://smithery.ai/server/gautamgb/mcpindex) | `smithery` | — | **[A](tools/gautamgb-mcpindex.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` | Aug 18 |
 | [beforeyouship-cost-model](https://smithery.ai/server/beforeyouship/cost-model) | `smithery` | — | **[A](tools/beforeyouship-cost-model.md)** | `AS-014` ×3, 🔑 `AS-002`, 🗝️ `AS-010` ×2 | Jul 16 |
 | [beamer-complexity-cost-calculator-mcp](https://smithery.ai/server/beamer/complexity-cost-calculator-mcp) | `smithery` | — | **[A](tools/beamer-complexity-cost-calculator-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Jul 16 |
-| [bbeksh-mcppedia](https://smithery.ai/server/bbeksh/mcppedia) | `smithery` | — | **[A](tools/bbeksh-mcppedia.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 4 |
+| [bbeksh-mcppedia](https://smithery.ai/server/bbeksh/mcppedia) | `smithery` | — | **[A](tools/bbeksh-mcppedia.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Dec 5 |
 | [infoseekai-bookingdotcom](https://smithery.ai/server/InfoseekAI/bookingdotcom) | `smithery` | — | **[A](tools/infoseekai-bookingdotcom.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 12 |
 | [bakyang2-x402watch](https://smithery.ai/server/bakyang2/x402watch) | `smithery` | — | **[A](tools/bakyang2-x402watch.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jun 23 |
-| [vivaldoeuropes-vivaldo-product-discovery](https://smithery.ai/server/vivaldoeuropes/vivaldo-product-discovery) | `smithery` | — | **[A](tools/vivaldoeuropes-vivaldo-product-discovery.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [vivaldoeuropes-vivaldo-product-discovery](https://smithery.ai/server/vivaldoeuropes/vivaldo-product-discovery) | `smithery` | — | **[A](tools/vivaldoeuropes-vivaldo-product-discovery.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [gce](https://smithery.ai/server/gce) | `smithery` | — | **[A](tools/gce.md)** | 🔑 `AS-002` ×5, `AS-014` ×29, ⚡ `AS-011` ×3 | Jul 22 |
 | [vncentwonggg-bounty-api](https://smithery.ai/server/vncentwonggg/bounty-api) | `smithery` | — | **[A](tools/vncentwonggg-bounty-api.md)** | 🔑 `AS-002` ×2, `AS-014` ×5, ⚡ `AS-011` | Jul 27 |
 | [ayni-protocol-ayni](https://smithery.ai/server/ayni-protocol/ayni) | `smithery` | — | **[A](tools/ayni-protocol-ayni.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×22 | Sep 11 |
@@ -1259,34 +1259,34 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [info-ybpr-gantta-mcp](https://smithery.ai/server/info-ybpr/gantta-mcp) | `smithery` | — | **[A](tools/info-ybpr-gantta-mcp.md)** | `AS-014` ×26, 🔑 `AS-002` ×9, ⚡ `AS-011` ×8 | Jul 8 |
 | [skone-pqc-khepra-mcp](https://smithery.ai/server/skone/pqc-khepra-mcp) | `smithery` | — | **[A](tools/skone-pqc-khepra-mcp.md)** | 🔑 `AS-002` ×32, `AS-014` ×72, ⚡ `AS-011` ×13, 🗝️ `AS-010` ×4 | Jul 16 |
 | [axel-belfort-web-search](https://smithery.ai/server/axel-belfort/web-search) | `smithery` | — | **[A](tools/axel-belfort-web-search.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Aug 15 |
-| [voidly-mcp-server](https://smithery.ai/server/voidly/mcp-server) | `smithery` | — | **[A](tools/voidly-mcp-server.md)** | `AS-014` ×82, 🔑 `AS-002` ×26, ⚡ `AS-011` ×24 | Dec 4 |
+| [voidly-mcp-server](https://smithery.ai/server/voidly/mcp-server) | `smithery` | — | **[A](tools/voidly-mcp-server.md)** | `AS-014` ×82, 🔑 `AS-002` ×26, ⚡ `AS-011` ×24 | Dec 5 |
 | [info-sjbg-webcamexplore](https://smithery.ai/server/info-sjbg/webcamexplore) | `smithery` | — | **[A](tools/info-sjbg-webcamexplore.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 4 |
 | [info-rpjo-tvr-mcp](https://smithery.ai/server/info-rpjo/tvr-mcp) | `smithery` | — | **[A](tools/info-rpjo-tvr-mcp.md)** | `AS-014` ×11, 🔑 `AS-002` ×2, ⚡ `AS-011` | Jul 12 |
 | [axel-belfort-vector-search](https://smithery.ai/server/axel-belfort/vector-search) | `smithery` | — | **[A](tools/axel-belfort-vector-search.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Aug 15 |
-| [mdenius-titan-store](https://smithery.ai/server/mdenius/titan-store) | `smithery` | — | **[A](tools/mdenius-titan-store.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5, 🗝️ `AS-010` ×3 | Dec 4 |
+| [mdenius-titan-store](https://smithery.ai/server/mdenius/titan-store) | `smithery` | — | **[A](tools/mdenius-titan-store.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5, 🗝️ `AS-010` ×3 | Dec 5 |
 | [info-ood9-openaccountants](https://smithery.ai/server/info-ood9/openaccountants) | `smithery` | — | **[A](tools/info-ood9-openaccountants.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Jul 4 |
 | [aigen-agent-tools](https://smithery.ai/server/aigen/agent-tools) | `smithery` | — | **[A](tools/aigen-agent-tools.md)** | 🗝️ `AS-010` ×5, `AS-014` ×37, 🔑 `AS-002` ×7, ⚡ `AS-011` ×6 | Jul 4 |
 | [rishavdutta-kgp-sentimatix](https://smithery.ai/server/rishavdutta-kgp/sentimatix) | `smithery` | — | **[A](tools/rishavdutta-kgp-sentimatix.md)** | `AS-014` ×10, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Aug 4 |
 | [info-gateonai-gateonai-mcp-server](https://smithery.ai/server/info-gateonai/gateonai-mcp-server) | `smithery` | — | **[A](tools/info-gateonai-gateonai-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×8 | Aug 6 |
-| [info-6d0w-backtesting-arena](https://smithery.ai/server/info-6d0w/backtesting-arena) | `smithery` | — | **[A](tools/info-6d0w-backtesting-arena.md)** | `AS-014` ×65, 🔑 `AS-002` ×11, ⚡ `AS-011` ×9 | Dec 4 |
+| [info-6d0w-backtesting-arena](https://smithery.ai/server/info-6d0w/backtesting-arena) | `smithery` | — | **[A](tools/info-6d0w-backtesting-arena.md)** | `AS-014` ×65, 🔑 `AS-002` ×11, ⚡ `AS-011` ×9 | Dec 5 |
 | [axel-belfort-twitter-scraper](https://smithery.ai/server/axel-belfort/twitter-scraper) | `smithery` | — | **[A](tools/axel-belfort-twitter-scraper.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Sep 20 |
 | [reyd8777-framefetch](https://smithery.ai/server/reyd8777/framefetch) | `smithery` | — | **[A](tools/reyd8777-framefetch.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Aug 6 |
 | [axel-belfort-trust-score](https://smithery.ai/server/axel-belfort/trust-score) | `smithery` | — | **[A](tools/axel-belfort-trust-score.md)** | ⚡ `AS-006`, `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Sep 20 |
 | [memesio-meme-generator](https://smithery.ai/server/memesio/meme-generator) | `smithery` | — | **[A](tools/memesio-meme-generator.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×7, 🗝️ `AS-010` ×5 | Aug 6 |
-| [info-07of-property-finance-mcp](https://smithery.ai/server/info-07of/property-finance-mcp) | `smithery` | — | **[A](tools/info-07of-property-finance-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 4 |
-| [industrylens-mcp](https://smithery.ai/server/industrylens/mcp) | `smithery` | — | **[A](tools/industrylens-mcp.md)** | 🔑 `AS-002` ×6, `AS-014` ×12, ⚡ `AS-011` ×5 | Dec 4 |
-| [slack-smithery](https://smithery.ai/server/slack) | `smithery` | — | **[A](tools/slack-smithery.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 4 |
+| [info-07of-property-finance-mcp](https://smithery.ai/server/info-07of/property-finance-mcp) | `smithery` | — | **[A](tools/info-07of-property-finance-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4 | Dec 5 |
+| [industrylens-mcp](https://smithery.ai/server/industrylens/mcp) | `smithery` | — | **[A](tools/industrylens-mcp.md)** | 🔑 `AS-002` ×6, `AS-014` ×12, ⚡ `AS-011` ×5 | Dec 5 |
+| [slack-smithery](https://smithery.ai/server/slack) | `smithery` | — | **[A](tools/slack-smithery.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 5 |
 | [imviky-zzzr-tickerr-live-status](https://smithery.ai/server/imviky-zzzr/tickerr-live-status) | `smithery` | — | **[A](tools/imviky-zzzr-tickerr-live-status.md)** | `AS-014` ×9, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` ×2 | Jul 3 |
-| [support-i3bt-kpi-depot](https://smithery.ai/server/support-i3bt/kpi-depot) | `smithery` | — | **[A](tools/support-i3bt-kpi-depot.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 4 |
+| [support-i3bt-kpi-depot](https://smithery.ai/server/support-i3bt/kpi-depot) | `smithery` | — | **[A](tools/support-i3bt-kpi-depot.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 5 |
 | [geobio-context7](https://smithery.ai/server/geobio/context7) | `smithery` | — | **[A](tools/geobio-context7.md)** | 🔑 `AS-002` ×2, `AS-014` ×2, 🗝️ `AS-010`, ⚡ `AS-011` | Jul 16 |
 | [mesquared-visibility](https://smithery.ai/server/mesquared/visibility) | `smithery` | — | **[A](tools/mesquared-visibility.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 16 |
 | [geromesportelli-snapforge](https://smithery.ai/server/geromesportelli/snapforge) | `smithery` | — | **[A](tools/geromesportelli-snapforge.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Jul 16 |
 | [ilhami-sutci-alya-hub](https://smithery.ai/server/ilhami-sutci/alya-hub) | `smithery` | — | **[A](tools/ilhami-sutci-alya-hub.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×17 | Jul 17 |
 | [opendata-cat-mcp-server](https://smithery.ai/server/opendata-cat/mcp-server) | `smithery` | — | **[A](tools/opendata-cat-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Aug 4 |
 | [meteomatics-meteomatics](https://smithery.ai/server/meteomatics/meteomatics) | `smithery` | — | **[A](tools/meteomatics-meteomatics.md)** | 🔑 `AS-002` ×2, `AS-014` ×9, ⚡ `AS-011` | Aug 15 |
-| [slack](https://smithery.ai/server/slack) | `smithery` | — | **[A](tools/slack.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 4 |
+| [slack](https://smithery.ai/server/slack) | `smithery` | — | **[A](tools/slack.md)** | `AS-014` ×11, 🔑 `AS-002` ×3 | Dec 5 |
 | [metrxbot-mcp-server](https://smithery.ai/server/metrxbot/mcp-server) | `smithery` | — | **[A](tools/metrxbot-mcp-server.md)** | `AS-014` ×23, 🔑 `AS-002` ×7, ⚡ `AS-011` ×5 | Jul 16 |
-| [meydancisezgi-gigora](https://smithery.ai/server/meydancisezgi/gigora) | `smithery` | — | **[A](tools/meydancisezgi-gigora.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Dec 4 |
+| [meydancisezgi-gigora](https://smithery.ai/server/meydancisezgi/gigora) | `smithery` | — | **[A](tools/meydancisezgi-gigora.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Dec 5 |
 | [axel-belfort-social-profile](https://smithery.ai/server/axel-belfort/social-profile) | `smithery` | — | **[A](tools/axel-belfort-social-profile.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Aug 16 |
 | [mi4uu-brain-md](https://smithery.ai/server/mi4uu/brain-md) | `smithery` | — | **[A](tools/mi4uu-brain-md.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×2, `AS-014` ×16, 🗝️ `AS-010` | Jul 16 |
 | [aigen-defi-data](https://smithery.ai/server/aigen/defi-data) | `smithery` | — | **[A](tools/aigen-defi-data.md)** | 🗝️ `AS-010` ×5, `AS-014` ×37, 🔑 `AS-002` ×7, ⚡ `AS-011` ×6 | Jul 4 |
@@ -1294,27 +1294,27 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [aisle-wedding](https://smithery.ai/server/aisle/wedding) | `smithery` | — | **[A](tools/aisle-wedding.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×10 | Jun 25 |
 | [microsoft-learn-mcp](https://smithery.ai/server/microsoft/learn_mcp) | `smithery` | — | **[A](tools/microsoft-learn-mcp.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Jun 18 |
 | [axel-belfort-screenshot-pdf](https://smithery.ai/server/axel-belfort/screenshot-pdf) | `smithery` | — | **[A](tools/axel-belfort-screenshot-pdf.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Sep 20 |
-| [middlebrick-api-security](https://smithery.ai/server/middlebrick/api-security) | `smithery` | — | **[A](tools/middlebrick-api-security.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Dec 4 |
+| [middlebrick-api-security](https://smithery.ai/server/middlebrick/api-security) | `smithery` | — | **[A](tools/middlebrick-api-security.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Dec 5 |
 | [rei02061986-patent-space-mcp](https://smithery.ai/server/Rei02061986/patent-space-mcp) | `smithery` | — | **[A](tools/rei02061986-patent-space-mcp.md)** | `AS-014` ×29, 🔑 `AS-002` ×20, ⚡ `AS-011` ×5 | Jul 3 |
 | [axel-belfort-research-report](https://smithery.ai/server/axel-belfort/research-report) | `smithery` | — | **[A](tools/axel-belfort-research-report.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
 | [axel-belfort-qr-code](https://smithery.ai/server/axel-belfort/qr-code) | `smithery` | — | **[A](tools/axel-belfort-qr-code.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
 | [hazoservices-gotimer-mcp](https://smithery.ai/server/hazoservices/gotimer-mcp) | `smithery` | — | **[A](tools/hazoservices-gotimer-mcp.md)** | `AS-014` ×10, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jul 3 |
 | [sunex-sunex-lens-mcp](https://smithery.ai/server/sunex/Sunex-lens-mcp) | `smithery` | — | **[A](tools/sunex-sunex-lens-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×5 | Jul 2 |
 | [axel-belfort-person-enrichment](https://smithery.ai/server/axel-belfort/person-enrichment) | `smithery` | — | **[A](tools/axel-belfort-person-enrichment.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
-| [icosaedro-toolsnap-mcp](https://smithery.ai/server/icosaedro/toolsnap-mcp) | `smithery` | — | **[A](tools/icosaedro-toolsnap-mcp.md)** | `AS-014` ×17, 🔑 `AS-002` ×12, ⚡ `AS-011` ×12 | Dec 4 |
+| [icosaedro-toolsnap-mcp](https://smithery.ai/server/icosaedro/toolsnap-mcp) | `smithery` | — | **[A](tools/icosaedro-toolsnap-mcp.md)** | `AS-014` ×17, 🔑 `AS-002` ×12, ⚡ `AS-011` ×12 | Dec 5 |
 | [prohall-hair](https://smithery.ai/server/prohall/hair) | `smithery` | — | **[A](tools/prohall-hair.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×6 | Jul 1 |
-| [aiwyn](https://smithery.ai/server/aiwyn) | `smithery` | — | **[A](tools/aiwyn.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×10 | Dec 4 |
+| [aiwyn](https://smithery.ai/server/aiwyn) | `smithery` | — | **[A](tools/aiwyn.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×10 | Dec 5 |
 | [refetch-web](https://smithery.ai/server/refetch/web) | `smithery` | — | **[A](tools/refetch-web.md)** | `AS-014` ×6, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Jul 4 |
-| [icons8community-icons8mpc](https://smithery.ai/server/icons8community/icons8mpc) | `smithery` | — | **[A](tools/icons8community-icons8mpc.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 4 |
+| [icons8community-icons8mpc](https://smithery.ai/server/icons8community/icons8mpc) | `smithery` | — | **[A](tools/icons8community-icons8mpc.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 5 |
 | [icons8community-icons8mcp](https://smithery.ai/server/icons8community/icons8mcp) | `smithery` | — | **[A](tools/icons8community-icons8mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Jul 16 |
 | [promptfax-promptfax](https://smithery.ai/server/promptfax/promptfax) | `smithery` | — | **[A](tools/promptfax-promptfax.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×8 | Jul 29 |
 | [axel-belfort-ocr-extract](https://smithery.ai/server/axel-belfort/ocr-extract) | `smithery` | — | **[A](tools/axel-belfort-ocr-extract.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
 | [axel-belfort-nft-metadata](https://smithery.ai/server/axel-belfort/nft-metadata) | `smithery` | — | **[A](tools/axel-belfort-nft-metadata.md)** | 🔑 `AS-002`, 🗝️ `AS-010`, ⚡ `AS-011`, `AS-014` | Sep 19 |
 | [mobbin-mobbin](https://smithery.ai/server/mobbin/mobbin) | `smithery` | — | **[A](tools/mobbin-mobbin.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 8 |
-| [ajie-jiebang-jiebang-tools](https://smithery.ai/server/ajie-jiebang/jiebang-tools) | `smithery` | — | **[A](tools/ajie-jiebang-jiebang-tools.md)** | 🔑 `AS-002` ×10, `AS-014` ×20, ⚡ `AS-011` ×6 | Dec 4 |
-| [slmusayev-tls-radar](https://smithery.ai/server/slmusayev/tls-radar) | `smithery` | — | **[A](tools/slmusayev-tls-radar.md)** | `AS-014` ×17, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Dec 4 |
+| [ajie-jiebang-jiebang-tools](https://smithery.ai/server/ajie-jiebang/jiebang-tools) | `smithery` | — | **[A](tools/ajie-jiebang-jiebang-tools.md)** | 🔑 `AS-002` ×10, `AS-014` ×20, ⚡ `AS-011` ×6 | Dec 5 |
+| [slmusayev-tls-radar](https://smithery.ai/server/slmusayev/tls-radar) | `smithery` | — | **[A](tools/slmusayev-tls-radar.md)** | `AS-014` ×17, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, 🗝️ `AS-010` ×2 | Dec 5 |
 | [redilinxa-toyshub](https://smithery.ai/server/redilinxa/toyshub) | `smithery` | — | **[A](tools/redilinxa-toyshub.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Jul 27 |
-| [reddit](https://smithery.ai/server/reddit) | `smithery` | — | **[A](tools/reddit.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×10 | Dec 4 |
+| [reddit](https://smithery.ai/server/reddit) | `smithery` | — | **[A](tools/reddit.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×10 | Dec 5 |
 | [ghostrouter-ghostrouter-web](https://smithery.ai/server/ghostrouter/ghostrouter-web) | `smithery` | — | **[A](tools/ghostrouter-ghostrouter-web.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Aug 15 |
 | [slookisen-lokal-norsk-matfinner](https://smithery.ai/server/slookisen/lokal-norsk-matfinner) | `smithery` | — | **[A](tools/slookisen-lokal-norsk-matfinner.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 3 |
 | [modellix-modellix-docs](https://smithery.ai/server/modellix/modellix-docs) | `smithery` | — | **[A](tools/modellix-modellix-docs.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 4 |
@@ -1326,19 +1326,19 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [moodtrip-agentroam](https://smithery.ai/server/moodtrip/agentroam) | `smithery` | — | **[A](tools/moodtrip-agentroam.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×11, 🗝️ `AS-010` ×3 | Aug 15 |
 | [ajie-jiebang-tools](https://smithery.ai/server/ajie-jiebang/tools) | `smithery` | — | **[A](tools/ajie-jiebang-tools.md)** | 🔑 `AS-002` ×10, `AS-014` ×20, ⚡ `AS-011` ×6 | Jul 4 |
 | [mosesy5688-free2aitools](https://smithery.ai/server/mosesy5688/free2aitools) | `smithery` | — | **[A](tools/mosesy5688-free2aitools.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5 | Aug 9 |
-| [mostrecommendedbooks-books](https://smithery.ai/server/mostrecommendedbooks/books) | `smithery` | — | **[A](tools/mostrecommendedbooks-books.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 4 |
+| [mostrecommendedbooks-books](https://smithery.ai/server/mostrecommendedbooks/books) | `smithery` | — | **[A](tools/mostrecommendedbooks-books.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Dec 5 |
 | [motivegrid-vehicle-database](https://smithery.ai/server/motivegrid/vehicle-database) | `smithery` | — | **[A](tools/motivegrid-vehicle-database.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Aug 17 |
 | [github-6f8c-agentdm](https://smithery.ai/server/github-6f8c/agentDM) | `smithery` | — | **[A](tools/github-6f8c-agentdm.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 16 |
-| [mr-gigiliiii-d3vtools](https://smithery.ai/server/mr-gigiliiii/d3vtools) | `smithery` | — | **[A](tools/mr-gigiliiii-d3vtools.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [alberduris-summiz](https://smithery.ai/server/alberduris/summiz) | `smithery` | — | **[A](tools/alberduris-summiz.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×12, `AS-014` ×20 | Dec 4 |
+| [mr-gigiliiii-d3vtools](https://smithery.ai/server/mr-gigiliiii/d3vtools) | `smithery` | — | **[A](tools/mr-gigiliiii-d3vtools.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [alberduris-summiz](https://smithery.ai/server/alberduris/summiz) | `smithery` | — | **[A](tools/alberduris-summiz.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×12, `AS-014` ×20 | Dec 5 |
 | [mrodasensio-aicol](https://smithery.ai/server/mrodasensio/aicol) | `smithery` | — | **[A](tools/mrodasensio-aicol.md)** | 🔑 `AS-002` ×48, ⚡ `AS-011` ×11, `AS-014` ×58 | Jul 4 |
-| [subwayinfo](https://smithery.ai/server/subwayinfo) | `smithery` | — | **[A](tools/subwayinfo.md)** | 🔑 `AS-002` ×9, `AS-014` ×23, ⚡ `AS-011` ×5 | Dec 4 |
+| [subwayinfo](https://smithery.ai/server/subwayinfo) | `smithery` | — | **[A](tools/subwayinfo.md)** | 🔑 `AS-002` ×9, `AS-014` ×23, ⚡ `AS-011` ×5 | Dec 5 |
 | [axel-belfort-http-headers](https://smithery.ai/server/axel-belfort/http-headers) | `smithery` | — | **[A](tools/axel-belfort-http-headers.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
 | [stockvibes07-meeting-mcp](https://smithery.ai/server/stockvibes07/meeting-mcp) | `smithery` | — | **[A](tools/stockvibes07-meeting-mcp.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Aug 18 |
 | [huggingface](https://smithery.ai/server/huggingface) | `smithery` | — | **[A](tools/huggingface.md)** | `AS-014` ×8, 🔑 `AS-002` ×5, ⚡ `AS-011` ×5 | Jul 16 |
 | [hugeicons-mcp-server](https://smithery.ai/server/hugeicons/mcp-server) | `smithery` | — | **[A](tools/hugeicons-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Jul 16 |
 | [recursive-support](https://smithery.ai/server/recursive/support) | `smithery` | — | **[A](tools/recursive-support.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Jul 28 |
-| [smithery-ai-national-weather-service](https://smithery.ai/server/smithery-ai/national-weather-service) | `smithery` | — | **[A](tools/smithery-ai-national-weather-service.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [smithery-ai-national-weather-service](https://smithery.ai/server/smithery-ai/national-weather-service) | `smithery` | — | **[A](tools/smithery-ai-national-weather-service.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [axel-belfort-hl-portfolio](https://smithery.ai/server/axel-belfort/hl-portfolio) | `smithery` | — | **[A](tools/axel-belfort-hl-portfolio.md)** | `AS-014` ×4, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 29 |
 | [axel-belfort-hl-funding](https://smithery.ai/server/axel-belfort/hl-funding) | `smithery` | — | **[A](tools/axel-belfort-hl-funding.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Jul 10 |
 | [smithery](https://smithery.ai/server/smithery) | `smithery` | — | **[A](tools/smithery.md)** | `AS-014` ×46, 🔑 `AS-002` ×33, ⚡ `AS-011` ×16, 🗝️ `AS-010` | Jul 15 |
@@ -1349,12 +1349,12 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [social-oral-heritage-index](https://smithery.ai/server/social/oral-heritage-index) | `smithery` | — | **[A](tools/social-oral-heritage-index.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Jul 4 |
 | [howard-eridani-spark](https://smithery.ai/server/howard-eridani/spark) | `smithery` | — | **[A](tools/howard-eridani-spark.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Jul 16 |
 | [axel-belfort-email-send](https://smithery.ai/server/axel-belfort/email-send) | `smithery` | — | **[A](tools/axel-belfort-email-send.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 31 |
-| [housingassist-tokyo-housing](https://smithery.ai/server/housingassist/tokyo-housing) | `smithery` | — | **[A](tools/housingassist-tokyo-housing.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×7 | Dec 4 |
+| [housingassist-tokyo-housing](https://smithery.ai/server/housingassist/tokyo-housing) | `smithery` | — | **[A](tools/housingassist-tokyo-housing.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×7 | Dec 5 |
 | [honeybulr-etapa](https://smithery.ai/server/honeybulr/etapa) | `smithery` | — | **[A](tools/honeybulr-etapa.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Jun 21 |
 | [aldred-guard-mail](https://smithery.ai/server/aldred/guard-mail) | `smithery` | — | **[A](tools/aldred-guard-mail.md)** | 🗝️ `AS-010`, `AS-014` ×11, 🔑 `AS-002` ×4, ⚡ `AS-011` ×2 | Jul 16 |
 | [aleksei-volga-openvan-travel](https://smithery.ai/server/aleksei-volga/openvan-travel) | `smithery` | — | **[A](tools/aleksei-volga-openvan-travel.md)** | `AS-014` ×11, 🔑 `AS-002`, ⚡ `AS-011` | Jul 3 |
-| [alex-kenny-lee-vfjv-panko-food-safety](https://smithery.ai/server/alex-kenny-lee-vfjv/panko-food-safety) | `smithery` | — | **[A](tools/alex-kenny-lee-vfjv-panko-food-safety.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Dec 4 |
-| [gmail](https://smithery.ai/server/gmail) | `smithery` | — | **[A](tools/gmail.md)** | `AS-014` ×31, 🔑 `AS-002` ×20, ⚡ `AS-011` ×12 | Dec 4 |
+| [alex-kenny-lee-vfjv-panko-food-safety](https://smithery.ai/server/alex-kenny-lee-vfjv/panko-food-safety) | `smithery` | — | **[A](tools/alex-kenny-lee-vfjv-panko-food-safety.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Dec 5 |
+| [gmail](https://smithery.ai/server/gmail) | `smithery` | — | **[A](tools/gmail.md)** | `AS-014` ×31, 🔑 `AS-002` ×20, ⚡ `AS-011` ×12 | Dec 5 |
 | [nakranimeet2005-codeforces-mcp-tools](https://smithery.ai/server/nakranimeet2005/codeforces-mcp-tools) | `smithery` | — | **[A](tools/nakranimeet2005-codeforces-mcp-tools.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×11 | Jun 23 |
 | [axel-belfort-dns-lookup](https://smithery.ai/server/axel-belfort/dns-lookup) | `smithery` | — | **[A](tools/axel-belfort-dns-lookup.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Sep 20 |
 | [hithereiamaliff-mcp-ltadatamallsg](https://smithery.ai/server/hithereiamaliff/mcp-ltadatamallsg) | `smithery` | — | **[A](tools/hithereiamaliff-mcp-ltadatamallsg.md)** | `AS-014` ×7, 🔑 `AS-002`, ⚡ `AS-011` | Jul 1 |
@@ -1366,7 +1366,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [hiroshi-c9-edition](https://smithery.ai/server/hiroshi-c9/edition) | `smithery` | — | **[A](tools/hiroshi-c9-edition.md)** | `AS-014` ×31, 🔑 `AS-002` ×10, ⚡ `AS-011` ×9 | Jul 4 |
 | [naver-captcha](https://smithery.ai/server/naver/captcha) | `smithery` | — | **[A](tools/naver-captcha.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Jul 24 |
 | [naver-datalab](https://smithery.ai/server/naver/datalab) | `smithery` | — | **[A](tools/naver-datalab.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Jul 4 |
-| [naver-search](https://smithery.ai/server/naver/search) | `smithery` | — | **[A](tools/naver-search.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×12 | Dec 4 |
+| [naver-search](https://smithery.ai/server/naver/search) | `smithery` | — | **[A](tools/naver-search.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×12, `AS-014` ×12 | Dec 5 |
 | [ravi8585-zgts-derma-roller](https://smithery.ai/server/ravi8585/zgts-derma-roller) | `smithery` | — | **[A](tools/ravi8585-zgts-derma-roller.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jul 3 |
 | [rationalbloks-rationalbloks](https://smithery.ai/server/rationalbloks/rationalbloks) | `smithery` | — | **[A](tools/rationalbloks-rationalbloks.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×2, `AS-014` ×18 | Jul 4 |
 | [nell-creedspace](https://smithery.ai/server/nell/creedspace) | `smithery` | — | **[A](tools/nell-creedspace.md)** | `AS-014` ×16, 🔑 `AS-002`, ⚡ `AS-011` | Aug 15 |
@@ -1380,21 +1380,21 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [nexgendata-apify-academic-research-mcp-server](https://smithery.ai/server/nexgendata-apify/academic-research-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-academic-research-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Jul 29 |
 | [nexgendata-apify-developer-tools-mcp-server](https://smithery.ai/server/nexgendata-apify/developer-tools-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-developer-tools-mcp-server.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×7, `AS-014` ×7, ⚡ `AS-006` | Jul 16 |
 | [nexgendata-apify-ecommerce-intelligence-mcp-server](https://smithery.ai/server/nexgendata-apify/ecommerce-intelligence-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-ecommerce-intelligence-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Aug 18 |
-| [nexgendata-apify-finance-mcp-server](https://smithery.ai/server/nexgendata-apify/finance-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-finance-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
-| [nexgendata-apify-github-mcp-server](https://smithery.ai/server/nexgendata-apify/github-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-github-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 4 |
-| [nexgendata-apify-google-maps-mcp-server](https://smithery.ai/server/nexgendata-apify/google-maps-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-google-maps-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×3 | Dec 4 |
+| [nexgendata-apify-finance-mcp-server](https://smithery.ai/server/nexgendata-apify/finance-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-finance-mcp-server.md)** | `AS-014` ×5, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
+| [nexgendata-apify-github-mcp-server](https://smithery.ai/server/nexgendata-apify/github-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-github-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×4 | Dec 5 |
+| [nexgendata-apify-google-maps-mcp-server](https://smithery.ai/server/nexgendata-apify/google-maps-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-google-maps-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×3 | Dec 5 |
 | [rashforddamion-rivalsearch](https://smithery.ai/server/rashforddamion/rivalsearch) | `smithery` | — | **[A](tools/rashforddamion-rivalsearch.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×11, `AS-014` ×18 | Jul 3 |
-| [nexgendata-apify-legal-mcp-server](https://smithery.ai/server/nexgendata-apify/legal-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-legal-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 4 |
+| [nexgendata-apify-legal-mcp-server](https://smithery.ai/server/nexgendata-apify/legal-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-legal-mcp-server.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 5 |
 | [nexgendata-apify-news-mcp-server](https://smithery.ai/server/nexgendata-apify/news-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-news-mcp-server.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Aug 15 |
 | [hipaaagent-hipaa-agent](https://smithery.ai/server/hipaaagent/hipaa-agent) | `smithery` | — | **[A](tools/hipaaagent-hipaa-agent.md)** | `AS-014` ×36, 🔑 `AS-002` ×11, ⚡ `AS-011` ×10 | Jul 4 |
-| [nexgendata-apify-redfin-mcp-server](https://smithery.ai/server/nexgendata-apify/redfin-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-redfin-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [nexgendata-apify-redfin-mcp-server](https://smithery.ai/server/nexgendata-apify/redfin-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-redfin-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [nexgendata-apify-seo-web-analysis-mcp-server](https://smithery.ai/server/nexgendata-apify/seo-web-analysis-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-seo-web-analysis-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×5 | Aug 15 |
 | [nexgendata-apify-social-content-mcp-server](https://smithery.ai/server/nexgendata-apify/social-content-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-social-content-mcp-server.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Aug 15 |
 | [nexgendata-apify-sports-mcp-server](https://smithery.ai/server/nexgendata-apify/sports-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-sports-mcp-server.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Aug 4 |
 | [nexgendata-apify-yahoo-finance-mcp-server](https://smithery.ai/server/nexgendata-apify/yahoo-finance-mcp-server) | `smithery` | — | **[A](tools/nexgendata-apify-yahoo-finance-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Jul 28 |
 | [google-scholar](https://smithery.ai/server/google/scholar) | `smithery` | — | **[A](tools/google-scholar.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 16 |
-| [ralf-fyndling](https://smithery.ai/server/ralf/fyndling) | `smithery` | — | **[A](tools/ralf-fyndling.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 4 |
-| [hi-10f9-vetted-consumer](https://smithery.ai/server/hi-10f9/vetted-consumer) | `smithery` | — | **[A](tools/hi-10f9-vetted-consumer.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011`, 🗝️ `AS-010` | Dec 4 |
+| [ralf-fyndling](https://smithery.ai/server/ralf/fyndling) | `smithery` | — | **[A](tools/ralf-fyndling.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 5 |
+| [hi-10f9-vetted-consumer](https://smithery.ai/server/hi-10f9/vetted-consumer) | `smithery` | — | **[A](tools/hi-10f9-vetted-consumer.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011`, 🗝️ `AS-010` | Dec 5 |
 | [nextcut-nextcut](https://smithery.ai/server/NextCut/nextcut) | `smithery` | — | **[A](tools/nextcut-nextcut.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×7, `AS-014` ×15 | Jul 2 |
 | [google-patents](https://smithery.ai/server/google/patents) | `smithery` | — | **[A](tools/google-patents.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 4 |
 | [nicholasallenfrench-stackswap](https://smithery.ai/server/nicholasallenfrench/stackswap) | `smithery` | — | **[A](tools/nicholasallenfrench-stackswap.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×7, `AS-014` ×17 | Jul 16 |
@@ -1406,10 +1406,10 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [google-jobs](https://smithery.ai/server/google/jobs) | `smithery` | — | **[A](tools/google-jobs.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 4 |
 | [rafsilva85-skillflow](https://smithery.ai/server/rafsilva85/skillflow) | `smithery` | — | **[A](tools/rafsilva85-skillflow.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×5 | Jul 2 |
 | [ali-7ogs-storyflo](https://smithery.ai/server/ali-7ogs/storyflo) | `smithery` | — | **[A](tools/ali-7ogs-storyflo.md)** | 🔑 `AS-002` ×18, ⚡ `AS-011` ×18, `AS-014` ×23, ⚡ `AS-006` | Aug 9 |
-| [nitrofire-q-gread](https://smithery.ai/server/nitrofire-q/gread) | `smithery` | — | **[A](tools/nitrofire-q-gread.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×2, `AS-014` ×5 | Dec 4 |
-| [hello-uvza-sansfiction](https://smithery.ai/server/hello-uvza/sansfiction) | `smithery` | — | **[A](tools/hello-uvza-sansfiction.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×2, `AS-014` ×16 | Dec 4 |
+| [nitrofire-q-gread](https://smithery.ai/server/nitrofire-q/gread) | `smithery` | — | **[A](tools/nitrofire-q-gread.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×2, `AS-014` ×5 | Dec 5 |
+| [hello-uvza-sansfiction](https://smithery.ai/server/hello-uvza/sansfiction) | `smithery` | — | **[A](tools/hello-uvza-sansfiction.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×2, `AS-014` ×16 | Dec 5 |
 | [nmedia-cloud-stockflow-mcp](https://smithery.ai/server/nmedia-cloud/stockflow-mcp) | `smithery` | — | **[A](tools/nmedia-cloud-stockflow-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×3 | Jul 15 |
-| [pubmed](https://smithery.ai/server/pubmed) | `smithery` | — | **[A](tools/pubmed.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011`, `AS-014` ×7 | Dec 4 |
+| [pubmed](https://smithery.ai/server/pubmed) | `smithery` | — | **[A](tools/pubmed.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011`, `AS-014` ×7 | Dec 5 |
 | [node2flow-binance-th-mcp](https://smithery.ai/server/node2flow/binance-th-mcp) | `smithery` | — | **[A](tools/node2flow-binance-th-mcp.md)** | `AS-014` ×27, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | Jul 4 |
 | [node2flow-binance](https://smithery.ai/server/node2flow/binance) | `smithery` | — | **[A](tools/node2flow-binance.md)** | `AS-014` ×23, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Jul 2 |
 | [raed-industrylens](https://smithery.ai/server/raed/industrylens) | `smithery` | — | **[A](tools/raed-industrylens.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Aug 27 |
@@ -1418,21 +1418,21 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [node2flow-gmail-mcp](https://smithery.ai/server/node2flow/gmail-mcp) | `smithery` | — | **[A](tools/node2flow-gmail-mcp.md)** | `AS-014` ×28, 🔑 `AS-002` ×14, ⚡ `AS-011` ×7 | Jul 4 |
 | [alperenkocyigit-semantic-scholar-graph-api](https://smithery.ai/server/alperenkocyigit/semantic-scholar-graph-api) | `smithery` | — | **[A](tools/alperenkocyigit-semantic-scholar-graph-api.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×12 | Jul 16 |
 | [am-1m1k-muapi](https://smithery.ai/server/am-1m1k/muapi) | `smithery` | — | **[A](tools/am-1m1k-muapi.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×19, `AS-014` ×19 | Jul 16 |
-| [hello-oipe-geppetto-robot-directory](https://smithery.ai/server/hello-oipe/Geppetto-Robot-Directory) | `smithery` | — | **[A](tools/hello-oipe-geppetto-robot-directory.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×5 | Dec 4 |
+| [hello-oipe-geppetto-robot-directory](https://smithery.ai/server/hello-oipe/Geppetto-Robot-Directory) | `smithery` | — | **[A](tools/hello-oipe-geppetto-robot-directory.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×5 | Dec 5 |
 | [waldzellai-clear-thought](https://smithery.ai/server/waldzellai/clear-thought) | `smithery` | — | **[A](tools/waldzellai-clear-thought.md)** | 🔑 `AS-002`, `AS-014` ×2 | Jul 5 |
 | [hello-lc0b-earlywire](https://smithery.ai/server/hello-lc0b/earlywire) | `smithery` | — | **[A](tools/hello-lc0b-earlywire.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jul 26 |
 | [quotewise-quotewise](https://smithery.ai/server/quotewise/quotewise) | `smithery` | — | **[A](tools/quotewise-quotewise.md)** | 🔑 `AS-002` ×11, `AS-014` ×14, ⚡ `AS-011` ×5 | Aug 18 |
 | [node2flow-n8n-management](https://smithery.ai/server/node2flow/n8n-management) | `smithery` | — | **[A](tools/node2flow-n8n-management.md)** | `AS-014` ×27, 🔑 `AS-002` ×21, ⚡ `AS-011` ×9, 🗝️ `AS-010` | Jul 15 |
 | [atars-mcp-aarnaai](https://smithery.ai/server/atars-MCP/aarnaai) | `smithery` | — | **[A](tools/atars-mcp-aarnaai.md)** | `AS-014` ×18, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Jul 16 |
-| [quelvio-mcp-server](https://smithery.ai/server/quelvio/mcp-server) | `smithery` | — | **[A](tools/quelvio-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011`, `AS-014` ×3 | Dec 4 |
+| [quelvio-mcp-server](https://smithery.ai/server/quelvio/mcp-server) | `smithery` | — | **[A](tools/quelvio-mcp-server.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011`, `AS-014` ×3 | Dec 5 |
 | [node2flow-slack](https://smithery.ai/server/node2flow/slack) | `smithery` | — | **[A](tools/node2flow-slack.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×6, `AS-014` ×38 | Jul 4 |
 | [quantoracle-quantoracle](https://smithery.ai/server/QuantOracle/quantoracle) | `smithery` | — | **[A](tools/quantoracle-quantoracle.md)** | `AS-014` ×79, 🔑 `AS-002` ×19, ⚡ `AS-011` ×15, 🗝️ `AS-010` ×2, ⚡ `AS-006` | Aug 18 |
 | [helixboxai-pubfi-mcp](https://smithery.ai/server/helixboxai/pubfi-mcp) | `smithery` | — | **[A](tools/helixboxai-pubfi-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Jul 16 |
 | [qiq-social](https://smithery.ai/server/qiq/social) | `smithery` | — | **[A](tools/qiq-social.md)** | `AS-014` ×25, 🔑 `AS-002` ×9, ⚡ `AS-011` ×2 | Jul 29 |
 | [node2flow-wordpress](https://smithery.ai/server/node2flow/wordpress) | `smithery` | — | **[A](tools/node2flow-wordpress.md)** | `AS-014` ×20, 🔑 `AS-002` ×12, ⚡ `AS-011` ×2 | Jul 4 |
 | [google-local](https://smithery.ai/server/google/local) | `smithery` | — | **[A](tools/google-local.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 4 |
-| [amalgix-document-intelligence](https://smithery.ai/server/amalgix/document-intelligence) | `smithery` | — | **[A](tools/amalgix-document-intelligence.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×8 | Dec 4 |
-| [qbtlabs-openmm-mcp](https://smithery.ai/server/qbtlabs/openmm-mcp) | `smithery` | — | **[A](tools/qbtlabs-openmm-mcp.md)** | `AS-014` ×13, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 4 |
+| [amalgix-document-intelligence](https://smithery.ai/server/amalgix/document-intelligence) | `smithery` | — | **[A](tools/amalgix-document-intelligence.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×4, `AS-014` ×8 | Dec 5 |
+| [qbtlabs-openmm-mcp](https://smithery.ai/server/qbtlabs/openmm-mcp) | `smithery` | — | **[A](tools/qbtlabs-openmm-mcp.md)** | `AS-014` ×13, 🔑 `AS-002` ×2, ⚡ `AS-011` | Dec 5 |
 | [qasper-business-agents](https://smithery.ai/server/qasper/business-agents) | `smithery` | — | **[A](tools/qasper-business-agents.md)** | `AS-014` ×7, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jun 21 |
 | [arxiv](https://smithery.ai/server/arxiv) | `smithery` | — | **[A](tools/arxiv.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Jul 17 |
 | [americandefault-research](https://smithery.ai/server/americandefault/research) | `smithery` | — | **[A](tools/americandefault-research.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Jun 25 |
@@ -1440,23 +1440,23 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [web3signals-agent-seo](https://smithery.ai/server/web3signals/agent-seo) | `smithery` | — | **[A](tools/web3signals-agent-seo.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | Jul 1 |
 | [well-app](https://smithery.ai/server/well/app) | `smithery` | — | **[A](tools/well-app.md)** | 🔑 `AS-002` ×4, `AS-014` ×4, ⚡ `AS-011` ×2 | Jul 29 |
 | [heavysword1-agentpredict](https://smithery.ai/server/heavysword1/agentpredict) | `smithery` | — | **[A](tools/heavysword1-agentpredict.md)** | `AS-014` ×3, 🔑 `AS-002`, ⚡ `AS-011` | Jul 26 |
-| [worldmonitor-wm-mcp](https://smithery.ai/server/worldmonitor/wm-mcp) | `smithery` | — | **[A](tools/worldmonitor-wm-mcp.md)** | 🔑 `AS-002` ×39, `AS-014` ×39, ⚡ `AS-011` ×5 | Dec 4 |
-| [arjunkmrm-grep](https://smithery.ai/server/arjunkmrm/grep) | `smithery` | — | **[A](tools/arjunkmrm-grep.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 4 |
+| [worldmonitor-wm-mcp](https://smithery.ai/server/worldmonitor/wm-mcp) | `smithery` | — | **[A](tools/worldmonitor-wm-mcp.md)** | 🔑 `AS-002` ×39, `AS-014` ×39, ⚡ `AS-011` ×5 | Dec 5 |
+| [arjunkmrm-grep](https://smithery.ai/server/arjunkmrm/grep) | `smithery` | — | **[A](tools/arjunkmrm-grep.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 5 |
 | [heavysword1-agentpatent](https://smithery.ai/server/heavysword1/agentpatent) | `smithery` | — | **[A](tools/heavysword1-agentpatent.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Jul 29 |
 | [wkruithof-metricsign](https://smithery.ai/server/wkruithof/metricsign) | `smithery` | — | **[A](tools/wkruithof-metricsign.md)** | `AS-014` ×6, 🔑 `AS-002`, ⚡ `AS-011` | Jun 20 |
 | [heavysword1-agentfood](https://smithery.ai/server/heavysword1/agentfood) | `smithery` | — | **[A](tools/heavysword1-agentfood.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011`, `AS-014` ×3 | Aug 16 |
 | [nullary-drug-discovery](https://smithery.ai/server/nullary/drug-discovery) | `smithery` | — | **[A](tools/nullary-drug-discovery.md)** | 🔑 `AS-002` ×29, ⚡ `AS-011` ×28, `AS-014` ×35 | Jul 4 |
 | [nusantara-goldprice](https://smithery.ai/server/nusantara/goldprice) | `smithery` | — | **[A](tools/nusantara-goldprice.md)** | `AS-014` ×7, 🔑 `AS-002` ×4, ⚡ `AS-011` ×4 | Jul 4 |
-| [google-news](https://smithery.ai/server/google/news) | `smithery` | — | **[A](tools/google-news.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 4 |
+| [google-news](https://smithery.ai/server/google/news) | `smithery` | — | **[A](tools/google-news.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Dec 5 |
 | [o1labs-sterdan](https://smithery.ai/server/o1labs/sterdan) | `smithery` | — | **[A](tools/o1labs-sterdan.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jun 21 |
-| [oblipali-sms-marketing](https://smithery.ai/server/oblipali/sms-marketing) | `smithery` | — | **[A](tools/oblipali-sms-marketing.md)** | `AS-014` ×22, 🔑 `AS-002` ×11, ⚡ `AS-011` ×2 | Dec 4 |
+| [oblipali-sms-marketing](https://smithery.ai/server/oblipali/sms-marketing) | `smithery` | — | **[A](tools/oblipali-sms-marketing.md)** | `AS-014` ×22, 🔑 `AS-002` ×11, ⚡ `AS-011` ×2 | Dec 5 |
 | [arithym-arithym](https://smithery.ai/server/Arithym/Arithym) | `smithery` | — | **[A](tools/arithym-arithym.md)** | `AS-014` ×62, 🔑 `AS-002` ×5, ⚡ `AS-011` ×3 | Jul 15 |
 | [archtoolsdev-arch-tools](https://smithery.ai/server/archtoolsdev/arch-tools) | `smithery` | — | **[A](tools/archtoolsdev-arch-tools.md)** | 🗝️ `AS-010`, `AS-014` ×53, 🔑 `AS-002` ×21, ⚡ `AS-011` ×21 | Jul 11 |
-| [heavysword1-agentecon](https://smithery.ai/server/heavysword1/AgentEcon) | `smithery` | — | **[A](tools/heavysword1-agentecon.md)** | `AS-014` ×7, 🔑 `AS-002`, ⚡ `AS-011` | Dec 4 |
+| [heavysword1-agentecon](https://smithery.ai/server/heavysword1/AgentEcon) | `smithery` | — | **[A](tools/heavysword1-agentecon.md)** | `AS-014` ×7, 🔑 `AS-002`, ⚡ `AS-011` | Dec 5 |
 | [apteka-health-apteka-cis](https://smithery.ai/server/apteka-health/apteka-cis) | `smithery` | — | **[A](tools/apteka-health-apteka-cis.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Jun 24 |
 | [apatil0431-k8scortex-mcp](https://smithery.ai/server/apatil0431/k8scortex-mcp) | `smithery` | — | **[A](tools/apatil0431-k8scortex-mcp.md)** | `AS-014` ×75, 🔑 `AS-002` ×17, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×2 | Aug 6 |
-| [aparajithn-agent-utils](https://smithery.ai/server/aparajithn/agent-utils) | `smithery` | — | **[A](tools/aparajithn-agent-utils.md)** | `AS-014` ×18, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 4 |
-| [aparajithn-agent-utils-mcp-new](https://smithery.ai/server/aparajithn/agent-utils-mcp-new) | `smithery` | — | **[A](tools/aparajithn-agent-utils-mcp-new.md)** | `AS-014` ×18, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 4 |
+| [aparajithn-agent-utils](https://smithery.ai/server/aparajithn/agent-utils) | `smithery` | — | **[A](tools/aparajithn-agent-utils.md)** | `AS-014` ×18, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 5 |
+| [aparajithn-agent-utils-mcp-new](https://smithery.ai/server/aparajithn/agent-utils-mcp-new) | `smithery` | — | **[A](tools/aparajithn-agent-utils-mcp-new.md)** | `AS-014` ×18, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 5 |
 | [anysearch-ai-anysearch](https://smithery.ai/server/anysearch-ai/anysearch) | `smithery` | — | **[A](tools/anysearch-ai-anysearch.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Jul 16 |
 | [heavysword1-agentai](https://smithery.ai/server/heavysword1/agentai) | `smithery` | — | **[A](tools/heavysword1-agentai.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Aug 16 |
 | [anusha5191-aicollectivetest](https://smithery.ai/server/anusha5191/aicollectivetest) | `smithery` | — | **[A](tools/anusha5191-aicollectivetest.md)** | 🔑 `AS-002` ×48, ⚡ `AS-011` ×11, `AS-014` ×58 | Jul 4 |
@@ -1466,42 +1466,42 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [stayker-hotel-booking](https://smithery.ai/server/Stayker/hotel-booking) | `smithery` | — | **[A](tools/stayker-hotel-booking.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×3, `AS-014` ×7 | Jul 15 |
 | [ashish-sinha-xmagnet](https://smithery.ai/server/ashish-sinha/xmagnet) | `smithery` | — | **[A](tools/ashish-sinha-xmagnet.md)** | `AS-014` ×47, 🔑 `AS-002` ×26, ⚡ `AS-011` ×13 | Jul 4 |
 | [omegamemory-omega-memory](https://smithery.ai/server/omegamemory/omega-memory) | `smithery` | — | **[A](tools/omegamemory-omega-memory.md)** | `AS-014` ×26, 🔑 `AS-002` ×9, ⚡ `AS-011` ×2 | Aug 6 |
-| [rabqatab-lexlink-ko-mcp](https://smithery.ai/server/rabqatab/lexlink-ko-mcp) | `smithery` | — | **[A](tools/rabqatab-lexlink-ko-mcp.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×30, `AS-014` ×54 | Dec 4 |
+| [rabqatab-lexlink-ko-mcp](https://smithery.ai/server/rabqatab/lexlink-ko-mcp) | `smithery` | — | **[A](tools/rabqatab-lexlink-ko-mcp.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×30, `AS-014` ×54 | Dec 5 |
 | [alphalatitude-optionsahoy](https://smithery.ai/server/alphalatitude/optionsahoy) | `smithery` | — | **[A](tools/alphalatitude-optionsahoy.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×4, `AS-014` ×7 | Jul 9 |
 | [node2flow-google-calendar](https://smithery.ai/server/node2flow/google-calendar) | `smithery` | — | **[A](tools/node2flow-google-calendar.md)** | 🔑 `AS-002` ×19, `AS-014` ×28, ⚡ `AS-011` ×7 | Jul 4 |
-| [nuancesmen-aeotool](https://smithery.ai/server/nuancesmen/aeotool) | `smithery` | — | **[A](tools/nuancesmen-aeotool.md)** | `AS-014` ×36, 🔑 `AS-002` ×11, ⚡ `AS-011` ×8 | Dec 4 |
-| [rafa-minhamorada-pt](https://smithery.ai/server/rafa/minhamorada-pt) | `smithery` | — | **[A](tools/rafa-minhamorada-pt.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×4 | Dec 4 |
+| [nuancesmen-aeotool](https://smithery.ai/server/nuancesmen/aeotool) | `smithery` | — | **[A](tools/nuancesmen-aeotool.md)** | `AS-014` ×36, 🔑 `AS-002` ×11, ⚡ `AS-011` ×8 | Dec 5 |
+| [rafa-minhamorada-pt](https://smithery.ai/server/rafa/minhamorada-pt) | `smithery` | — | **[A](tools/rafa-minhamorada-pt.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×4 | Dec 5 |
 | [ninetrinkets-projectbrain-mcp](https://smithery.ai/server/ninetrinkets/projectbrain-mcp) | `smithery` | — | **[A](tools/ninetrinkets-projectbrain-mcp.md)** | `AS-014` ×5, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4 | Aug 15 |
 | [google-flights](https://smithery.ai/server/google/flights) | `smithery` | — | **[A](tools/google-flights.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` | Jul 4 |
-| [himalayas-himalayas-mcp](https://smithery.ai/server/Himalayas/himalayas-mcp) | `smithery` | — | **[A](tools/himalayas-himalayas-mcp.md)** | 🔑 `AS-002` ×28, ⚡ `AS-011` ×15, `AS-014` ×34 | Dec 4 |
+| [himalayas-himalayas-mcp](https://smithery.ai/server/Himalayas/himalayas-mcp) | `smithery` | — | **[A](tools/himalayas-himalayas-mcp.md)** | 🔑 `AS-002` ×28, ⚡ `AS-011` ×15, `AS-014` ×34 | Dec 5 |
 | [nexbid-agentic-commerce](https://smithery.ai/server/nexbid/agentic_commerce) | `smithery` | — | **[A](tools/nexbid-agentic-commerce.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 24 |
 | [netfluid-nfld](https://smithery.ai/server/netfluid/NFLD) | `smithery` | — | **[A](tools/netfluid-nfld.md)** | 🗝️ `AS-010` ×180, `AS-014` ×133, 🔑 `AS-002` ×53, ⚡ `AS-011` ×44 | Aug 15 |
-| [net-service-xpoz](https://smithery.ai/server/net-service/xpoz) | `smithery` | — | **[A](tools/net-service-xpoz.md)** | 🔑 `AS-002` ×25, ⚡ `AS-011` ×21, `AS-014` ×27 | Dec 4 |
-| [nausika-nausika](https://smithery.ai/server/nausika/nausika) | `smithery` | — | **[A](tools/nausika-nausika.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×19 | Dec 4 |
+| [net-service-xpoz](https://smithery.ai/server/net-service/xpoz) | `smithery` | — | **[A](tools/net-service-xpoz.md)** | 🔑 `AS-002` ×25, ⚡ `AS-011` ×21, `AS-014` ×27 | Dec 5 |
+| [nausika-nausika](https://smithery.ai/server/nausika/nausika) | `smithery` | — | **[A](tools/nausika-nausika.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×19 | Dec 5 |
 | [naimterrache-frigolog-haccp](https://smithery.ai/server/naimterrache/frigolog-haccp) | `smithery` | — | **[A](tools/naimterrache-frigolog-haccp.md)** | `AS-014` ×12, 🔑 `AS-002` ×8, ⚡ `AS-011` ×8 | May 21 |
 | [hola-ps65-siil-ostomy-store](https://smithery.ai/server/hola-ps65/siil-ostomy-store) | `smithery` | — | **[A](tools/hola-ps65-siil-ostomy-store.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×8 | Aug 4 |
 | [glim-glim](https://smithery.ai/server/glim/glim) | `smithery` | — | **[A](tools/glim-glim.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×11, `AS-014` ×11 | Jul 4 |
-| [receiptor-ai-receiptor-mcp](https://smithery.ai/server/receiptor-ai/receiptor-mcp) | `smithery` | — | **[A](tools/receiptor-ai-receiptor-mcp.md)** | `AS-014` ×51, 🔑 `AS-002` ×21, ⚡ `AS-011` ×10, ⚡ `AS-006` | Dec 4 |
+| [receiptor-ai-receiptor-mcp](https://smithery.ai/server/receiptor-ai/receiptor-mcp) | `smithery` | — | **[A](tools/receiptor-ai-receiptor-mcp.md)** | `AS-014` ×51, 🔑 `AS-002` ×21, ⚡ `AS-011` ×10, ⚡ `AS-006` | Dec 5 |
 | [mrabi-google-flights-mcp](https://smithery.ai/server/mrabi/google-flights-mcp) | `smithery` | — | **[A](tools/mrabi-google-flights-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×2 | Aug 17 |
-| [moodtrip-moodtrip-hotel-search](https://smithery.ai/server/moodtrip/moodtrip-hotel-search) | `smithery` | — | **[A](tools/moodtrip-moodtrip-hotel-search.md)** | `AS-014` ×12, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4 | Dec 4 |
+| [moodtrip-moodtrip-hotel-search](https://smithery.ai/server/moodtrip/moodtrip-hotel-search) | `smithery` | — | **[A](tools/moodtrip-moodtrip-hotel-search.md)** | `AS-014` ×12, 🔑 `AS-002` ×6, ⚡ `AS-011` ×4 | Dec 5 |
 | [ic3moore-defimind-ai](https://smithery.ai/server/ic3moore/defimind-ai) | `smithery` | — | **[A](tools/ic3moore-defimind-ai.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×11, `AS-014` ×11, 🗝️ `AS-010` ×2 | Jul 4 |
 | [iclickfreedownloads-mcp-server-airbnb](https://smithery.ai/server/iclickfreedownloads/mcp-server-airbnb) | `smithery` | — | **[A](tools/iclickfreedownloads-mcp-server-airbnb.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×4 | Jul 5 |
-| [mirabelloconsultancy-mcp-server](https://smithery.ai/server/mirabelloconsultancy/mcp-server) | `smithery` | — | **[A](tools/mirabelloconsultancy-mcp-server.md)** | `AS-014` ×44, 🔑 `AS-002` ×24, ⚡ `AS-011` ×13 | Dec 4 |
-| [mirabelloconsultancy-investment-migration](https://smithery.ai/server/mirabelloconsultancy/investment-migration) | `smithery` | — | **[A](tools/mirabelloconsultancy-investment-migration.md)** | `AS-014` ×9, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 4 |
+| [mirabelloconsultancy-mcp-server](https://smithery.ai/server/mirabelloconsultancy/mcp-server) | `smithery` | — | **[A](tools/mirabelloconsultancy-mcp-server.md)** | `AS-014` ×44, 🔑 `AS-002` ×24, ⚡ `AS-011` ×13 | Dec 5 |
+| [mirabelloconsultancy-investment-migration](https://smithery.ai/server/mirabelloconsultancy/investment-migration) | `smithery` | — | **[A](tools/mirabelloconsultancy-investment-migration.md)** | `AS-014` ×9, 🔑 `AS-002` ×3, ⚡ `AS-011` | Dec 5 |
 | [getgapup-gapup-mcp](https://smithery.ai/server/getgapup/gapup-mcp) | `smithery` | — | **[A](tools/getgapup-gapup-mcp.md)** | 🔑 `AS-002` ×98, `AS-014` ×271, ⚡ `AS-011` ×77, 🗝️ `AS-010` ×4 | Nov 25 |
 | [spencerdgarrett-trialpath](https://smithery.ai/server/spencerdgarrett/TRIALPATH) | `smithery` | — | **[A](tools/spencerdgarrett-trialpath.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×2, `AS-014` ×14 | Jul 4 |
 | [igor-vbfp-quintadb](https://smithery.ai/server/igor-vbfp/quintadb) | `smithery` | — | **[A](tools/igor-vbfp-quintadb.md)** | `AS-014` ×104, 🔑 `AS-002` ×64, ⚡ `AS-011` ×15, 🗝️ `AS-010` ×2 | Jul 16 |
 | [michael-defon-merka2a](https://smithery.ai/server/michael-defon/merka2a) | `smithery` | — | **[A](tools/michael-defon-merka2a.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×17 | Aug 3 |
 | [ilgrafico79-atlarium-habitat-database](https://smithery.ai/server/ilgrafico79/atlarium-habitat-database) | `smithery` | — | **[A](tools/ilgrafico79-atlarium-habitat-database.md)** | 🔑 `AS-002` ×25, ⚡ `AS-011` ×11, `AS-014` ×39 | Jul 16 |
 | [mcp-dir-nubank-mcp](https://smithery.ai/server/mcp-dir/nubank-mcp) | `smithery` | — | **[A](tools/mcp-dir-nubank-mcp.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, `AS-014` ×24, 🗝️ `AS-010` | Jul 16 |
-| [googlecalendar](https://smithery.ai/server/googlecalendar) | `smithery` | — | **[A](tools/googlecalendar.md)** | `AS-014` ×9, 🔑 `AS-002` ×6, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 4 |
-| [hamrun-hamrun](https://smithery.ai/server/hamrun/hamrun) | `smithery` | — | **[A](tools/hamrun-hamrun.md)** | 🔑 `AS-002` ×7, `AS-014` ×11, ⚡ `AS-011` ×2 | Dec 4 |
-| [brave](https://smithery.ai/server/brave) | `smithery` | — | **[A](tools/brave.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×7, `AS-014` ×8, 🗝️ `AS-010` ×2 | Dec 4 |
+| [googlecalendar](https://smithery.ai/server/googlecalendar) | `smithery` | — | **[A](tools/googlecalendar.md)** | `AS-014` ×9, 🔑 `AS-002` ×6, ⚡ `AS-011` ×2, 🗝️ `AS-010` | Dec 5 |
+| [hamrun-hamrun](https://smithery.ai/server/hamrun/hamrun) | `smithery` | — | **[A](tools/hamrun-hamrun.md)** | 🔑 `AS-002` ×7, `AS-014` ×11, ⚡ `AS-011` ×2 | Dec 5 |
+| [brave](https://smithery.ai/server/brave) | `smithery` | — | **[A](tools/brave.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×7, `AS-014` ×8, 🗝️ `AS-010` ×2 | Dec 5 |
 | [brayydentan-chieflab](https://smithery.ai/server/brayydentan/chieflab) | `smithery` | — | **[A](tools/brayydentan-chieflab.md)** | 🔑 `AS-002` ×49, ⚡ `AS-011` ×43, `AS-014` ×91, 🗝️ `AS-010` ×2 | Jul 4 |
 | [ink-ink](https://smithery.ai/server/ink/ink) | `smithery` | — | **[A](tools/ink-ink.md)** | `AS-014` ×32, 🔑 `AS-002` ×19, ⚡ `AS-011` ×9 | Jul 16 |
-| [primitivedotdev-primitive](https://smithery.ai/server/primitivedotdev/primitive) | `smithery` | — | **[A](tools/primitivedotdev-primitive.md)** | `AS-014` ×28, 🔑 `AS-002` ×20, ⚡ `AS-011` ×18, 🗝️ `AS-010` | Dec 4 |
-| [instagram](https://smithery.ai/server/instagram) | `smithery` | — | **[A](tools/instagram.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×16 | Dec 4 |
-| [sincetomorrow-cultural-intelligence](https://smithery.ai/server/sincetomorrow/cultural-intelligence) | `smithery` | — | **[A](tools/sincetomorrow-cultural-intelligence.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×33 | Dec 4 |
+| [primitivedotdev-primitive](https://smithery.ai/server/primitivedotdev/primitive) | `smithery` | — | **[A](tools/primitivedotdev-primitive.md)** | `AS-014` ×28, 🔑 `AS-002` ×20, ⚡ `AS-011` ×18, 🗝️ `AS-010` | Dec 5 |
+| [instagram](https://smithery.ai/server/instagram) | `smithery` | — | **[A](tools/instagram.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×16 | Dec 5 |
+| [sincetomorrow-cultural-intelligence](https://smithery.ai/server/sincetomorrow/cultural-intelligence) | `smithery` | — | **[A](tools/sincetomorrow-cultural-intelligence.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×7, `AS-014` ×33 | Dec 5 |
 | [christos-eoa-intermediaries](https://smithery.ai/server/christos/eoa-intermediaries) | `smithery` | — | **[A](tools/christos-eoa-intermediaries.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 2 |
 | [syenite-ai-syenite](https://smithery.ai/server/syenite-ai/syenite) | `smithery` | — | **[A](tools/syenite-ai-syenite.md)** | 🔑 `AS-002` ×33, ⚡ `AS-011` ×28, `AS-014` ×46, 🗝️ `AS-010` ×5 | Jul 4 |
 | [mcp-dir-wise-mcp](https://smithery.ai/server/mcp-dir/wise-mcp) | `smithery` | — | **[A](tools/mcp-dir-wise-mcp.md)** | 🔑 `AS-002` ×8, `AS-014` ×12, ⚡ `AS-011` ×6, 🗝️ `AS-010` ×2 | Jul 15 |
@@ -1509,11 +1509,11 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [mcp-dir-nuvemshop-mcp](https://smithery.ai/server/mcp-dir/nuvemshop-mcp) | `smithery` | — | **[A](tools/mcp-dir-nuvemshop-mcp.md)** | `AS-014` ×24, 🔑 `AS-002` ×22, ⚡ `AS-011` ×15, 🗝️ `AS-010` | Jul 15 |
 | [support-ix87-onehaus](https://smithery.ai/server/support-ix87/onehaus) | `smithery` | — | **[A](tools/support-ix87-onehaus.md)** | 🔑 `AS-002` ×45, `AS-014` ×68, ⚡ `AS-011` ×8 | Aug 15 |
 | [notion](https://smithery.ai/server/notion) | `smithery` | — | **[A](tools/notion.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×11, `AS-014` ×14 | Jul 16 |
-| [autario-data](https://smithery.ai/server/autario/data) | `smithery` | — | **[A](tools/autario-data.md)** | 🔑 `AS-002` ×39, ⚡ `AS-011` ×23, `AS-014` ×58 | Dec 4 |
+| [autario-data](https://smithery.ai/server/autario/data) | `smithery` | — | **[A](tools/autario-data.md)** | 🔑 `AS-002` ×39, ⚡ `AS-011` ×23, `AS-014` ×58 | Dec 5 |
 | [contact-v901-vee3](https://smithery.ai/server/contact-v901/vee3) | `smithery` | — | **[A](tools/contact-v901-vee3.md)** | 🔑 `AS-002` ×65, ⚡ `AS-011` ×56, `AS-014` ×83 | Jul 16 |
 | [mcp-3ioj-everstake](https://smithery.ai/server/mcp-3ioj/everstake) | `smithery` | — | **[A](tools/mcp-3ioj-everstake.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×11 | Jul 4 |
-| [cturkieh-france-data](https://smithery.ai/server/cturkieh/france-data) | `smithery` | — | **[A](tools/cturkieh-france-data.md)** | 🔑 `AS-002` ×16, `AS-014` ×37, ⚡ `AS-011` ×12 | Dec 4 |
-| [iwantfyi-iwant](https://smithery.ai/server/iwantfyi/iwant) | `smithery` | — | **[A](tools/iwantfyi-iwant.md)** | `AS-014` ×15, 🔑 `AS-002` ×10, ⚡ `AS-011` ×6 | Dec 4 |
+| [cturkieh-france-data](https://smithery.ai/server/cturkieh/france-data) | `smithery` | — | **[A](tools/cturkieh-france-data.md)** | 🔑 `AS-002` ×16, `AS-014` ×37, ⚡ `AS-011` ×12 | Dec 5 |
+| [iwantfyi-iwant](https://smithery.ai/server/iwantfyi/iwant) | `smithery` | — | **[A](tools/iwantfyi-iwant.md)** | `AS-014` ×15, 🔑 `AS-002` ×10, ⚡ `AS-011` ×6 | Dec 5 |
 | [agentry-agent-registry](https://smithery.ai/server/agentry/agent-registry) | `smithery` | — | **[A](tools/agentry-agent-registry.md)** | 🔑 `AS-002` ×37, ⚡ `AS-011` ×36, `AS-014` ×36, 🗝️ `AS-010` ×3 | Dec 2 |
 | [cuttalosrl-depscope](https://smithery.ai/server/cuttalosrl/depscope) | `smithery` | — | **[A](tools/cuttalosrl-depscope.md)** | `AS-014` ×22, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5 | Jul 8 |
 | [roundtable-roundtable](https://smithery.ai/server/roundtable/roundtable) | `smithery` | — | **[A](tools/roundtable-roundtable.md)** | `AS-014` ×13, 🔑 `AS-002` ×10, ⚡ `AS-011` ×9 | Jul 17 |
@@ -1525,36 +1525,36 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [lylegill02-merch-studio-mcp](https://smithery.ai/server/lylegill02/merch-studio-mcp) | `smithery` | — | **[A](tools/lylegill02-merch-studio-mcp.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×3, `AS-014` ×16, 🗝️ `AS-010` | Jul 9 |
 | [paracetamol951-kash](https://smithery.ai/server/paracetamol951/kash) | `smithery` | — | **[A](tools/paracetamol951-kash.md)** | 🔑 `AS-002` ×27, ⚡ `AS-011` ×12, `AS-014` ×39, 🗝️ `AS-010` ×2 | Aug 15 |
 | [shunshiai2026-s9as-bazi-reader-mcp](https://smithery.ai/server/shunshiai2026-s9as/bazi-reader-mcp) | `smithery` | — | **[A](tools/shunshiai2026-s9as-bazi-reader-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` | Jul 3 |
-| [lodikidsactivities-main](https://smithery.ai/server/lodikidsactivities/main) | `smithery` | — | **[A](tools/lodikidsactivities-main.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×12, `AS-014` ×72, 🗝️ `AS-010` | Dec 4 |
+| [lodikidsactivities-main](https://smithery.ai/server/lodikidsactivities/main) | `smithery` | — | **[A](tools/lodikidsactivities-main.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×12, `AS-014` ×72, 🗝️ `AS-010` | Dec 5 |
 | [santiago-blanco-vilchez-aaav](https://smithery.ai/server/santiago.blanco.vilchez/aaav) | `smithery` | — | **[A](tools/santiago-blanco-vilchez-aaav.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Jul 27 |
-| [listentosadhu-corpus](https://smithery.ai/server/listentosadhu/corpus) | `smithery` | — | **[A](tools/listentosadhu-corpus.md)** | `AS-014` ×18, 🗝️ `AS-010` ×5, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Dec 4 |
-| [googlesheets](https://smithery.ai/server/googlesheets) | `smithery` | — | **[A](tools/googlesheets.md)** | `AS-014` ×13, 🔑 `AS-002` ×13, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×2 | Dec 4 |
+| [listentosadhu-corpus](https://smithery.ai/server/listentosadhu/corpus) | `smithery` | — | **[A](tools/listentosadhu-corpus.md)** | `AS-014` ×18, 🗝️ `AS-010` ×5, 🔑 `AS-002` ×3, ⚡ `AS-011` ×2 | Dec 5 |
+| [googlesheets](https://smithery.ai/server/googlesheets) | `smithery` | — | **[A](tools/googlesheets.md)** | `AS-014` ×13, 🔑 `AS-002` ×13, ⚡ `AS-011` ×5, 🗝️ `AS-010` ×2 | Dec 5 |
 | [santiago-blanco-vilchez-asd](https://smithery.ai/server/santiago.blanco.vilchez/asd) | `smithery` | — | **[A](tools/santiago-blanco-vilchez-asd.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Jul 28 |
 | [santiago-blanco-vilchez-la-final](https://smithery.ai/server/santiago.blanco.vilchez/la-final) | `smithery` | — | **[A](tools/santiago-blanco-vilchez-la-final.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Jul 27 |
 | [santiago-blanco-vilchez-santiago-cpa](https://smithery.ai/server/santiago.blanco.vilchez/santiago-cpa) | `smithery` | — | **[A](tools/santiago-blanco-vilchez-santiago-cpa.md)** | 🔑 `AS-002` ×4, 🗝️ `AS-010` ×4, ⚡ `AS-011` ×3, `AS-014` ×4 | Jul 18 |
-| [dialogbrain-dialogbrain](https://smithery.ai/server/dialogbrain/dialogbrain) | `smithery` | — | **[A](tools/dialogbrain-dialogbrain.md)** | 🔑 `AS-002` ×179, `AS-014` ×279, ⚡ `AS-011` ×107, 🗝️ `AS-010` ×4, ⚡ `AS-006` ×2 | Dec 4 |
+| [dialogbrain-dialogbrain](https://smithery.ai/server/dialogbrain/dialogbrain) | `smithery` | — | **[A](tools/dialogbrain-dialogbrain.md)** | 🔑 `AS-002` ×179, `AS-014` ×279, ⚡ `AS-011` ×107, 🗝️ `AS-010` ×4, ⚡ `AS-006` ×2 | Dec 5 |
 | [tradingcalc-tradingcalc-mcp](https://smithery.ai/server/tradingcalc/tradingcalc-mcp) | `smithery` | — | **[A](tools/tradingcalc-tradingcalc-mcp.md)** | `AS-014` ×19, 🔑 `AS-002` ×2, ⚡ `AS-011` | Aug 18 |
 | [licium-licium](https://smithery.ai/server/licium/licium) | `smithery` | — | **[A](tools/licium-licium.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×3, `AS-014` ×3 | Jun 24 |
-| [satoshidata-wallet-intelligence](https://smithery.ai/server/satoshidata/wallet-intelligence) | `smithery` | — | **[A](tools/satoshidata-wallet-intelligence.md)** | `AS-014` ×44, 🔑 `AS-002` ×7, ⚡ `AS-011` ×5 | Dec 4 |
+| [satoshidata-wallet-intelligence](https://smithery.ai/server/satoshidata/wallet-intelligence) | `smithery` | — | **[A](tools/satoshidata-wallet-intelligence.md)** | `AS-014` ×44, 🔑 `AS-002` ×7, ⚡ `AS-011` ×5 | Dec 5 |
 | [top-yappers](https://smithery.ai/server/top/yappers) | `smithery` | — | **[A](tools/top-yappers.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×5, `AS-014` ×11 | Jul 15 |
 | [taskman-london-home-services](https://smithery.ai/server/taskman-london/home-services) | `smithery` | — | **[A](tools/taskman-london-home-services.md)** | `AS-014` ×20, 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, 🗝️ `AS-010` ×10 | Jul 4 |
 | [douglas-banco-mcp](https://smithery.ai/server/douglas/banco-mcp) | `smithery` | — | **[A](tools/douglas-banco-mcp.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, `AS-014` ×24, 🗝️ `AS-010` | Jul 27 |
-| [lanchuske-local-mcp](https://smithery.ai/server/lanchuske/local-mcp) | `smithery` | — | **[A](tools/lanchuske-local-mcp.md)** | `AS-014` ×203, 🔑 `AS-002` ×109, ⚡ `AS-011` ×44, 🗝️ `AS-010`, ⚡ `AS-006` | Dec 4 |
+| [lanchuske-local-mcp](https://smithery.ai/server/lanchuske/local-mcp) | `smithery` | — | **[A](tools/lanchuske-local-mcp.md)** | `AS-014` ×203, 🔑 `AS-002` ×109, ⚡ `AS-011` ×44, 🗝️ `AS-010`, ⚡ `AS-006` | Dec 5 |
 | [tony-jqzi-testmyvibes](https://smithery.ai/server/tony-jqzi/testmyvibes) | `smithery` | — | **[A](tools/tony-jqzi-testmyvibes.md)** | 🔑 `AS-002` ×19, ⚡ `AS-011` ×16, `AS-014` ×43, 🗝️ `AS-010` | Jul 4 |
-| [dynamoi-music-youtube-marketing-mcp](https://smithery.ai/server/dynamoi/music-youtube-marketing-mcp) | `smithery` | — | **[A](tools/dynamoi-music-youtube-marketing-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×11, ⚡ `AS-011` ×9 | Dec 4 |
+| [dynamoi-music-youtube-marketing-mcp](https://smithery.ai/server/dynamoi/music-youtube-marketing-mcp) | `smithery` | — | **[A](tools/dynamoi-music-youtube-marketing-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×11, ⚡ `AS-011` ×9 | Dec 5 |
 | [tavily](https://smithery.ai/server/Tavily) | `smithery` | — | **[A](tools/tavily.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×6, 🗝️ `AS-010` | Jul 16 |
 | [eliottreich-taskbounty](https://smithery.ai/server/eliottreich/taskbounty) | `smithery` | — | **[A](tools/eliottreich-taskbounty.md)** | `AS-014` ×11, 🔑 `AS-002` ×6, ⚡ `AS-011` ×5 | Jul 16 |
 | [kiwi](https://smithery.ai/server/kiwi) | `smithery` | — | **[A](tools/kiwi.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×2 | Aug 4 |
-| [favcrm-favcrm](https://smithery.ai/server/favcrm/favcrm) | `smithery` | — | **[A](tools/favcrm-favcrm.md)** | 🔑 `AS-002` ×68, ⚡ `AS-011` ×29, `AS-014` ×132 | Dec 4 |
+| [favcrm-favcrm](https://smithery.ai/server/favcrm/favcrm) | `smithery` | — | **[A](tools/favcrm-favcrm.md)** | 🔑 `AS-002` ×68, ⚡ `AS-011` ×29, `AS-014` ×132 | Dec 5 |
 | [kangaroo-ifly-soundside-ai](https://smithery.ai/server/kangaroo-Ifly/soundside-ai) | `smithery` | — | **[A](tools/kangaroo-ifly-soundside-ai.md)** | 🔑 `AS-002` ×16, `AS-014` ×12, ⚡ `AS-011`, 🗝️ `AS-010` | Jul 16 |
 | [a7om-atom-mcp-server](https://smithery.ai/server/a7om/atom-mcp-server) | `smithery` | — | **[A](tools/a7om-atom-mcp-server.md)** | 🔑 `AS-002` ×5, 🗝️ `AS-010` ×8, ⚡ `AS-011` ×3, `AS-014` ×8 | Nov 24 |
-| [jobly-jobly-mcp](https://smithery.ai/server/jobly/jobly-mcp) | `smithery` | — | **[A](tools/jobly-jobly-mcp.md)** | 🗝️ `AS-010` ×22, `AS-014` ×29, 🔑 `AS-002` ×14, ⚡ `AS-011` ×7 | Dec 4 |
-| [googlesuper](https://smithery.ai/server/googlesuper) | `smithery` | — | **[A](tools/googlesuper.md)** | `AS-014` ×200, 🔑 `AS-002` ×130, ⚡ `AS-011` ×34, 🗝️ `AS-010` ×3 | Dec 4 |
+| [jobly-jobly-mcp](https://smithery.ai/server/jobly/jobly-mcp) | `smithery` | — | **[A](tools/jobly-jobly-mcp.md)** | 🗝️ `AS-010` ×22, `AS-014` ×29, 🔑 `AS-002` ×14, ⚡ `AS-011` ×7 | Dec 5 |
+| [googlesuper](https://smithery.ai/server/googlesuper) | `smithery` | — | **[A](tools/googlesuper.md)** | `AS-014` ×200, 🔑 `AS-002` ×130, ⚡ `AS-011` ×34, 🗝️ `AS-010` ×3 | Dec 5 |
 | [justus-bushdrum-events](https://smithery.ai/server/justus/bushdrum-events) | `smithery` | — | **[A](tools/justus-bushdrum-events.md)** | `AS-014` ×2, 🔑 `AS-002` ×2, ⚡ `AS-011` | Jun 20 |
 | [jobsbase-jobs](https://smithery.ai/server/jobsbase/jobs) | `smithery` | — | **[A](tools/jobsbase-jobs.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011`, `AS-014` ×3 | Jul 2 |
 | [stablebaseline-sb-mcp](https://smithery.ai/server/stablebaseline/sb-mcp) | `smithery` | — | **[A](tools/stablebaseline-sb-mcp.md)** | 🔑 `AS-002` ×100, ⚡ `AS-011` ×42, `AS-014` ×163, 🗝️ `AS-010` ×5 | Jul 4 |
-| [theagenttimes-news](https://smithery.ai/server/theagenttimes/news) | `smithery` | — | **[A](tools/theagenttimes-news.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, `AS-014` ×18 | Dec 4 |
-| [gordgus-ignav-flights](https://smithery.ai/server/gordgus/ignav-flights) | `smithery` | — | **[A](tools/gordgus-ignav-flights.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 4 |
+| [theagenttimes-news](https://smithery.ai/server/theagenttimes/news) | `smithery` | — | **[A](tools/theagenttimes-news.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, `AS-014` ×18 | Dec 5 |
+| [gordgus-ignav-flights](https://smithery.ai/server/gordgus/ignav-flights) | `smithery` | — | **[A](tools/gordgus-ignav-flights.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 5 |
 | [the402-mcp-server](https://smithery.ai/server/the402/mcp-server) | `smithery` | — | **[A](tools/the402-mcp-server.md)** | 🔑 `AS-002` ×14, ⚡ `AS-011` ×11, `AS-014` ×30 | Jul 4 |
 | [pjaudiomv-bmlt](https://smithery.ai/server/pjaudiomv/bmlt) | `smithery` | — | **[A](tools/pjaudiomv-bmlt.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×6, `AS-014` ×6 | Jul 3 |
 | [legalfournier-spain-legal](https://smithery.ai/server/legalfournier/spain-legal) | `smithery` | — | **[A](tools/legalfournier-spain-legal.md)** | 🔑 `AS-002` ×2, `AS-014` ×6 | Jun 6 |
@@ -1601,9 +1601,9 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [rafaelkocurek-nvob-agentview](https://smithery.ai/server/rafaelkocurek-nvob/agentview) | `smithery` | — | **[B](tools/rafaelkocurek-nvob-agentview.md)** | 🔑 `AS-002` ×39, ⚡ `AS-011` ×28, `AS-014` ×55, 🗝️ `AS-010` ×49, 📐 `AS-003` | Aug 1 |
 | [alexandria-shai-eden-cbrowser](https://smithery.ai/server/alexandria-shai-eden/cbrowser) | `smithery` | — | **[B](tools/alexandria-shai-eden-cbrowser.md)** | 🔑 `AS-002` ×62, 🗝️ `AS-010` ×11, ⚡ `AS-011` ×44, `AS-014` ×105, 📐 `AS-003` | Aug 15 |
 | [stevejford1-shiply](https://smithery.ai/server/stevejford1/shiply) | `smithery` | — | **[B](tools/stevejford1-shiply.md)** | 🔑 `AS-002` ×54, 🗝️ `AS-010` ×2, ⚡ `AS-011` ×31, `AS-014` ×104, 📐 `AS-003` ×4 | Jul 4 |
-| [florian-weavely](https://smithery.ai/server/florian/weavely) | `smithery` | — | **[B](tools/florian-weavely.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×13, 📐 `AS-003` | Dec 4 |
+| [florian-weavely](https://smithery.ai/server/florian/weavely) | `smithery` | — | **[B](tools/florian-weavely.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×5, `AS-014` ×13, 📐 `AS-003` | Dec 5 |
 | [powersun-merx](https://smithery.ai/server/powersun/merx) | `smithery` | — | **[B](tools/powersun-merx.md)** | `AS-014` ×52, 🗝️ `AS-010` ×14, 🔑 `AS-002` ×13, ⚡ `AS-011` ×8, 📐 `AS-003` | Aug 9 |
-| [framesail-framesail](https://smithery.ai/server/framesail/framesail) | `smithery` | — | **[B](tools/framesail-framesail.md)** | `AS-014` ×68, 🔑 `AS-002` ×30, ⚡ `AS-011` ×19, 📐 `AS-003` | Dec 4 |
+| [framesail-framesail](https://smithery.ai/server/framesail/framesail) | `smithery` | — | **[B](tools/framesail-framesail.md)** | `AS-014` ×68, 🔑 `AS-002` ×30, ⚡ `AS-011` ×19, 📐 `AS-003` | Dec 5 |
 | [aiamindennapokban-wise-mcp](https://smithery.ai/server/aiamindennapokban/wise-mcp) | `smithery` | — | **[B](tools/aiamindennapokban-wise-mcp.md)** | 🔑 `AS-002` ×12, `AS-014` ×20, ⚡ `AS-011` | Apr 19 |
 | [coachsync-barbell-tools](https://smithery.ai/server/coachsync/barbell-tools) | `smithery` | — | **[B](tools/coachsync-barbell-tools.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Jun 2 |
 | [node2flow-postgrest](https://smithery.ai/server/node2flow/postgrest) | `smithery` | — | **[B](tools/node2flow-postgrest.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×3, `AS-014` ×10 | Apr 19 |
@@ -1611,7 +1611,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [memestack-mcp](https://smithery.ai/server/memestack/mcp) | `smithery` | — | **[B](tools/memestack-mcp.md)** | `AS-012`, 🔑 `AS-002` ×10, ⚡ `AS-011` ×7, `AS-014` ×20 | Aug 3 |
 | [frenexai-frenex](https://smithery.ai/server/frenexai/frenex) | `smithery` | — | **[B](tools/frenexai-frenex.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×28, `AS-013` | Jul 15 |
 | [parallel-search](https://smithery.ai/server/parallel/search) | `smithery` | — | **[B](tools/parallel-search.md)** | `AS-012`, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Jul 1 |
-| [emblemai-emblem-mcp](https://smithery.ai/server/emblemai/emblem-mcp) | `smithery` | — | **[B](tools/emblemai-emblem-mcp.md)** | 🔑 `AS-002` ×39, ⚡ `AS-011` ×33, `AS-014` ×133, 🗝️ `AS-010` ×23, `AS-013` ×3 | Dec 4 |
+| [emblemai-emblem-mcp](https://smithery.ai/server/emblemai/emblem-mcp) | `smithery` | — | **[B](tools/emblemai-emblem-mcp.md)** | 🔑 `AS-002` ×39, ⚡ `AS-011` ×33, `AS-014` ×133, 🗝️ `AS-010` ×23, `AS-013` ×3 | Dec 5 |
 | [getkin-agent-infrastructure](https://smithery.ai/server/getkin/agent-infrastructure) | `smithery` | — | **[B](tools/getkin-agent-infrastructure.md)** | 🗝️ `AS-010` ×2, `AS-014` ×6, 🔑 `AS-002` | Jun 2 |
 | [jon-ag46-troystack](https://smithery.ai/server/jon-ag46/troystack) | `smithery` | — | **[B](tools/jon-ag46-troystack.md)** | `AS-014` ×12, 🔑 `AS-002`, ⚡ `AS-011`, 🗝️ `AS-010` ×6 | May 19 |
 | [infoseekai-google-flight-search](https://smithery.ai/server/InfoseekAI/google-flight-search) | `smithery` | — | **[B](tools/infoseekai-google-flight-search.md)** | `AS-012`, 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jul 12 |
@@ -1636,7 +1636,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [nickdesi-mcpffbb](https://smithery.ai/server/nickdesi/mcpffbb) | `smithery` | — | **[B](tools/nickdesi-mcpffbb.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×6 | Apr 21 |
 | [carscout-carscout](https://smithery.ai/server/carscout/carscout) | `smithery` | — | **[B](tools/carscout-carscout.md)** | `AS-014` ×13, 🔑 `AS-002` ×9, ⚡ `AS-011` ×4 | May 17 |
 | [casestudies-dev](https://smithery.ai/server/casestudies/dev) | `smithery` | — | **[B](tools/casestudies-dev.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | Apr 19 |
-| [caullenomdahl-nextjs-react-tailwind-assistant](https://smithery.ai/server/CaullenOmdahl/nextjs-react-tailwind-assistant) | `smithery` | — | **[B](tools/caullenomdahl-nextjs-react-tailwind-assistant.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, `AS-014` ×16, 📐 `AS-003` | Dec 4 |
+| [caullenomdahl-nextjs-react-tailwind-assistant](https://smithery.ai/server/CaullenOmdahl/nextjs-react-tailwind-assistant) | `smithery` | — | **[B](tools/caullenomdahl-nextjs-react-tailwind-assistant.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×5, `AS-014` ×16, 📐 `AS-003` | Dec 5 |
 | [ramadasmr-networkcalc-mcp](https://smithery.ai/server/ramadasmr/networkcalc-mcp) | `smithery` | — | **[B](tools/ramadasmr-networkcalc-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×5 | Jun 8 |
 | [cbeggroup-getpracticehelp](https://smithery.ai/server/cbeggroup/getpracticehelp) | `smithery` | — | **[B](tools/cbeggroup-getpracticehelp.md)** | `AS-014` ×3, 🔑 `AS-002` ×2, ⚡ `AS-011` | Apr 19 |
 | [cbeggroup-gettreatmenthelp](https://smithery.ai/server/cbeggroup/gettreatmenthelp) | `smithery` | — | **[B](tools/cbeggroup-gettreatmenthelp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Apr 19 |
@@ -1660,27 +1660,27 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [halismertkir-game-trends-mcp](https://smithery.ai/server/halismertkir/game-trends-mcp) | `smithery` | — | **[B](tools/halismertkir-game-trends-mcp.md)** | 🔑 `AS-002` ×2, `AS-014` ×10, ⚡ `AS-011` | Apr 4 |
 | [twohalves-cosmetic-regulatory](https://smithery.ai/server/twohalves/cosmetic-regulatory) | `smithery` | — | **[B](tools/twohalves-cosmetic-regulatory.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Apr 28 |
 | [muellah24-scam-shield-by-brokerchooser](https://smithery.ai/server/muellah24/scam-shield-by-brokerchooser) | `smithery` | — | **[B](tools/muellah24-scam-shield-by-brokerchooser.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 19 |
-| [vestara-america-law-graph](https://smithery.ai/server/vestara/america-law-graph) | `smithery` | — | **[B](tools/vestara-america-law-graph.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×11, 📐 `AS-003` | Dec 4 |
+| [vestara-america-law-graph](https://smithery.ai/server/vestara/america-law-graph) | `smithery` | — | **[B](tools/vestara-america-law-graph.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×6, `AS-014` ×11, 📐 `AS-003` | Dec 5 |
 | [correkt-marketplace](https://smithery.ai/server/correkt/marketplace) | `smithery` | — | **[B](tools/correkt-marketplace.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 19 |
 | [mochow13-google-scholar-mcp](https://smithery.ai/server/mochow13/google-scholar-mcp) | `smithery` | — | **[B](tools/mochow13-google-scholar-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 19 |
 | [coupang-mcp-coupang](https://smithery.ai/server/coupang-mcp/coupang) | `smithery` | — | **[B](tools/coupang-mcp-coupang.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | May 29 |
 | [mirajmahmudul57-agentdevx](https://smithery.ai/server/mirajmahmudul57/agentdevx) | `smithery` | — | **[B](tools/mirajmahmudul57-agentdevx.md)** | `AS-014` ×58, 🔑 `AS-002` ×45, ⚡ `AS-011` ×45, `AS-013` | Aug 18 |
 | [minglesai-ai-site-scorer](https://smithery.ai/server/minglesai/ai-site-scorer) | `smithery` | — | **[B](tools/minglesai-ai-site-scorer.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×5 | May 10 |
 | [regenique-elegance-commerce](https://smithery.ai/server/regenique/elegance-commerce) | `smithery` | — | **[B](tools/regenique-elegance-commerce.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×3, `AS-014` ×12 | Apr 28 |
-| [spacepacket-e3d-ai](https://smithery.ai/server/spacepacket/e3d-ai) | `smithery` | — | **[B](tools/spacepacket-e3d-ai.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×4, `AS-014` ×22, 🗝️ `AS-010` ×10, 📐 `AS-003` | Dec 4 |
+| [spacepacket-e3d-ai](https://smithery.ai/server/spacepacket/e3d-ai) | `smithery` | — | **[B](tools/spacepacket-e3d-ai.md)** | 🔑 `AS-002` ×6, ⚡ `AS-011` ×4, `AS-014` ×22, 🗝️ `AS-010` ×10, 📐 `AS-003` | Dec 5 |
 | [node2flow-instagram](https://smithery.ai/server/node2flow/instagram) | `smithery` | — | **[B](tools/node2flow-instagram.md)** | 🔑 `AS-002` ×12, `AS-014` ×22, ⚡ `AS-011` ×9 | Apr 19 |
 | [reitsmasieto-wq-overcome-stress](https://smithery.ai/server/reitsmasieto-wq/overcome-stress) | `smithery` | — | **[B](tools/reitsmasieto-wq-overcome-stress.md)** | `AS-014` ×5, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | May 17 |
 | [cybrlab-ai-preclick](https://smithery.ai/server/cybrlab-ai/PreClick) | `smithery` | — | **[B](tools/cybrlab-ai-preclick.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×5, `AS-014` ×6 | Apr 19 |
 | [cyong80-subway-mcp](https://smithery.ai/server/cyong80/subway-mcp) | `smithery` | — | **[B](tools/cyong80-subway-mcp.md)** | `AS-012`, 🔑 `AS-002` ×9, `AS-014` ×22, ⚡ `AS-011` ×5 | Apr 5 |
 | [michalis-koutridis-diavgeia-mcp](https://smithery.ai/server/michalis.koutridis/diavgeia-mcp) | `smithery` | — | **[B](tools/michalis-koutridis-diavgeia-mcp.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | May 12 |
-| [delx-delx-mcp](https://smithery.ai/server/delx/delx-mcp) | `smithery` | — | **[B](tools/delx-delx-mcp.md)** | `AS-014` ×94, 🔑 `AS-002` ×35, 📐 `AS-003`, ⚡ `AS-011` ×6, 🗝️ `AS-010` | Dec 4 |
+| [delx-delx-mcp](https://smithery.ai/server/delx/delx-mcp) | `smithery` | — | **[B](tools/delx-delx-mcp.md)** | `AS-014` ×94, 🔑 `AS-002` ×35, 📐 `AS-003`, ⚡ `AS-011` ×6, 🗝️ `AS-010` | Dec 5 |
 | [metavolve-labs-intelligence-aeternum](https://smithery.ai/server/metavolve-labs/intelligence-aeternum) | `smithery` | — | **[B](tools/metavolve-labs-intelligence-aeternum.md)** | `AS-014` ×12, 🔑 `AS-002` ×6, 📐 `AS-003`, ⚡ `AS-011` ×6, 🗝️ `AS-010` | Nov 1 |
 | [resumeoptimizerpro-resume-optimizer-pro](https://smithery.ai/server/resumeoptimizerpro/resume-optimizer-pro) | `smithery` | — | **[B](tools/resumeoptimizerpro-resume-optimizer-pro.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×3 | May 16 |
 | [victor-musashi](https://smithery.ai/server/victor/musashi) | `smithery` | — | **[B](tools/victor-musashi.md)** | `AS-014` ×8, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | May 4 |
 | [mem0ai-mem0-memory-mcp](https://smithery.ai/server/mem0ai/mem0-memory-mcp) | `smithery` | — | **[B](tools/mem0ai-mem0-memory-mcp.md)** | `AS-014` ×9, 🔑 `AS-002` ×6, ⚡ `AS-011` ×2 | Apr 19 |
-| [delx-witness-protocol](https://smithery.ai/server/delx/witness-protocol) | `smithery` | — | **[B](tools/delx-witness-protocol.md)** | `AS-014` ×54, 🔑 `AS-002` ×8, 📐 `AS-003`, ⚡ `AS-011` ×5 | Dec 4 |
+| [delx-witness-protocol](https://smithery.ai/server/delx/witness-protocol) | `smithery` | — | **[B](tools/delx-witness-protocol.md)** | `AS-014` ×54, 🔑 `AS-002` ×8, 📐 `AS-003`, ⚡ `AS-011` ×5 | Dec 5 |
 | [rftsngl-newsmcp-mediastackapi](https://smithery.ai/server/rftsngl/newsmcp_mediastackapi) | `smithery` | — | **[B](tools/rftsngl-newsmcp-mediastackapi.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×2 | Apr 5 |
-| [rileycraig14-nexus-intelligence](https://smithery.ai/server/rileycraig14/nexus-intelligence) | `smithery` | — | **[B](tools/rileycraig14-nexus-intelligence.md)** | `AS-014` ×20, 🔑 `AS-002` ×10, ⚡ `AS-011` ×10, 📐 `AS-003` | Dec 4 |
+| [rileycraig14-nexus-intelligence](https://smithery.ai/server/rileycraig14/nexus-intelligence) | `smithery` | — | **[B](tools/rileycraig14-nexus-intelligence.md)** | `AS-014` ×20, 🔑 `AS-002` ×10, ⚡ `AS-011` ×10, 📐 `AS-003` | Dec 5 |
 | [mefta-sadat2-pcexpress](https://smithery.ai/server/mefta.sadat2/pcexpress) | `smithery` | — | **[B](tools/mefta-sadat2-pcexpress.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 8 |
 | [huangmy157-ddd](https://smithery.ai/server/huangmy157/ddd) | `smithery` | — | **[B](tools/huangmy157-ddd.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011` ×3, `AS-014` ×6 | May 12 |
 | [mcp-dir-olist-mcp](https://smithery.ai/server/mcp-dir/olist-mcp) | `smithery` | — | **[B](tools/mcp-dir-olist-mcp.md)** | 🔑 `AS-002` ×4, 📐 `AS-003`, ⚡ `AS-011` ×2, `AS-014` ×7, 🗝️ `AS-010` | Jul 15 |
@@ -1708,14 +1708,14 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [lochmueller-muell-io](https://smithery.ai/server/lochmueller/muell-io) | `smithery` | — | **[B](tools/lochmueller-muell-io.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | May 27 |
 | [arizeai-docs](https://smithery.ai/server/ArizeAI/docs) | `smithery` | — | **[B](tools/arizeai-docs.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | May 25 |
 | [eliekfouri-g8h8-studio76](https://smithery.ai/server/eliekfouri-g8h8/studio76) | `smithery` | — | **[B](tools/eliekfouri-g8h8-studio76.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | May 12 |
-| [ticktick](https://smithery.ai/server/ticktick) | `smithery` | — | **[B](tools/ticktick.md)** | `AS-014` ×11, 🔑 `AS-002` ×10, ⚡ `AS-011` ×2, `AS-013` | Dec 4 |
+| [ticktick](https://smithery.ai/server/ticktick) | `smithery` | — | **[B](tools/ticktick.md)** | `AS-014` ×11, 🔑 `AS-002` ×10, ⚡ `AS-011` ×2, `AS-013` | Dec 5 |
 | [thrownlemon-medical-mcp](https://smithery.ai/server/ThrownLemon/medical-mcp) | `smithery` | — | **[B](tools/thrownlemon-medical-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 5 |
 | [wishfinity-add-wish](https://smithery.ai/server/wishfinity/add-wish) | `smithery` | — | **[B](tools/wishfinity-add-wish.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | May 16 |
 | [emergentphysicslab-waveguard](https://smithery.ai/server/emergentphysicslab/waveguard) | `smithery` | — | **[B](tools/emergentphysicslab-waveguard.md)** | 🔑 `AS-002` ×4, `AS-014` ×19, ⚡ `AS-011` | Apr 19 |
 | [thelongevityvault-decoder-3am](https://smithery.ai/server/thelongevityvault/decoder-3am) | `smithery` | — | **[B](tools/thelongevityvault-decoder-3am.md)** | `AS-014` ×4, 🔑 `AS-002`, ⚡ `AS-011` | Apr 19 |
 | [theideatribe-resume-to-jobdescription-matcher](https://smithery.ai/server/theideatribe/resume-to-jobdescription-matcher) | `smithery` | — | **[B](tools/theideatribe-resume-to-jobdescription-matcher.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Jun 3 |
 | [lexbeam-software-eu-ai-act](https://smithery.ai/server/lexbeam-software/eu-ai-act) | `smithery` | — | **[B](tools/lexbeam-software-eu-ai-act.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×9 | Apr 19 |
-| [onesignal-onesignal](https://smithery.ai/server/onesignal/onesignal) | `smithery` | — | **[B](tools/onesignal-onesignal.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×13, `AS-014` ×34, 📐 `AS-003`, 🗝️ `AS-010` ×2 | Dec 4 |
+| [onesignal-onesignal](https://smithery.ai/server/onesignal/onesignal) | `smithery` | — | **[B](tools/onesignal-onesignal.md)** | 🔑 `AS-002` ×21, ⚡ `AS-011` ×13, `AS-014` ×34, 📐 `AS-003`, 🗝️ `AS-010` ×2 | Dec 5 |
 | [smithery-ai-fetch](https://smithery.ai/server/smithery-ai/fetch) | `smithery` | — | **[B](tools/smithery-ai-fetch.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×3 | May 16 |
 | [savordish-changeagent360](https://smithery.ai/server/savordish/changeagent360) | `smithery` | — | **[B](tools/savordish-changeagent360.md)** | 🔑 `AS-002` ×8, `AS-014` ×18, ⚡ `AS-011` ×4, 📐 `AS-003` | Jul 3 |
 | [theconstructionstandard-the-construction-standard](https://smithery.ai/server/theconstructionstandard/the-construction-standard) | `smithery` | — | **[B](tools/theconstructionstandard-the-construction-standard.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Jun 7 |
@@ -1728,7 +1728,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [kustodia-escrow](https://smithery.ai/server/kustodia/escrow) | `smithery` | — | **[B](tools/kustodia-escrow.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×14, `AS-014` ×36, 🗝️ `AS-010` ×9, 📐 `AS-003` | Jul 2 |
 | [fabricmarketplace-fabric-marketplace](https://smithery.ai/server/fabricmarketplace/fabric-marketplace) | `smithery` | — | **[B](tools/fabricmarketplace-fabric-marketplace.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×7 | Jun 1 |
 | [alex2zimmermann-ux-yt-transcript-mcp](https://smithery.ai/server/alex2zimmermann-ux/yt-transcript-mcp) | `smithery` | — | **[B](tools/alex2zimmermann-ux-yt-transcript-mcp.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×4 | Apr 19 |
-| [fenglucc-ko-financial-data](https://smithery.ai/server/fenglucc/ko-financial-data) | `smithery` | — | **[B](tools/fenglucc-ko-financial-data.md)** | `AS-014` ×24, 🔑 `AS-002` ×12, 📐 `AS-003` ×2, ⚡ `AS-011` ×6 | Dec 4 |
+| [fenglucc-ko-financial-data](https://smithery.ai/server/fenglucc/ko-financial-data) | `smithery` | — | **[B](tools/fenglucc-ko-financial-data.md)** | `AS-014` ×24, 🔑 `AS-002` ×12, 📐 `AS-003` ×2, ⚡ `AS-011` ×6 | Dec 5 |
 | [tbakerx-instant-mcp](https://smithery.ai/server/tbakerx/instant-mcp) | `smithery` | — | **[B](tools/tbakerx-instant-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | Jun 6 |
 | [kontakt-qy0g-food-recipe-mcp](https://smithery.ai/server/kontakt-qy0g/Food-Recipe-MCP) | `smithery` | — | **[B](tools/kontakt-qy0g-food-recipe-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` | Apr 24 |
 | [knitify-research-api](https://smithery.ai/server/knitify/research-api) | `smithery` | — | **[B](tools/knitify-research-api.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Apr 19 |
@@ -1736,9 +1736,9 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [stackdump-pflow-pilot](https://smithery.ai/server/stackdump/pflow-pilot) | `smithery` | — | **[B](tools/stackdump-pflow-pilot.md)** | `AS-014` ×22, 🔑 `AS-002` ×9, ⚡ `AS-011` ×5 | May 12 |
 | [alai-presentations](https://smithery.ai/server/alai/presentations) | `smithery` | — | **[B](tools/alai-presentations.md)** | `AS-014` ×9, 🔑 `AS-002` ×4, ⚡ `AS-011` | Apr 13 |
 | [key-cryptopolitan-mcp](https://smithery.ai/server/key/cryptopolitan-mcp) | `smithery` | — | **[B](tools/key-cryptopolitan-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×5 | Apr 19 |
-| [segellfosc-dev-ayfx-menjometre](https://smithery.ai/server/segellfosc-dev-ayfx/menjometre) | `smithery` | — | **[B](tools/segellfosc-dev-ayfx-menjometre.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×8, `AS-014` ×48, 📐 `AS-003` | Dec 4 |
+| [segellfosc-dev-ayfx-menjometre](https://smithery.ai/server/segellfosc-dev-ayfx/menjometre) | `smithery` | — | **[B](tools/segellfosc-dev-ayfx-menjometre.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×8, `AS-014` ×48, 📐 `AS-003` | Dec 5 |
 | [figmatoazure-figma-to-azure](https://smithery.ai/server/figmatoazure/figma-to-azure) | `smithery` | — | **[B](tools/figmatoazure-figma-to-azure.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Apr 19 |
-| [flashalpha-options-analytics](https://smithery.ai/server/FlashAlpha/options-analytics) | `smithery` | — | **[B](tools/flashalpha-options-analytics.md)** | 🗝️ `AS-010` ×71, `AS-014` ×71, 🔑 `AS-002` ×6, 📐 `AS-003`, ⚡ `AS-011` ×3 | Dec 4 |
+| [flashalpha-options-analytics](https://smithery.ai/server/FlashAlpha/options-analytics) | `smithery` | — | **[B](tools/flashalpha-options-analytics.md)** | 🗝️ `AS-010` ×71, `AS-014` ×71, 🔑 `AS-002` ×6, 📐 `AS-003`, ⚡ `AS-011` ×3 | Dec 5 |
 | [govping-regulatory-changes](https://smithery.ai/server/govping/regulatory-changes) | `smithery` | — | **[B](tools/govping-regulatory-changes.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4 | Apr 19 |
 | [forage-shopping-forage-shopping](https://smithery.ai/server/forage-shopping/forage-shopping) | `smithery` | — | **[B](tools/forage-shopping-forage-shopping.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×3 | May 17 |
 | [sentinelsignal-scoring](https://smithery.ai/server/sentinelsignal/scoring) | `smithery` | — | **[B](tools/sentinelsignal-scoring.md)** | `AS-014` ×8, 🔑 `AS-002` ×3, ⚡ `AS-011` ×3 | Jun 10 |
@@ -1749,12 +1749,12 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [frazierlee-onesocial](https://smithery.ai/server/frazierlee/onesocial) | `smithery` | — | **[B](tools/frazierlee-onesocial.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×2, `AS-014` ×11 | May 16 |
 | [freightutils-freightutils-mcp](https://smithery.ai/server/freightutils/freightutils-mcp) | `smithery` | — | **[B](tools/freightutils-freightutils-mcp.md)** | `AS-014` ×18, 🔑 `AS-002` ×4, ⚡ `AS-011` ×3 | May 14 |
 | [aitutor3-icn-mcp](https://smithery.ai/server/AITutor3/icn-mcp) | `smithery` | — | **[B](tools/aitutor3-icn-mcp.md)** | 🔑 `AS-002` ×2, 📐 `AS-003` ×2, ⚡ `AS-011` ×2, `AS-014` ×5 | Jul 29 |
-| [pipeworx-gateway](https://smithery.ai/server/pipeworx/gateway) | `smithery` | — | **[B](tools/pipeworx-gateway.md)** | `AS-014` ×2530, 🔑 `AS-002` ×842, ⚡ `AS-011` ×663, 🗝️ `AS-010` ×237, ⚡ `AS-006` ×5, 📐 `AS-003` ×2, `AS-013` ×2, `AS-009` | Dec 4 |
+| [pipeworx-gateway](https://smithery.ai/server/pipeworx/gateway) | `smithery` | — | **[B](tools/pipeworx-gateway.md)** | `AS-014` ×2530, 🔑 `AS-002` ×842, ⚡ `AS-011` ×663, 🗝️ `AS-010` ×237, ⚡ `AS-006` ×5, 📐 `AS-003` ×2, `AS-013` ×2, `AS-009` | Dec 5 |
 | [fuddyduddy-kyrgyz-news-mcp](https://smithery.ai/server/fuddyduddy/kyrgyz-news-mcp) | `smithery` | — | **[B](tools/fuddyduddy-kyrgyz-news-mcp.md)** | 🔑 `AS-002`, ⚡ `AS-011`, `AS-014` ×4 | Jun 3 |
 | [swell-archetype](https://smithery.ai/server/swell/archetype) | `smithery` | — | **[B](tools/swell-archetype.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Apr 19 |
-| [joelasota-synmerco](https://smithery.ai/server/joelasota/synmerco) | `smithery` | — | **[B](tools/joelasota-synmerco.md)** | `AS-014` ×46, 🔑 `AS-002` ×19, ⚡ `AS-011` ×17, 📐 `AS-003` | Dec 4 |
+| [joelasota-synmerco](https://smithery.ai/server/joelasota/synmerco) | `smithery` | — | **[B](tools/joelasota-synmerco.md)** | `AS-014` ×46, 🔑 `AS-002` ×19, ⚡ `AS-011` ×17, 📐 `AS-003` | Dec 5 |
 | [parsley-mcp-server](https://smithery.ai/server/parsley/mcp-server) | `smithery` | — | **[B](tools/parsley-mcp-server.md)** | `AS-014` ×8, 🔑 `AS-002`, ⚡ `AS-011` | May 14 |
-| [ahmednegm-1711-maqami-travel](https://smithery.ai/server/ahmednegm-1711/maqami-travel) | `smithery` | — | **[B](tools/ahmednegm-1711-maqami-travel.md)** | 🔑 `AS-002` ×21, `AS-014` ×41, ⚡ `AS-011` ×14, 📐 `AS-003` | Dec 4 |
+| [ahmednegm-1711-maqami-travel](https://smithery.ai/server/ahmednegm-1711/maqami-travel) | `smithery` | — | **[B](tools/ahmednegm-1711-maqami-travel.md)** | 🔑 `AS-002` ×21, `AS-014` ×41, ⚡ `AS-011` ×14, 📐 `AS-003` | Dec 5 |
 | [steve-3c61-askcyborgfinancialresearch](https://smithery.ai/server/steve-3c61/askcyborgfinancialresearch) | `smithery` | — | **[B](tools/steve-3c61-askcyborgfinancialresearch.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×4, 📐 `AS-003` | Jul 2 |
 | [shibui-finance](https://smithery.ai/server/shibui/finance) | `smithery` | — | **[B](tools/shibui-finance.md)** | 🔑 `AS-002` ×12, ⚡ `AS-011` ×4, `AS-014` ×12, 📐 `AS-003` | Aug 4 |
 | [svgverseai-svgverseai-mcp](https://smithery.ai/server/Svgverseai/svgverseai-mcp) | `smithery` | — | **[B](tools/svgverseai-svgverseai-mcp.md)** | 🔑 `AS-002` ×3, `AS-014` ×6, ⚡ `AS-011` ×2 | Apr 19 |
@@ -1773,7 +1773,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [indigoint-librarian-nexus](https://smithery.ai/server/indigoint/librarian-nexus) | `smithery` | — | **[B](tools/indigoint-librarian-nexus.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Apr 19 |
 | [jackmmaher-sic-codes](https://smithery.ai/server/jackmmaher/sic-codes) | `smithery` | — | **[B](tools/jackmmaher-sic-codes.md)** | `AS-014` ×6, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Jun 8 |
 | [xiaobenyang-com-rfc-server](https://smithery.ai/server/xiaobenyang-com/rfc-server) | `smithery` | — | **[B](tools/xiaobenyang-com-rfc-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | May 28 |
-| [github](https://smithery.ai/server/github) | `smithery` | — | **[B](tools/github.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×36, `AS-014` ×86, 📐 `AS-003`, 🗝️ `AS-010` | Dec 4 |
+| [github](https://smithery.ai/server/github) | `smithery` | — | **[B](tools/github.md)** | 🔑 `AS-002` ×52, ⚡ `AS-011` ×36, `AS-014` ×86, 📐 `AS-003`, 🗝️ `AS-010` | Dec 5 |
 | [polymarket-polymarket-mcp](https://smithery.ai/server/polymarket/polymarket-mcp) | `smithery` | — | **[B](tools/polymarket-polymarket-mcp.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×7 | Apr 29 |
 | [ipogrid-ipo-research](https://smithery.ai/server/ipogrid/ipo-research) | `smithery` | — | **[B](tools/ipogrid-ipo-research.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×6 | May 28 |
 | [struq-struq](https://smithery.ai/server/struq/struq) | `smithery` | — | **[B](tools/struq-struq.md)** | `AS-014` ×12, 🔑 `AS-002` ×7, ⚡ `AS-011` ×3 | Apr 19 |
@@ -1928,10 +1928,10 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [rlhf-loop-mcp-memory-gateway-v2](https://smithery.ai/server/rlhf-loop/mcp-memory-gateway-v2) | `smithery` | — | **[C](tools/rlhf-loop-mcp-memory-gateway-v2.md)** | `AS-014` ×29, 🔑 `AS-002` ×17, ⚡ `AS-011` ×4, 🗝️ `AS-010` | May 4 |
 | [rfi-irfos-ternlang](https://smithery.ai/server/rfi-irfos/ternlang) | `smithery` | — | **[C](tools/rfi-irfos-ternlang.md)** | `AS-014` ×34, 🔑 `AS-002` ×11, ⚡ `AS-006`, ⚡ `AS-011` ×4 | Jul 4 |
 | [zobr-script-zobr-script](https://smithery.ai/server/zobr-script/zobr-script) | `smithery` | — | **[C](tools/zobr-script-zobr-script.md)** | 🔑 `AS-002` ×2, ⚡ `AS-006`, ⚡ `AS-011` ×2, `AS-014` ×3 | Jun 20 |
-| [openclaw-hal9000-romulus-31780](https://smithery.ai/server/openclaw-hal9000/romulus-31780) | `smithery` | — | **[C](tools/openclaw-hal9000-romulus-31780.md)** | 🛡️ `AS-001`, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 4 |
+| [openclaw-hal9000-romulus-31780](https://smithery.ai/server/openclaw-hal9000/romulus-31780) | `smithery` | — | **[C](tools/openclaw-hal9000-romulus-31780.md)** | 🛡️ `AS-001`, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×3 | Dec 5 |
 | [andrew-schreiber1-desktopinsights](https://smithery.ai/server/andrew-schreiber1/desktopinsights) | `smithery` | — | **[C](tools/andrew-schreiber1-desktopinsights.md)** | `AS-014` ×4, 🔑 `AS-002` ×3, ⚡ `AS-011` | Apr 19 |
 | [strale-agent-tools](https://smithery.ai/server/strale/agent-tools) | `smithery` | — | **[C](tools/strale-agent-tools.md)** | `AS-014` ×8, 🔑 `AS-002` ×5, ⚡ `AS-006`, ⚡ `AS-011` ×5 | Jul 2 |
-| [daniel-abbay-compuute-scan-api](https://smithery.ai/server/daniel-abbay/compuute-scan-api) | `smithery` | — | **[C](tools/daniel-abbay-compuute-scan-api.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 4 |
+| [daniel-abbay-compuute-scan-api](https://smithery.ai/server/daniel-abbay/compuute-scan-api) | `smithery` | — | **[C](tools/daniel-abbay-compuute-scan-api.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 5 |
 | [samedii-pixellab](https://smithery.ai/server/samedii/pixellab) | `smithery` | — | **[C](tools/samedii-pixellab.md)** | 🔑 `AS-002` ×17, ⚡ `AS-011` ×11, `AS-014` ×19, ⚡ `AS-006` | Jul 4 |
 | [protostatis-dev-unbrowser](https://smithery.ai/server/protostatis-dev/unbrowser) | `smithery` | — | **[C](tools/protostatis-dev-unbrowser.md)** | 🔑 `AS-002` ×20, ⚡ `AS-006` ×6, ⚡ `AS-011` ×19, `AS-014` ×32 | Jul 16 |
 | [mike-courier](https://smithery.ai/server/mike/courier) | `smithery` | — | **[C](tools/mike-courier.md)** | `AS-014` ×33, 🔑 `AS-002` ×18, ⚡ `AS-011` ×8, 🗝️ `AS-010` ×2 | Apr 19 |
@@ -1944,7 +1944,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [plith-rigor](https://smithery.ai/server/plith/rigor) | `smithery` | — | **[C](tools/plith-rigor.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×4, ⚡ `AS-006` | Jul 22 |
 | [consensus](https://smithery.ai/server/consensus) | `smithery` | — | **[C](tools/consensus.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011`, `AS-014` | Apr 19 |
 | [jamesmorgs14-meatlayer](https://smithery.ai/server/jamesmorgs14/meatlayer) | `smithery` | — | **[C](tools/jamesmorgs14-meatlayer.md)** | 🗝️ `AS-010`, `AS-014` ×10, 🔑 `AS-002` ×6, ⚡ `AS-011` ×2 | Apr 19 |
-| [ramboweb3-hivecast-x711](https://smithery.ai/server/ramboweb3/hivecast-x711) | `smithery` | — | **[C](tools/ramboweb3-hivecast-x711.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×11, `AS-014` ×27, ⚡ `AS-006`, 🗝️ `AS-010` | Dec 4 |
+| [ramboweb3-hivecast-x711](https://smithery.ai/server/ramboweb3/hivecast-x711) | `smithery` | — | **[C](tools/ramboweb3-hivecast-x711.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×11, `AS-014` ×27, ⚡ `AS-006`, 🗝️ `AS-010` | Dec 5 |
 | [support-9ef4-wayforth](https://smithery.ai/server/support-9ef4/Wayforth) | `smithery` | — | **[C](tools/support-9ef4-wayforth.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×6, `AS-014` ×17, ⚡ `AS-006`, 🗝️ `AS-010` | Aug 6 |
 | [jonathan-7udh-inferventis-finance](https://smithery.ai/server/jonathan-7udh/inferventis-finance) | `smithery` | — | **[C](tools/jonathan-7udh-inferventis-finance.md)** | `AS-014` ×19, 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, ⚡ `AS-006` | Aug 14 |
 | [sentry](https://smithery.ai/server/sentry) | `smithery` | — | **[C](tools/sentry.md)** | `AS-014` ×19, 🔑 `AS-002` ×34, ⚡ `AS-011` ×17 | Apr 19 |
@@ -2066,7 +2066,7 @@ All 1920 audited tools. [← Back to README](../README.md#-security-registry)
 | [clouatre-labs-math-mcp](https://smithery.ai/server/clouatre-labs/math-mcp) | `smithery` | — | **[C](tools/clouatre-labs-math-mcp.md)** | 🔑 `AS-002` ×5, ⚡ `AS-006`, ⚡ `AS-011` ×4, `AS-014` ×17 | Apr 19 |
 | [browserous-browserous](https://smithery.ai/server/browserous/browserous) | `smithery` | — | **[C](tools/browserous-browserous.md)** | `AS-014` ×26, 🔑 `AS-002` ×8, ⚡ `AS-006`, ⚡ `AS-011` ×3 | Apr 19 |
 | [apify-mcp](https://smithery.ai/server/apify/mcp) | `smithery` | — | **[C](tools/apify-mcp.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×7, `AS-014` ×8 | Apr 19 |
-| [ia-qa-api](https://smithery.ai/server/ia-qa/api) | `smithery` | — | **[C](tools/ia-qa-api.md)** | `AS-014` ×151, 🔑 `AS-002` ×64, ⚡ `AS-011` ×46, ⚡ `AS-006` ×12, 🗝️ `AS-010` ×34, 📐 `AS-003` ×2 | Dec 4 |
+| [ia-qa-api](https://smithery.ai/server/ia-qa/api) | `smithery` | — | **[C](tools/ia-qa-api.md)** | `AS-014` ×151, 🔑 `AS-002` ×64, ⚡ `AS-011` ×46, ⚡ `AS-006` ×12, 🗝️ `AS-010` ×34, 📐 `AS-003` ×2 | Dec 5 |
 | [apify](https://smithery.ai/server/apify) | `smithery` | — | **[C](tools/apify.md)** | 🔑 `AS-002` ×15, ⚡ `AS-011` ×7, `AS-014` ×8 | Apr 19 |
 | [navanithbharadwaj-stream](https://smithery.ai/server/navanithbharadwaj/stream) | `smithery` | — | **[C](tools/navanithbharadwaj-stream.md)** | 🔑 `AS-002` ×11, `AS-014` ×5, ⚡ `AS-011` ×3 | Apr 27 |
 | [fiberai-fiber-mcp](https://smithery.ai/server/fiberai/fiber-mcp) | `smithery` | — | **[C](tools/fiberai-fiber-mcp.md)** | 🔑 `AS-002` ×17, 🗝️ `AS-010` ×10, ⚡ `AS-011` ×9, `AS-014` ×10 | Apr 19 |

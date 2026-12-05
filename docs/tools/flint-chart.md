@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `1.1` |
 | **Vendor** | microsoft |
-| **Stars** | ⭐ 4637 |
+| **Stars** | ⭐ 4638 |
 | **npm Package** | `flint-chart-monorepo` |
 | **Language** | TypeScript |
 | **Source** | [flint-chart](https://github.com/microsoft/flint-chart) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

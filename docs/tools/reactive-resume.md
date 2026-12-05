@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `6.1.2` |
 | **Vendor** | reactive-resume |
-| **Stars** | ⭐ 46365 |
+| **Stars** | ⭐ 46381 |
 | **npm Package** | `reactive-resume` |
 | **npm Downloads (30d)** | 54 |
 | **Language** | TypeScript |
 | **Source** | [reactive-resume](https://github.com/reactive-resume/reactive-resume) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

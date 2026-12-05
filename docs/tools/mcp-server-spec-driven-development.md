@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.1.1` |
 | **Vendor** | formulahendry |
-| **Stars** | ⭐ 441 |
+| **Stars** | ⭐ 439 |
 | **npm Package** | `mcp-server-spec-driven-development` |
 | **npm Downloads (30d)** | 221 |
 | **Language** | TypeScript |

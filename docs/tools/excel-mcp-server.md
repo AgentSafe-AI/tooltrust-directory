@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `2.3.9` |
 | **Vendor** | haris-musa |
-| **Stars** | ⭐ 4399 |
+| **Stars** | ⭐ 4403 |
 | **Language** | Python |
 | **Source** | [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

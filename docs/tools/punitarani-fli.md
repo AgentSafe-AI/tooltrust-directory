@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `0.11.1` |
 | **Vendor** | punitarani |
-| **Stars** | ⭐ 3541 |
+| **Stars** | ⭐ 3543 |
 | **Language** | Python |
 | **Source** | [punitarani-fli](https://github.com/punitarani/fli) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

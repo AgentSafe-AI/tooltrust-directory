@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `6.0.8` |
 | **Vendor** | OpenByteInc |
-| **Stars** | ⭐ 14203 |
+| **Stars** | ⭐ 14213 |
 | **Language** | Python |
 | **Source** | [quantdinger](https://github.com/OpenByteInc/QuantDinger) |
-| **Scan Date** | 2026-12-04 |
+| **Scan Date** | 2026-12-05 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
