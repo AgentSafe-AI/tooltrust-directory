@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 865 |
 | **Language** | Python |
 | **Source** | [metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

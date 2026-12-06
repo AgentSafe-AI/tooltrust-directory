@@ -6,13 +6,13 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `24.1.0` |
+| **Version** | `24.2.0` |
 | **Vendor** | beenuar |
-| **Stars** | ⭐ 9346 |
+| **Stars** | ⭐ 9455 |
 | **npm Package** | `aisoc-monorepo` |
 | **Language** | Python |
 | **Source** | [aisoc](https://github.com/beenuar/AiSOC) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

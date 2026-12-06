@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `weaken-tool-error-shots` |
 | **Vendor** | QwenLM |
-| **Stars** | ⭐ 31120 |
+| **Stars** | ⭐ 31139 |
 | **npm Package** | `@qwen-code/qwen-code` |
-| **npm Downloads (30d)** | 766.2k |
+| **npm Downloads (30d)** | 779.2k |
 | **Language** | TypeScript |
 | **Source** | [qwen-code](https://github.com/QwenLM/qwen-code) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

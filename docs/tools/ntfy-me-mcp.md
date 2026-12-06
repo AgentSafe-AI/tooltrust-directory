@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `1.5.0` |
 | **Vendor** | gitmotion |
-| **Stars** | ⭐ 78 |
+| **Stars** | ⭐ 79 |
 | **npm Package** | `ntfy-me-mcp` |
 | **Language** | TypeScript |
 | **Source** | [ntfy-me-mcp](https://github.com/gitmotion/ntfy-me-mcp) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

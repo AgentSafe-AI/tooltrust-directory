@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.17.1` |
 | **Vendor** | themotionmachine |
-| **Stars** | ⭐ 256 |
+| **Stars** | ⭐ 257 |
 | **npm Package** | `omnifocus-mcp` |
-| **npm Downloads (30d)** | 2.6k |
+| **npm Downloads (30d)** | 2.5k |
 | **Language** | TypeScript |
 | **Source** | [omnifocus-mcp](https://github.com/themotionmachine/OmniFocus-MCP) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

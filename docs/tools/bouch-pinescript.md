@@ -16,7 +16,7 @@ Enables AI to:
 | **Version** | `smithery` |
 | **Vendor** | Smithery |
 | **Source** | [bouch-pinescript](https://smithery.ai/server/bouch/pinescript) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

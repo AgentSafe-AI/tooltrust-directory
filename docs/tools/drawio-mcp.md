@@ -4,12 +4,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `sha-a4cc6316bbe3` |
+| **Version** | `sha-e04d66a98d3c` |
 | **Vendor** | jgraph |
-| **Stars** | ⭐ 5939 |
+| **Stars** | ⭐ 5940 |
 | **Language** | JavaScript |
 | **Source** | [drawio-mcp](https://github.com/jgraph/drawio-mcp) |
-| **Scan Date** | 2026-12-05 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

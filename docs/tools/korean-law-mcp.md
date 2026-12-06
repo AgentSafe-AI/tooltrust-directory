@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 4 |
-| **Version** | `4.15.25` |
+| **Version** | `4.15.42` |
 | **Vendor** | chrisryugj |
-| **Stars** | ⭐ 2959 |
+| **Stars** | ⭐ 2968 |
 | **npm Package** | `korean-law-mcp` |
-| **npm Downloads (30d)** | 31.7k |
+| **npm Downloads (30d)** | 34.1k |
 | **Language** | TypeScript |
 | **Source** | [korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) |
-| **Scan Date** | 2026-11-25 |
+| **Scan Date** | 2026-12-06 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
@@ -131,7 +131,7 @@ Tool requests broad permissions (exec/fs/network). Validate input parameters usi
 **Severity:** Low
 
 **Description:**
-input schema exposes 13 properties (threshold: 10)
+input schema exposes 15 properties (threshold: 10)
 
 **Recommendation:**
 Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.
