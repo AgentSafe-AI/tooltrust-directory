@@ -10,10 +10,10 @@
 | **Vendor** | janwilmake |
 | **Stars** | ⭐ 906 |
 | **npm Package** | `openapi-mcp-server` |
-| **npm Downloads (30d)** | 2.2k |
+| **npm Downloads (30d)** | 2.1k |
 | **Language** | TypeScript |
 | **Source** | [openapi-mcp-server](https://github.com/janwilmake/openapi-mcp-server) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

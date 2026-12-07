@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.7.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 92573 |
+| **Stars** | ⭐ 92610 |
 | **npm Package** | `@modelcontextprotocol/server-filesystem` |
-| **npm Downloads (30d)** | 5.5M |
+| **npm Downloads (30d)** | 5.4M |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

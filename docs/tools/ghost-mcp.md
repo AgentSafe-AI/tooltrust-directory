@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.2.0` |
 | **Vendor** | MFYDev |
-| **Stars** | ⭐ 251 |
+| **Stars** | ⭐ 250 |
 | **npm Package** | `@fanyangmeng/ghost-mcp` |
-| **npm Downloads (30d)** | 115.2k |
+| **npm Downloads (30d)** | 108.5k |
 | **Language** | TypeScript |
 | **Source** | [ghost-mcp](https://github.com/MFYDev/ghost-mcp) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

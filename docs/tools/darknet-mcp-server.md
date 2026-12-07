@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.1.1` |
 | **Vendor** | badchars |
-| **Stars** | ⭐ 559 |
+| **Stars** | ⭐ 561 |
 | **npm Package** | `darknet-mcp-server` |
-| **npm Downloads (30d)** | 1.3k |
+| **npm Downloads (30d)** | 1.2k |
 | **Language** | TypeScript |
 | **Source** | [darknet-mcp-server](https://github.com/badchars/darknet-mcp-server) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

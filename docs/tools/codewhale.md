@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.10.4` |
 | **Vendor** | codewhale-hq |
-| **Stars** | ⭐ 41218 |
+| **Stars** | ⭐ 41217 |
 | **npm Package** | `codewhale` |
-| **npm Downloads (30d)** | 17.6k |
+| **npm Downloads (30d)** | 17.1k |
 | **Language** | Rust |
 | **Source** | [codewhale](https://github.com/codewhale-hq/Codewhale) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

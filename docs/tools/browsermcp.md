@@ -10,10 +10,10 @@
 | **Vendor** | browsermcp |
 | **Stars** | ⭐ 7455 |
 | **npm Package** | `@browsermcp/mcp` |
-| **npm Downloads (30d)** | 117.6k |
+| **npm Downloads (30d)** | 114.8k |
 | **Language** | TypeScript |
 | **Source** | [browsermcp](https://github.com/browsermcp/mcp) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

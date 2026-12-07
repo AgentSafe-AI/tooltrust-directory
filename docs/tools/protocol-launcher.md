@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `@protocol-launcher/shared@1.4.13` |
 | **Vendor** | zhensherlock |
-| **Stars** | ⭐ 141 |
+| **Stars** | ⭐ 140 |
 | **npm Package** | `protocol-launcher` |
 | **npm Downloads (30d)** | 4.4k |
 | **Language** | TypeScript |

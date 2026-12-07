@@ -10,10 +10,10 @@
 | **Vendor** | ihor-sokoliuk |
 | **Stars** | ⭐ 1406 |
 | **npm Package** | `mcp-searxng` |
-| **npm Downloads (30d)** | 59.9k |
+| **npm Downloads (30d)** | 58.7k |
 | **Language** | TypeScript |
 | **Source** | [mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

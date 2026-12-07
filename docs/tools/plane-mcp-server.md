@@ -8,7 +8,7 @@
 | **Risk Score** | 25 |
 | **Version** | `2.5.0-phoenix-b5ad5360` |
 | **Vendor** | makeplane |
-| **Stars** | ⭐ 370 |
+| **Stars** | ⭐ 381 |
 | **Language** | Python |
 | **Source** | [plane-mcp-server](https://github.com/makeplane/plane-mcp-server) |
 | **Scan Date** | 2026-10-15 |

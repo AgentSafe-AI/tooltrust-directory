@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2026.50.7` |
 | **Vendor** | lemonade-sdk |
-| **Stars** | ⭐ 6354 |
+| **Stars** | ⭐ 6364 |
 | **Language** | C++ |
 | **Source** | [lemonade](https://github.com/lemonade-sdk/lemonade) |
-| **Scan Date** | 2026-12-06 |
+| **Scan Date** | 2026-12-07 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
