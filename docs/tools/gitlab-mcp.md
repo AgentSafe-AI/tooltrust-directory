@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `3.1.2` |
 | **Vendor** | zereight |
-| **Stars** | ⭐ 2139 |
+| **Stars** | ⭐ 2141 |
 | **npm Package** | `@zereight/mcp-gitlab` |
-| **npm Downloads (30d)** | 794.7k |
+| **npm Downloads (30d)** | 773.9k |
 | **Language** | TypeScript |
 | **Source** | [gitlab-mcp](https://github.com/zereight/gitlab-mcp) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

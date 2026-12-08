@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.2.3` |
 | **Vendor** | ariadng |
-| **Stars** | ⭐ 867 |
+| **Stars** | ⭐ 870 |
 | **Language** | Python |
 | **Source** | [metatrader-mcp-server](https://github.com/ariadng/metatrader-mcp-server) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

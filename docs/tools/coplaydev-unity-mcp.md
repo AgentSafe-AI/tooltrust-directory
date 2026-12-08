@@ -8,10 +8,10 @@
 | **Risk Score** | 27 |
 | **Version** | `10.3.0` |
 | **Vendor** | CoplayDev |
-| **Stars** | ⭐ 16490 |
+| **Stars** | ⭐ 16518 |
 | **Language** | C# |
 | **Source** | [coplaydev-unity-mcp](https://github.com/CoplayDev/unity-mcp) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

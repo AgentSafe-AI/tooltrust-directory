@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.3.0` |
 | **Vendor** | render-oss |
-| **Stars** | ⭐ 195 |
+| **Stars** | ⭐ 206 |
 | **Language** | Go |
 | **Source** | [render-mcp-server](https://github.com/render-oss/render-mcp-server) |
 | **Scan Date** | 2026-10-15 |

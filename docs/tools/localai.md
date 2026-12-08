@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `5.2.0` |
 | **Vendor** | mudler |
-| **Stars** | ⭐ 50731 |
+| **Stars** | ⭐ 50749 |
 | **Language** | Go |
 | **Source** | [localai](https://github.com/mudler/LocalAI) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

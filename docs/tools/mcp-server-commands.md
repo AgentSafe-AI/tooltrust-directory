@@ -10,10 +10,9 @@
 | **Vendor** | g0t4 |
 | **Stars** | ⭐ 238 |
 | **npm Package** | `mcp-server-commands` |
-| **npm Downloads (30d)** | 4.3k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-commands](https://github.com/g0t4/mcp-server-commands) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

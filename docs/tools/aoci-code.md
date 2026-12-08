@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `0.2.0-rc12` |
+| **Version** | `0.2.0-rc14` |
 | **Vendor** | aoci-spec |
-| **Stars** | ⭐ 3237 |
+| **Stars** | ⭐ 3258 |
 | **Language** | Go |
 | **Source** | [aoci-code](https://github.com/aoci-spec/aoci-code) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

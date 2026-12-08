@@ -10,10 +10,9 @@
 | **Vendor** | themotionmachine |
 | **Stars** | ⭐ 257 |
 | **npm Package** | `omnifocus-mcp` |
-| **npm Downloads (30d)** | 2.6k |
 | **Language** | TypeScript |
 | **Source** | [omnifocus-mcp](https://github.com/themotionmachine/OmniFocus-MCP) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

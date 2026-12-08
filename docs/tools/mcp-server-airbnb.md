@@ -1,19 +1,19 @@
 # 🟢 mcp-server-airbnb
 
-> Search Airbnb using your AI Agent
+> MCP server for searching Airbnb listings. Runs locally; hosted version at openbnb.ai
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `0.3.0` |
+| **Version** | `0.4.0` |
 | **Vendor** | openbnb-org |
 | **Stars** | ⭐ 573 |
 | **npm Package** | `@openbnb/mcp-server-airbnb` |
-| **npm Downloads (30d)** | 19.4k |
-| **Language** | JavaScript |
+| **npm Downloads (30d)** | 19.9k |
+| **Language** | TypeScript |
 | **Source** | [mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

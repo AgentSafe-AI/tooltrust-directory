@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `13.6.1` |
 | **Vendor** | Cranot |
-| **Stars** | ⭐ 515 |
+| **Stars** | ⭐ 517 |
 | **Language** | Python |
 | **Source** | [roam-code](https://github.com/Cranot/roam-code) |
 | **Scan Date** | 2026-10-15 |

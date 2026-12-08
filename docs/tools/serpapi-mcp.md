@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `2.3.1` |
 | **Vendor** | serpapi |
-| **Stars** | ⭐ 192 |
+| **Stars** | ⭐ 193 |
 | **Language** | Python |
 | **Source** | [serpapi-mcp](https://github.com/serpapi/serpapi-mcp) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

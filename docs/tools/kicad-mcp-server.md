@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `2.10.0` |
 | **Vendor** | mixelpixx |
-| **Stars** | ⭐ 3826 |
+| **Stars** | ⭐ 3838 |
 | **npm Package** | `kicad-mcp` |
-| **npm Downloads (30d)** | 285 |
+| **npm Downloads (30d)** | 287 |
 | **Language** | Python |
 | **Source** | [kicad-mcp-server](https://github.com/mixelpixx/KiCAD-MCP-Server) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

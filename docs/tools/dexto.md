@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `1.22.5` |
 | **Vendor** | truffle-ai |
-| **Stars** | ⭐ 663 |
+| **Stars** | ⭐ 662 |
 | **npm Package** | `dexto-monorepo` |
 | **Language** | TypeScript |
 | **Source** | [dexto](https://github.com/truffle-ai/dexto) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

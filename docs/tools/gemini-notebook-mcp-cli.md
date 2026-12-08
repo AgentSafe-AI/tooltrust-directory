@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `0.16.11` |
 | **Vendor** | jacob-bd |
-| **Stars** | ⭐ 6686 |
+| **Stars** | ⭐ 6687 |
 | **Language** | Python |
 | **Source** | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

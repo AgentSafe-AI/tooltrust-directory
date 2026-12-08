@@ -1,16 +1,16 @@
 {
   "tool_id": "brightdata-mcp",
-  "version": "4.12.0",
+  "version": "5.0.0",
   "grade": "A",
   "risk_score": 2,
-  "scan_date": "2026-12-07T05:30:36.666356591Z",
+  "scan_date": "2026-12-08T09:15:51.108821411Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/brightdata/brightdata-mcp",
   "category": "Developer Tools",
   "vendor": "brightdata",
-  "stars": 2802,
+  "stars": 2803,
   "npm_package": "@brightdata/mcp",
-  "npm_downloads_monthly": 67395,
+  "npm_downloads_monthly": 66445,
   "license": "MIT",
   "language": "JavaScript",
   "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
@@ -272,6 +272,14 @@
       "tool_name": "chatgpt_ai_insights"
     },
     {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: database access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "list_dataset_fields"
+    },
+    {
       "id": "AS-014",
       "severity": "Info",
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
@@ -328,12 +336,60 @@
       "tool_name": "business_search"
     },
     {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: database access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "list_marketplace_datasets"
+    },
+    {
       "id": "AS-014",
       "severity": "Info",
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "session_stats"
+      "tool_name": "list_marketplace_datasets"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: network access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "query_dataset"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
+      "tool_name": "query_dataset"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "query_dataset"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: filesystem access, database access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "collect_dataset"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "collect_dataset"
     },
     {
       "id": "AS-002",
@@ -700,18 +756,21 @@
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 27,
-    "info": 58
+    "low": 28,
+    "info": 64
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
     "ask_brightdata_assistant",
     "business_search",
     "chatgpt_ai_insights",
+    "collect_dataset",
     "get_scraper_details",
     "get_scraper_progress",
     "get_scraper_results",
     "list_dataset_fields",
+    "list_marketplace_datasets",
+    "query_dataset",
     "refresh_scrapers",
     "run_scraper",
     "scrape_batch",
@@ -734,7 +793,6 @@
     "search_engine",
     "search_engine_batch",
     "search_scrapers",
-    "session_stats",
     "web_fetch"
   ],
   "tool_contexts": [
@@ -886,9 +944,29 @@
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     },
     {
-      "tool_name": "session_stats",
+      "tool_name": "list_marketplace_datasets",
       "action": "ALLOW",
       "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "query_dataset",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "collect_dataset",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "writes_files"
+      ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     },
@@ -2613,6 +2691,12 @@
     },
     {
       "scan_date": "2026-12-06T05:06:18Z",
+      "grade": "A",
+      "risk_score": 2,
+      "version": "4.12.0"
+    },
+    {
+      "scan_date": "2026-12-07T05:30:36Z",
       "grade": "A",
       "risk_score": 2,
       "version": "4.12.0"

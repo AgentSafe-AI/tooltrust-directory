@@ -8,11 +8,11 @@
 | **Risk Score** | 42 |
 | **Version** | `3.28.0` |
 | **Vendor** | MCPJam |
-| **Stars** | ⭐ 2370 |
+| **Stars** | ⭐ 2371 |
 | **npm Package** | `mcpjam-workspace` |
 | **Language** | TypeScript |
 | **Source** | [inspector](https://github.com/MCPJam/inspector) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

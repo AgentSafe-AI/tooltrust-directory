@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.1.11` |
 | **Vendor** | railwayapp |
-| **Stars** | ⭐ 190 |
+| **Stars** | ⭐ 192 |
 | **npm Package** | `@railway/mcp-server` |
 | **npm Downloads (30d)** | 40.8k |
 | **Language** | TypeScript |

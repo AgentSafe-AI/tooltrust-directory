@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.106.0` |
 | **Vendor** | czlonkowski |
-| **Stars** | ⭐ 23354 |
+| **Stars** | ⭐ 23357 |
 | **npm Package** | `n8n-mcp` |
-| **npm Downloads (30d)** | 221.2k |
+| **npm Downloads (30d)** | 219.5k |
 | **Language** | TypeScript |
 | **Source** | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

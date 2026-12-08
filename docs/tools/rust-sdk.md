@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `rmcp-v3.11.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 4129 |
+| **Stars** | ⭐ 4209 |
 | **Language** | Rust |
 | **Source** | [rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) |
 | **Scan Date** | 2026-11-20 |

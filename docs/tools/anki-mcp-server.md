@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.28.0` |
 | **Vendor** | ankimcp |
-| **Stars** | ⭐ 598 |
+| **Stars** | ⭐ 602 |
 | **npm Package** | `@ankimcp/anki-mcp-server` |
-| **npm Downloads (30d)** | 6.1k |
+| **npm Downloads (30d)** | 6.2k |
 | **Language** | TypeScript |
 | **Source** | [anki-mcp-server](https://github.com/ankimcp/anki-mcp-server) |
-| **Scan Date** | 2026-12-07 |
+| **Scan Date** | 2026-12-08 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
