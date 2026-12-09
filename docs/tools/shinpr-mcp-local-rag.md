@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.13.0` |
 | **Vendor** | shinpr |
-| **Stars** | ⭐ 428 |
+| **Stars** | ⭐ 440 |
 | **npm Package** | `mcp-local-rag` |
 | **npm Downloads (30d)** | 29.0k |
 | **Language** | TypeScript |

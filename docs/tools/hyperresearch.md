@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.13.3` |
 | **Vendor** | jordan-gibbs |
-| **Stars** | ⭐ 5293 |
+| **Stars** | ⭐ 5301 |
 | **Language** | Python |
 | **Source** | [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

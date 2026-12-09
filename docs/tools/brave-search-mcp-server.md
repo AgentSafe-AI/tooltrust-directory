@@ -6,12 +6,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2.2.0` |
 | **Vendor** | brave |
-| **Stars** | ⭐ 1622 |
+| **Stars** | ⭐ 1623 |
 | **npm Package** | `@brave/brave-search-mcp-server` |
-| **npm Downloads (30d)** | 177.3k |
+| **npm Downloads (30d)** | 174.4k |
 | **Language** | TypeScript |
 | **Source** | [brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

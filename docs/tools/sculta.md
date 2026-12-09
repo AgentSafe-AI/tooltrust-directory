@@ -1,6 +1,6 @@
 # 🟢 sculta
 
-> A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
+> A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
 | Field | Value |
 |-------|-------|
@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.4.6` |
 | **Vendor** | wrong-nebula |
-| **Stars** | ⭐ 13276 |
+| **Stars** | ⭐ 14452 |
 | **npm Package** | `forma-3d` |
-| **npm Downloads (30d)** | 26.5k |
+| **npm Downloads (30d)** | 33.6k |
 | **Language** | Rust |
 | **Source** | [sculta](https://github.com/wrong-nebula/sculta) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

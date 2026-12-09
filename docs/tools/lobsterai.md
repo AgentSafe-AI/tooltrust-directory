@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.2.4` |
 | **Vendor** | netease-youdao |
-| **Stars** | ⭐ 6256 |
+| **Stars** | ⭐ 6259 |
 | **npm Package** | `lobsterai` |
-| **npm Downloads (30d)** | 33 |
+| **npm Downloads (30d)** | 36 |
 | **Language** | TypeScript |
 | **Source** | [lobsterai](https://github.com/netease-youdao/LobsterAI) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

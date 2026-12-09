@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `zotero-research-library-current` |
 | **Vendor** | mvanhorn |
-| **Stars** | ⭐ 2185 |
+| **Stars** | ⭐ 2188 |
 | **Language** | Go |
 | **Source** | [printing-press-library](https://github.com/mvanhorn/printing-press-library) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

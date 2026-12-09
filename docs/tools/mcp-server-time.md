@@ -8,11 +8,11 @@
 | **Risk Score** | 2 |
 | **Version** | `2.7.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 92643 |
+| **Stars** | ⭐ 92673 |
 | **npm Package** | `mcp-server-time` |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

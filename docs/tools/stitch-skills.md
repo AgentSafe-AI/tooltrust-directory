@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0` |
 | **Vendor** | google-labs-code |
-| **Stars** | ⭐ 12436 |
+| **Stars** | ⭐ 17477 |
 | **Language** | TypeScript |
 | **Source** | [stitch-skills](https://github.com/google-labs-code/stitch-skills) |
 | **Scan Date** | 2026-11-01 |

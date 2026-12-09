@@ -8,12 +8,12 @@
 | **Risk Score** | 27 |
 | **Version** | `0.23.5` |
 | **Vendor** | apify |
-| **Stars** | ⭐ 19772 |
+| **Stars** | ⭐ 19946 |
 | **npm Package** | `@apify/actors-mcp-server` |
-| **npm Downloads (30d)** | 150.0k |
+| **npm Downloads (30d)** | 156.3k |
 | **Language** | TypeScript |
 | **Source** | [apify-mcp-server](https://github.com/apify/apify-mcp-server) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

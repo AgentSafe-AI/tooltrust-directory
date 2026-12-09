@@ -8,11 +8,11 @@
 | **Risk Score** | 2 |
 | **Version** | `1.6.0` |
 | **Vendor** | Minglink |
-| **Stars** | ⭐ 4895 |
+| **Stars** | ⭐ 4924 |
 | **npm Package** | `dsh-infinite-gen-5` |
 | **Language** | JavaScript |
 | **Source** | [dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

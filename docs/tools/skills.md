@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `skills-v0.60.1` |
 | **Vendor** | scenario-labs |
-| **Stars** | ⭐ 4007 |
+| **Stars** | ⭐ 4947 |
 | **npm Package** | `@scenario-labs/skills` |
 | **Language** | Python |
 | **Source** | [skills](https://github.com/scenario-labs/skills) |

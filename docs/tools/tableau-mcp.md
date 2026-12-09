@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `6.5.3` |
 | **Vendor** | tableau |
-| **Stars** | ⭐ 378 |
+| **Stars** | ⭐ 386 |
 | **npm Package** | `@tableau/mcp-server` |
 | **npm Downloads (30d)** | 118.8k |
 | **Language** | TypeScript |

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.9.10` |
 | **Vendor** | antvis |
-| **Stars** | ⭐ 4433 |
+| **Stars** | ⭐ 4434 |
 | **npm Package** | `@antv/mcp-server-chart` |
-| **npm Downloads (30d)** | 142.9k |
+| **npm Downloads (30d)** | 144.2k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-chart](https://github.com/antvis/mcp-server-chart) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-09 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

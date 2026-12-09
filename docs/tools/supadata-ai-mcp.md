@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.2.2` |
 | **Vendor** | supadata-ai |
-| **Stars** | ⭐ 64 |
+| **Stars** | ⭐ 66 |
 | **npm Package** | `@supadata/mcp` |
 | **npm Downloads (30d)** | 987 |
 | **Language** | TypeScript |

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `1.3.4` |
 | **Vendor** | gyoridavid |
-| **Stars** | ⭐ 1521 |
+| **Stars** | ⭐ 1537 |
 | **npm Package** | `short-video-maker` |
 | **npm Downloads (30d)** | 385 |
 | **Language** | TypeScript |
