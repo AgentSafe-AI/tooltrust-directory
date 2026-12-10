@@ -10,10 +10,10 @@
 | **Vendor** | Zen4-bit |
 | **Stars** | ⭐ 1232 |
 | **npm Package** | `proxima` |
-| **npm Downloads (30d)** | 257 |
+| **npm Downloads (30d)** | 254 |
 | **Language** | JavaScript |
 | **Source** | [proxima](https://github.com/Zen4-bit/Proxima) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `0.0.1` |
 | **Vendor** | lharries |
-| **Stars** | ⭐ 7035 |
+| **Stars** | ⭐ 7040 |
 | **Language** | Go |
 | **Source** | [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

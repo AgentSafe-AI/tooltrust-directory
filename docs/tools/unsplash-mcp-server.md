@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `sha-856b89e2ac29` |
 | **Vendor** | hellokaton |
-| **Stars** | ⭐ 239 |
+| **Stars** | ⭐ 240 |
 | **Language** | Python |
 | **Source** | [unsplash-mcp-server](https://github.com/hellokaton/unsplash-mcp-server) |
 | **Scan Date** | 2026-10-15 |

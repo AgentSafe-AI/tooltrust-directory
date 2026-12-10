@@ -8,10 +8,10 @@
 | **Risk Score** | 17 |
 | **Version** | `1.1.4-beta.1` |
 | **Vendor** | nitrocloudofficial |
-| **Stars** | ⭐ 2570 |
+| **Stars** | ⭐ 2572 |
 | **Language** | TypeScript |
 | **Source** | [nitrostack](https://github.com/nitrocloudofficial/nitrostack) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

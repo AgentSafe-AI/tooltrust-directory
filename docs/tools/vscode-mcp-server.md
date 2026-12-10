@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.4.0` |
 | **Vendor** | juehang |
-| **Stars** | ⭐ 396 |
+| **Stars** | ⭐ 397 |
 | **npm Package** | `vscode-mcp-server` |
 | **npm Downloads (30d)** | 1.5k |
 | **Language** | TypeScript |

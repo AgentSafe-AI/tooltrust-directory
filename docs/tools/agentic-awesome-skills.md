@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `21.12.0` |
+| **Version** | `22.0.0` |
 | **Vendor** | sickn33 |
-| **Stars** | ⭐ 51198 |
-| **npm Package** | `agentic-awesome-skills` |
-| **npm Downloads (30d)** | 17.8k |
+| **Stars** | ⭐ 51281 |
+| **npm Package** | `aas_core` |
+| **npm Downloads (30d)** | 172 |
 | **Language** | Python |
 | **Source** | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

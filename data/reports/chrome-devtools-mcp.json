@@ -1,16 +1,16 @@
 {
   "tool_id": "chrome-devtools-mcp",
-  "version": "chrome-devtools-mcp-v1.15.0",
+  "version": "chrome-devtools-mcp-v1.16.0",
   "grade": "C",
   "risk_score": 27,
-  "scan_date": "2026-12-09T08:48:25.901878388Z",
+  "scan_date": "2026-12-10T12:18:14.512879974Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "category": "Developer Tools",
   "vendor": "ChromeDevTools",
-  "stars": 62468,
+  "stars": 63232,
   "npm_package": "chrome-devtools-mcp",
-  "npm_downloads_monthly": 11450727,
+  "npm_downloads_monthly": 12250933,
   "license": "Apache-2.0",
   "language": "TypeScript",
   "description": "Chrome DevTools for coding agents",
@@ -134,6 +134,14 @@
       "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
       "recommendation": "Review and remediate the identified issue.",
       "tool_name": "get_css_styles"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "get_devtools_comments"
     },
     {
       "id": "AS-002",
@@ -269,6 +277,14 @@
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
       "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
       "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "open_devtools"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
       "tool_name": "performance_analyze_insight"
     },
     {
@@ -318,6 +334,38 @@
       "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
       "recommendation": "Review and remediate the identified issue.",
       "tool_name": "resize_page"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "resolve_devtools_comment"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: network access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "reveal_in_devtools"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
+      "tool_name": "reveal_in_devtools"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "reveal_in_devtools"
     },
     {
       "id": "AS-002",
@@ -460,8 +508,8 @@
     "critical": 1,
     "high": 0,
     "medium": 0,
-    "low": 6,
-    "info": 48
+    "low": 7,
+    "info": 53
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -474,6 +522,7 @@
     "fill_form",
     "get_console_message",
     "get_css_styles",
+    "get_devtools_comments",
     "get_network_request",
     "handle_dialog",
     "hover",
@@ -483,11 +532,14 @@
     "list_pages",
     "navigate_page",
     "new_page",
+    "open_devtools",
     "performance_analyze_insight",
     "performance_start_trace",
     "performance_stop_trace",
     "press_key",
     "resize_page",
+    "resolve_devtools_comment",
+    "reveal_in_devtools",
     "screencast_start",
     "screencast_stop",
     "select_page",
@@ -583,6 +635,13 @@
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
     },
     {
+      "tool_name": "get_devtools_comments",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
       "tool_name": "get_network_request",
       "action": "ALLOW",
       "grade": "A",
@@ -672,6 +731,13 @@
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
     },
     {
+      "tool_name": "open_devtools",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
       "tool_name": "performance_analyze_insight",
       "action": "ALLOW",
       "grade": "A",
@@ -718,6 +784,23 @@
       "tool_name": "resize_page",
       "action": "ALLOW",
       "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "resolve_devtools_comment",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "reveal_in_devtools",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
     },
@@ -792,6 +875,9 @@
       "grade": "A",
       "behavior": [
         "reads_files"
+      ],
+      "destinations": [
+        "dynamic email recipient (selector)"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -2390,6 +2476,12 @@
     },
     {
       "scan_date": "2026-12-08T09:11:37Z",
+      "grade": "C",
+      "risk_score": 27,
+      "version": "chrome-devtools-mcp-v1.15.0"
+    },
+    {
+      "scan_date": "2026-12-09T08:48:25Z",
       "grade": "C",
       "risk_score": 27,
       "version": "chrome-devtools-mcp-v1.15.0"

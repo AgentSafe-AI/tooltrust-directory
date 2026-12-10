@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **C** |
 | **Risk Score** | 27 |
-| **Version** | `1.1.113` |
+| **Version** | `1.1.114` |
 | **Vendor** | DMontgomery40 |
-| **Stars** | ⭐ 427 |
+| **Stars** | ⭐ 430 |
 | **npm Package** | `bambu-printer-mcp` |
-| **npm Downloads (30d)** | 26.0k |
+| **npm Downloads (30d)** | 27.0k |
 | **Language** | TypeScript |
 | **Source** | [bambu-printer-mcp](https://github.com/DMontgomery40/bambu-printer-mcp) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

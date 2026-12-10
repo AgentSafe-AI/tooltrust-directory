@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2026.1207.0` |
 | **Vendor** | paperclipai |
-| **Stars** | ⭐ 120600 |
+| **Stars** | ⭐ 120833 |
 | **npm Package** | `paperclip` |
-| **npm Downloads (30d)** | 12.9k |
+| **npm Downloads (30d)** | 13.4k |
 | **Language** | TypeScript |
 | **Source** | [paperclip](https://github.com/paperclipai/paperclip) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

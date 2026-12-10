@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.2.6` |
 | **Vendor** | Syngnat |
-| **Stars** | ⭐ 2118 |
+| **Stars** | ⭐ 2119 |
 | **Language** | TypeScript |
 | **Source** | [gonavi](https://github.com/Syngnat/GoNavi) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

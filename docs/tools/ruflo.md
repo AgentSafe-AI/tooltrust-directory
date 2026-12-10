@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `3.85.1` |
+| **Version** | `3.85.5` |
 | **Vendor** | ruvnet |
-| **Stars** | ⭐ 83570 |
+| **Stars** | ⭐ 83995 |
 | **npm Package** | `claude-flow` |
-| **npm Downloads (30d)** | 59.0k |
+| **npm Downloads (30d)** | 59.1k |
 | **Language** | TypeScript |
 | **Source** | [ruflo](https://github.com/ruvnet/ruflo) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-10 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

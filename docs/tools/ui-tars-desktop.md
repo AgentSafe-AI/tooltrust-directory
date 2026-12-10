@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.3.1` |
 | **Vendor** | bytedance |
-| **Stars** | ⭐ 39591 |
+| **Stars** | ⭐ 39609 |
 | **npm Package** | `monorepo` |
 | **npm Downloads (30d)** | 700 |
 | **Language** | TypeScript |

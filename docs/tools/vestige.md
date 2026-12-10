@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `whitepaper-tr-2026-01` |
 | **Vendor** | samvallad33 |
-| **Stars** | ⭐ 665 |
+| **Stars** | ⭐ 666 |
 | **npm Package** | `vestige` |
 | **npm Downloads (30d)** | 32 |
 | **Language** | Rust |

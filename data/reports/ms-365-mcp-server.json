@@ -1,16 +1,16 @@
 {
   "tool_id": "ms-365-mcp-server",
-  "version": "0.202.0",
+  "version": "0.203.2",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-09T08:54:20.463384835Z",
+  "scan_date": "2026-12-10T12:26:16.854590156Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/Softeria/ms-365-mcp-server",
   "category": "Developer Tools",
   "vendor": "Softeria",
-  "stars": 1204,
+  "stars": 1208,
   "npm_package": "@softeria/ms-365-mcp-server",
-  "npm_downloads_monthly": 423562,
+  "npm_downloads_monthly": 414734,
   "license": "MIT",
   "language": "TypeScript",
   "description": "A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API",
@@ -4715,7 +4715,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"skiptoken\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "list-todo-task-lists-delta"
     },
@@ -4723,7 +4723,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"skiptoken\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "list-todo-task-lists-delta"
     },
@@ -7431,7 +7431,8 @@
         "writes_files"
       ],
       "destinations": [
-        "hardcoded domain: Message.body"
+        "hardcoded domain: Message.body",
+        "hardcoded domain: body.Comment"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -7445,7 +7446,8 @@
         "writes_files"
       ],
       "destinations": [
-        "hardcoded domain: Message.body"
+        "hardcoded domain: Message.body",
+        "hardcoded domain: body.Comment"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -8573,6 +8575,12 @@
       "grade": "A",
       "risk_score": 4,
       "version": "0.201.0"
+    },
+    {
+      "scan_date": "2026-12-09T08:54:20Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.202.0"
     }
   ]
 }
