@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2.7.1` |
 | **Vendor** | getsentry |
-| **Stars** | ⭐ 6641 |
+| **Stars** | ⭐ 6646 |
 | **npm Package** | `mobilebuildmcp` |
-| **npm Downloads (30d)** | 14.7k |
+| **npm Downloads (30d)** | 14.8k |
 | **Language** | TypeScript |
 | **Source** | [mobilebuildmcp](https://github.com/getsentry/MobileBuildMCP) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

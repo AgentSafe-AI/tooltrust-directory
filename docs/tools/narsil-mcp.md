@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `1.8.0` |
+| **Version** | `1.9.0` |
 | **Vendor** | postrv |
-| **Stars** | ⭐ 191 |
+| **Stars** | ⭐ 192 |
 | **Language** | Rust |
 | **Source** | [narsil-mcp](https://github.com/postrv/narsil-mcp) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.9.11` |
 | **Vendor** | PDFMathTranslate |
-| **Stars** | ⭐ 38962 |
+| **Stars** | ⭐ 38985 |
 | **Language** | Python |
 | **Source** | [pdfmathtranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -1,16 +1,16 @@
 {
   "tool_id": "cyanheads-gutenberg-mcp-server",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-10T12:29:27.514434641Z",
+  "scan_date": "2026-12-12T13:18:55.201816652Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/cyanheads/gutenberg-mcp-server",
   "category": "Developer Tools",
   "vendor": "cyanheads",
   "stars": 6,
   "npm_package": "@cyanheads/gutenberg-mcp-server",
-  "npm_downloads_monthly": 1370,
+  "npm_downloads_monthly": 1454,
   "license": "Apache-2.0",
   "language": "TypeScript",
   "description": "Search, browse, and read 78,000+ public-domain books from Project Gutenberg with full plain-text retrieval and offset/limit chunking via MCP. STDIO or Streamable HTTP.",
@@ -27,7 +27,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 16 properties (threshold: 10)",
+      "description": "input schema exposes 17 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "gutenberg_search_books"
     },
@@ -170,6 +170,9 @@
       "grade": "A",
       "behavior": [
         "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: match.nextOffset"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -661,6 +664,12 @@
     },
     {
       "scan_date": "2026-12-09T08:56:33Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.3.4"
+    },
+    {
+      "scan_date": "2026-12-10T12:29:27Z",
       "grade": "A",
       "risk_score": 4,
       "version": "0.3.4"

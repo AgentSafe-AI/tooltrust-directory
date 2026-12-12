@@ -1,17 +1,17 @@
 {
   "tool_id": "gflow-cli",
-  "version": "0.116.0",
+  "version": "0.117.0",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-10T12:24:57.845790896Z",
+  "scan_date": "2026-12-12T13:14:38.470850888Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/ffroliva/gflow-cli",
   "category": "Developer Tools",
   "vendor": "ffroliva",
-  "stars": 1969,
+  "stars": 2140,
   "license": "MIT",
   "language": "Python",
-  "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+  "description": "gflow (gflow-cli) — MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
   "findings": [
     {
       "id": "AS-002",
@@ -732,6 +732,38 @@
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
       "tool_name": "gflow_movie_run"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: filesystem access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "gflow_decompose_image_layers"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "gflow_decompose_image_layers"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: filesystem access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "gflow_generate_svg_layers"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "gflow_generate_svg_layers"
     }
   ],
   "summary": {
@@ -739,7 +771,7 @@
     "high": 0,
     "medium": 0,
     "low": 21,
-    "info": 69
+    "info": 73
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -749,6 +781,7 @@
     "gflow_character_show",
     "gflow_character_voices",
     "gflow_check_media",
+    "gflow_decompose_image_layers",
     "gflow_doctor_composer",
     "gflow_download_media",
     "gflow_edit_video",
@@ -756,6 +789,7 @@
     "gflow_feedback",
     "gflow_generate_audio",
     "gflow_generate_image",
+    "gflow_generate_svg_layers",
     "gflow_generate_video",
     "gflow_get_credits",
     "gflow_instructions_add",
@@ -1211,6 +1245,32 @@
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "gflow_decompose_image_layers",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "writes_files"
+      ],
+      "destinations": [
+        "hardcoded domain: flow.google.com"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "gflow_generate_svg_layers",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "writes_files"
+      ],
+      "destinations": [
+        "hardcoded domain: flow.google.com"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     }
   ],
   "scan_history": [
@@ -1231,6 +1291,12 @@
       "grade": "A",
       "risk_score": 4,
       "version": "0.115.0"
+    },
+    {
+      "scan_date": "2026-12-10T12:24:57Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.116.0"
     }
   ]
 }

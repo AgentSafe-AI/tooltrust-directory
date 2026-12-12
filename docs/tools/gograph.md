@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `1.7.34` |
+| **Version** | `1.7.36` |
 | **Vendor** | ozgurcd |
-| **Stars** | ⭐ 234 |
+| **Stars** | ⭐ 235 |
 | **Language** | Go |
 | **Source** | [gograph](https://github.com/ozgurcd/gograph) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

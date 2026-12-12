@@ -8,10 +8,10 @@
 | **Risk Score** | 17 |
 | **Version** | `2.10.4` |
 | **Vendor** | dbt-labs |
-| **Stars** | ⭐ 626 |
+| **Stars** | ⭐ 628 |
 | **Language** | Python |
 | **Source** | [dbt-mcp](https://github.com/dbt-labs/dbt-mcp) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

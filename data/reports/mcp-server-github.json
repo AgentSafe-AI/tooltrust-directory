@@ -1,16 +1,16 @@
 {
   "tool_id": "mcp-server-github",
-  "version": "2.7.0",
+  "version": "2.8.0",
   "grade": "A",
   "risk_score": 2,
-  "scan_date": "2026-12-10T12:17:41.500314151Z",
+  "scan_date": "2026-12-12T13:08:24.394894929Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
   "category": "Developer Tools",
   "vendor": "modelcontextprotocol",
-  "stars": 92711,
+  "stars": 92788,
   "npm_package": "@modelcontextprotocol/server-github",
-  "npm_downloads_monthly": 457487,
+  "npm_downloads_monthly": 447604,
   "license": "NOASSERTION",
   "language": "TypeScript",
   "description": "Model Context Protocol Reference Servers",
@@ -179,8 +179,16 @@
       "id": "AS-002",
       "severity": "Info",
       "title": "Excessive Permission Surface",
-      "description": "declared capabilities: filesystem access",
+      "description": "declared capabilities: filesystem access, HTTP requests",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "git_merge"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
       "tool_name": "git_merge"
     },
     {
@@ -252,7 +260,7 @@
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 1,
+    "low": 2,
     "info": 28
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
@@ -350,6 +358,9 @@
       "tool_name": "git_merge",
       "action": "ALLOW",
       "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     },
@@ -1963,6 +1974,12 @@
     },
     {
       "scan_date": "2026-12-09T08:48:00Z",
+      "grade": "A",
+      "risk_score": 2,
+      "version": "2.7.0"
+    },
+    {
+      "scan_date": "2026-12-10T12:17:41Z",
       "grade": "A",
       "risk_score": 2,
       "version": "2.7.0"

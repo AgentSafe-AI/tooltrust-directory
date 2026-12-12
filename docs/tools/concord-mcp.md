@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `0.28.0` |
 | **Vendor** | Get-Concord-AI |
-| **Stars** | ⭐ 2042 |
+| **Stars** | ⭐ 2098 |
 | **npm Package** | `@concord-ai/concord-mcp` |
-| **npm Downloads (30d)** | 4.1k |
+| **npm Downloads (30d)** | 3.8k |
 | **Language** | TypeScript |
 | **Source** | [concord-mcp](https://github.com/Get-Concord-AI/concord-mcp) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

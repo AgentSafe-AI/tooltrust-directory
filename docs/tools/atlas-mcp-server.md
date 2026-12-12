@@ -8,7 +8,7 @@
 | **Risk Score** | 4 |
 | **Version** | `2.8.15` |
 | **Vendor** | cyanheads |
-| **Stars** | ⭐ 480 |
+| **Stars** | ⭐ 483 |
 | **npm Package** | `atlas-mcp-server` |
 | **npm Downloads (30d)** | 105 |
 | **Language** | TypeScript |

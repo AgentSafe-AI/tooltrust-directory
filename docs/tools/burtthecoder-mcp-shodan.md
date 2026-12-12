@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.27` |
 | **Vendor** | burtthecoder |
-| **Stars** | ⭐ 193 |
+| **Stars** | ⭐ 195 |
 | **npm Package** | `@burtthecoder/mcp-shodan` |
 | **npm Downloads (30d)** | 2.0k |
 | **Language** | TypeScript |

@@ -8,11 +8,11 @@
 | **Risk Score** | 27 |
 | **Version** | `2.2.0` |
 | **Vendor** | wzyn20051216 |
-| **Stars** | ⭐ 3152 |
+| **Stars** | ⭐ 3181 |
 | **npm Package** | `solidworks-automation-skill` |
 | **Language** | Python |
 | **Source** | [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

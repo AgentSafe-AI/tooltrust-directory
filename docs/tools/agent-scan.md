@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.7.4` |
 | **Vendor** | snyk |
-| **Stars** | ⭐ 3333 |
+| **Stars** | ⭐ 3336 |
 | **Language** | Python |
 | **Source** | [agent-scan](https://github.com/snyk/agent-scan) |
-| **Scan Date** | 2026-12-10 |
+| **Scan Date** | 2026-12-12 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
