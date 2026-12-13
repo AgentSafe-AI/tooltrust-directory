@@ -1,6 +1,6 @@
 # ToolTrust — Full Directory
 
-All 1923 audited tools. [← Back to README](../README.md#-security-registry)
+All 1922 audited tools. [← Back to README](../README.md#-security-registry)
 
 | Tool | Version | Popularity | Grade | Key Findings | Scanned |
 |------|---------|:-----:|:-----:|:-------------|:-------:|
@@ -2009,7 +2009,6 @@ All 1923 audited tools. [← Back to README](../README.md#-security-registry)
 | [linkmcp-linkmcp](https://smithery.ai/server/linkmcp/linkmcp) | `smithery` | — | **[C](tools/linkmcp-linkmcp.md)** | 🔑 `AS-002` ×36, ⚡ `AS-011` ×19, `AS-014` ×25, 🗝️ `AS-010` | Apr 19 |
 | [oilandgas-basinvault](https://smithery.ai/server/oilandgas/basinvault) | `smithery` | — | **[C](tools/oilandgas-basinvault.md)** | `AS-014` ×6, 🔑 `AS-002`, 📐 `AS-003`, ⚡ `AS-011` | May 29 |
 | [cg3-prior](https://smithery.ai/server/cg3/prior) | `smithery` | — | **[C](tools/cg3-prior.md)** | 🔑 `AS-002` ×3, 🗝️ `AS-010` ×2, ⚡ `AS-011`, `AS-014` ×5 | Apr 19 |
-| [firstexhotic-ai-applyd](https://smithery.ai/server/firstexhotic/ai-applyd) | `smithery` | — | **[C](tools/firstexhotic-ai-applyd.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×8, `AS-014` ×10 | Apr 19 |
 | [smartdatabrokers-slideforge](https://smithery.ai/server/smartdatabrokers/slideforge) | `smithery` | — | **[C](tools/smartdatabrokers-slideforge.md)** | 🔑 `AS-002` ×11, ⚡ `AS-011` ×9, `AS-014` ×26, 📐 `AS-003` | Apr 19 |
 | [occam-occam](https://smithery.ai/server/occam/occam) | `smithery` | — | **[C](tools/occam-occam.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×2, `AS-014` ×3 | May 29 |
 | [kernel](https://smithery.ai/server/kernel) | `smithery` | — | **[C](tools/kernel.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×4, `AS-014` ×10, 📐 `AS-003` | Apr 19 |
