@@ -8,11 +8,11 @@
 | **Risk Score** | 2 |
 | **Version** | `0.1.1` |
 | **Vendor** | JosssphZhou |
-| **Stars** | ⭐ 2578 |
+| **Stars** | ⭐ 2590 |
 | **npm Package** | `poki-mcp` |
 | **Language** | Swift |
 | **Source** | [poki](https://github.com/JosssphZhou/poki) |
-| **Scan Date** | 2026-12-12 |
+| **Scan Date** | 2026-12-14 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

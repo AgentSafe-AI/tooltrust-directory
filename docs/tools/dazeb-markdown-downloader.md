@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.0` |
 | **Vendor** | dazeb |
-| **Stars** | ⭐ 56 |
+| **Stars** | ⭐ 57 |
 | **npm Package** | `markdown-downloader` |
 | **npm Downloads (30d)** | 30 |
 | **Language** | JavaScript |

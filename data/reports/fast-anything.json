@@ -1,17 +1,19 @@
 {
   "tool_id": "fast-anything",
-  "version": "1.8.2",
+  "version": "3.0.0",
   "grade": "I",
   "risk_score": 0,
-  "scan_date": "2026-12-12T13:12:11Z",
+  "scan_date": "2026-12-14T11:50:38Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/EL4CTEO/fast-anything",
   "category": "Other",
   "vendor": "EL4CTEO",
-  "stars": 7324,
+  "stars": 7524,
+  "npm_package": "@el4cteo/fast-anything",
+  "npm_downloads_monthly": 13053,
   "license": "Apache-2.0",
   "language": "Rust",
-  "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+  "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
   "findings": [
     {
       "id": "AS-018",
@@ -25,22 +27,43 @@
             "kind": "import",
             "line": 5,
             "snippet": "use serde_json::",
-            "file": "src/mcp.rs",
+            "file": "crates/fa-profiles/src/mcp.rs",
             "language": "rust"
           },
           {
             "kind": "init",
             "line": 272,
             "snippet": "\"tools/list\" =\u003e",
-            "file": "src/mcp.rs",
+            "file": "crates/fa-profiles/src/mcp.rs",
             "language": "rust"
           },
           {
             "kind": "tool_definition",
             "line": 20,
             "snippet": "\"inputSchema\":",
-            "file": "src/mcp.rs",
+            "file": "crates/fa-profiles/src/mcp.rs",
             "language": "rust"
+          },
+          {
+            "kind": "import",
+            "line": 1,
+            "snippet": "'@modelcontextprotocol/sdk",
+            "file": "src/mcp.ts",
+            "language": "typescript"
+          },
+          {
+            "kind": "init",
+            "line": 10,
+            "snippet": "new McpServer(",
+            "file": "src/mcp.ts",
+            "language": "typescript"
+          },
+          {
+            "kind": "tool_definition",
+            "line": 21,
+            "snippet": ".registerTool(",
+            "file": "src/mcp.ts",
+            "language": "typescript"
           }
         ]
       }
@@ -61,22 +84,43 @@
       "kind": "import",
       "line": 5,
       "snippet": "use serde_json::",
-      "file": "src/mcp.rs",
+      "file": "crates/fa-profiles/src/mcp.rs",
       "language": "rust"
     },
     {
       "kind": "init",
       "line": 272,
       "snippet": "\"tools/list\" =\u003e",
-      "file": "src/mcp.rs",
+      "file": "crates/fa-profiles/src/mcp.rs",
       "language": "rust"
     },
     {
       "kind": "tool_definition",
       "line": 20,
       "snippet": "\"inputSchema\":",
-      "file": "src/mcp.rs",
+      "file": "crates/fa-profiles/src/mcp.rs",
       "language": "rust"
+    },
+    {
+      "kind": "import",
+      "line": 1,
+      "snippet": "'@modelcontextprotocol/sdk",
+      "file": "src/mcp.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "init",
+      "line": 10,
+      "snippet": "new McpServer(",
+      "file": "src/mcp.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "tool_definition",
+      "line": 21,
+      "snippet": ".registerTool(",
+      "file": "src/mcp.ts",
+      "language": "typescript"
     }
   ]
 }

@@ -8,12 +8,12 @@
 | **Risk Score** | 17 |
 | **Version** | `0.21.0` |
 | **Vendor** | CircleCI-Public |
-| **Stars** | ⭐ 95 |
+| **Stars** | ⭐ 96 |
 | **npm Package** | `@circleci/mcp-server-circleci` |
-| **npm Downloads (30d)** | 90.9k |
+| **npm Downloads (30d)** | 82.8k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) |
-| **Scan Date** | 2026-12-12 |
+| **Scan Date** | 2026-12-14 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 4 |
 | **Version** | `2.0.0-rc` |
 | **Vendor** | Azure |
-| **Stars** | ⭐ 1550 |
+| **Stars** | ⭐ 1557 |
 | **Language** | C# |
 | **Source** | [data-api-builder](https://github.com/Azure/data-api-builder) |
 | **Scan Date** | 2026-10-15 |

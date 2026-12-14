@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `3.9.0` |
+| **Version** | `3.10.0` |
 | **Vendor** | cyanheads |
-| **Stars** | ⭐ 730 |
+| **Stars** | ⭐ 732 |
 | **npm Package** | `obsidian-mcp-server` |
-| **npm Downloads (30d)** | 17.1k |
+| **npm Downloads (30d)** | 16.5k |
 | **Language** | TypeScript |
 | **Source** | [obsidian-mcp-server](https://github.com/cyanheads/obsidian-mcp-server) |
-| **Scan Date** | 2026-12-12 |
+| **Scan Date** | 2026-12-14 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -1,17 +1,19 @@
 # 🟢 fast-anything
 
-> Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.
+> Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `1.8.2` |
+| **Version** | `3.0.0` |
 | **Vendor** | EL4CTEO |
-| **Stars** | ⭐ 7324 |
+| **Stars** | ⭐ 7524 |
+| **npm Package** | `@el4cteo/fast-anything` |
+| **npm Downloads (30d)** | 13.1k |
 | **Language** | Rust |
 | **Source** | [fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **Scan Date** | 2026-12-12 |
+| **Scan Date** | 2026-12-14 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

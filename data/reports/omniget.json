@@ -1,14 +1,14 @@
 {
   "tool_id": "omniget",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "grade": "C",
   "risk_score": 27,
-  "scan_date": "2026-12-12T13:11:17.082836286Z",
+  "scan_date": "2026-12-14T11:49:36.411363815Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/tonhowtf/omniget",
   "category": "Other",
   "vendor": "tonhowtf",
-  "stars": 14935,
+  "stars": 14958,
   "npm_package": "omniget",
   "license": "GPL-3.0",
   "language": "Rust",
@@ -3770,7 +3770,7 @@
       "id": "AS-002",
       "severity": "Info",
       "title": "Excessive Permission Surface",
-      "description": "declared capabilities: filesystem access",
+      "description": "declared capabilities: filesystem access, HTTP requests",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "social_schedule"
     },
@@ -3780,6 +3780,14 @@
       "title": "Excessive Permission Surface",
       "description": "input schema exposes 16 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "social_schedule"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
       "tool_name": "social_schedule"
     },
     {
@@ -8587,7 +8595,7 @@
     "critical": 4,
     "high": 0,
     "medium": 0,
-    "low": 235,
+    "low": 236,
     "info": 832
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
@@ -11432,7 +11440,8 @@
       "action": "ALLOW",
       "grade": "A",
       "behavior": [
-        "reads_files"
+        "reads_files",
+        "uses_network"
       ],
       "destinations": [
         "dynamic email recipient (reply_to)"
@@ -11522,13 +11531,12 @@
       "action": "ALLOW",
       "grade": "A",
       "behavior": [
-        "uses_network",
-        "writes_files"
+        "reads_files",
+        "uses_network"
       ],
       "destinations": [
         "dynamic URL input (url)",
-        "dynamic email recipient (saveBodyTo)",
-        "hardcoded domain: env.NAME"
+        "dynamic email recipient (saveBodyTo)"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
@@ -14329,6 +14337,12 @@
     },
     {
       "scan_date": "2026-12-10T12:21:02Z",
+      "grade": "C",
+      "risk_score": 27,
+      "version": "1.0.3"
+    },
+    {
+      "scan_date": "2026-12-12T13:11:17Z",
       "grade": "C",
       "risk_score": 27,
       "version": "1.0.3"
