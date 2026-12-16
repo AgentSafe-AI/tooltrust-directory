@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `3.9.5` |
 | **Vendor** | Kong |
-| **Stars** | ⭐ 44482 |
+| **Stars** | ⭐ 44495 |
 | **Language** | Lua |
 | **Source** | [kong](https://github.com/Kong/kong) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

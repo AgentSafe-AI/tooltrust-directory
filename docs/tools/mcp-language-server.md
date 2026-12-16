@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 1628 |
 | **Language** | Go |
 | **Source** | [mcp-language-server](https://github.com/isaacphi/mcp-language-server) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

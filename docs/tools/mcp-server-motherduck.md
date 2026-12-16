@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `1.1.1` |
 | **Vendor** | motherduckdb |
-| **Stars** | ⭐ 547 |
+| **Stars** | ⭐ 548 |
 | **Language** | Python |
 | **Source** | [mcp-server-motherduck](https://github.com/motherduckdb/mcp-server-motherduck) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

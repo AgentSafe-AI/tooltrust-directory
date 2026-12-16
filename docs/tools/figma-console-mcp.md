@@ -8,12 +8,12 @@
 | **Risk Score** | 25 |
 | **Version** | `2.5.2` |
 | **Vendor** | southleft |
-| **Stars** | ⭐ 3594 |
+| **Stars** | ⭐ 3611 |
 | **npm Package** | `figma-console-mcp` |
-| **npm Downloads (30d)** | 141.7k |
+| **npm Downloads (30d)** | 147.0k |
 | **Language** | TypeScript |
 | **Source** | [figma-console-mcp](https://github.com/southleft/figma-console-mcp) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

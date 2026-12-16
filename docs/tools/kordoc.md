@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `4.25.86` |
+| **Version** | `4.25.92` |
 | **Vendor** | chrisryugj |
-| **Stars** | ⭐ 3326 |
+| **Stars** | ⭐ 3343 |
 | **npm Package** | `kordoc` |
-| **npm Downloads (30d)** | 427.4k |
+| **npm Downloads (30d)** | 433.7k |
 | **Language** | TypeScript |
 | **Source** | [kordoc](https://github.com/chrisryugj/kordoc) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

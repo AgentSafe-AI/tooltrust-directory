@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `3.47.0` |
 | **Vendor** | FlorianBruniaux |
-| **Stars** | ⭐ 7695 |
+| **Stars** | ⭐ 7715 |
 | **Language** | Python |
 | **Source** | [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

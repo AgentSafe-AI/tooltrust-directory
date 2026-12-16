@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 5414 |
 | **Language** | Python |
 | **Source** | [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -1,16 +1,16 @@
 {
   "tool_id": "mcp-searxng",
-  "version": "2.13.0",
+  "version": "2.14.0",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-14T11:54:13.767379577Z",
+  "scan_date": "2026-12-16T10:52:34.704419117Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/ihor-sokoliuk/mcp-searxng",
   "category": "Developer Tools",
   "vendor": "ihor-sokoliuk",
-  "stars": 1419,
+  "stars": 1420,
   "npm_package": "mcp-searxng",
-  "npm_downloads_monthly": 59969,
+  "npm_downloads_monthly": 61062,
   "license": "MIT",
   "language": "TypeScript",
   "description": "Private web search for AI assistants via SearXNG — supports Claude, Cursor, and any MCP client",
@@ -27,7 +27,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 12 properties (threshold: 10)",
+      "description": "input schema exposes 14 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "searxng_web_search"
     },
@@ -115,7 +115,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 11 properties (threshold: 10)",
+      "description": "input schema exposes 13 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "reverse_image_search"
     },
@@ -162,8 +162,12 @@
       "destinations": [
         "hardcoded domain: categories.available",
         "hardcoded domain: categories.common",
+        "hardcoded domain: docs.python.org",
         "hardcoded domain: engines.available.enabled",
-        "hardcoded domain: engines.common.enabled"
+        "hardcoded domain: engines.common.enabled",
+        "hardcoded domain: example.org",
+        "hardcoded domain: github.com",
+        "hardcoded domain: pinterest.com"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -213,8 +217,12 @@
         "dynamic URL input (image_url)",
         "hardcoded domain: categories.available",
         "hardcoded domain: categories.common",
+        "hardcoded domain: docs.python.org",
         "hardcoded domain: engines.available.enabled",
-        "hardcoded domain: engines.common.enabled"
+        "hardcoded domain: engines.common.enabled",
+        "hardcoded domain: example.org",
+        "hardcoded domain: github.com",
+        "hardcoded domain: pinterest.com"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -1273,6 +1281,12 @@
     },
     {
       "scan_date": "2026-12-12T13:15:46Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "2.13.0"
+    },
+    {
+      "scan_date": "2026-12-14T11:54:13Z",
       "grade": "A",
       "risk_score": 4,
       "version": "2.13.0"

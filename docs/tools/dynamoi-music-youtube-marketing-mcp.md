@@ -18,7 +18,7 @@ Docs: https://dynamoi.com/docs/mcp-server
 | **Version** | `smithery` |
 | **Vendor** | Smithery |
 | **Source** | [dynamoi-music-youtube-marketing-mcp](https://smithery.ai/server/dynamoi/music-youtube-marketing-mcp) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

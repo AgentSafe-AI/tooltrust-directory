@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `tunnel@0.2.0` |
 | **Vendor** | speakeasy-api |
-| **Stars** | ⭐ 282 |
+| **Stars** | ⭐ 288 |
 | **npm Package** | `@gram/workspace` |
 | **Language** | Go |
 | **Source** | [gram](https://github.com/speakeasy-api/gram) |

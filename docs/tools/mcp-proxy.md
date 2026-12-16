@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.8.0` |
 | **Vendor** | tbxark |
-| **Stars** | ⭐ 755 |
+| **Stars** | ⭐ 757 |
 | **Language** | Go |
 | **Source** | [mcp-proxy](https://github.com/tbxark/mcp-proxy) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `release-candidate` |
 | **Vendor** | activepieces |
-| **Stars** | ⭐ 26087 |
+| **Stars** | ⭐ 26130 |
 | **npm Package** | `activepieces` |
-| **npm Downloads (30d)** | 238 |
+| **npm Downloads (30d)** | 254 |
 | **Language** | TypeScript |
 | **Source** | [activepieces](https://github.com/activepieces/activepieces) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

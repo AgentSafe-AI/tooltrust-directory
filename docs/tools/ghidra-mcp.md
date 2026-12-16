@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `7.1.0` |
 | **Vendor** | bethington |
-| **Stars** | ⭐ 6498 |
+| **Stars** | ⭐ 6502 |
 | **Language** | Java |
 | **Source** | [ghidra-mcp](https://github.com/bethington/ghidra-mcp) |
 | **Scan Date** | 2026-12-14 |

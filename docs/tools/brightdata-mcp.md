@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `5.0.0` |
+| **Version** | `5.1.0` |
 | **Vendor** | brightdata |
-| **Stars** | ⭐ 2805 |
+| **Stars** | ⭐ 2807 |
 | **npm Package** | `@brightdata/mcp` |
-| **npm Downloads (30d)** | 67.8k |
+| **npm Downloads (30d)** | 68.6k |
 | **Language** | JavaScript |
 | **Source** | [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
@@ -575,7 +575,7 @@ Review and remediate the identified issue.
 **Severity:** Info
 
 **Description:**
-declared capabilities: filesystem access, database access
+declared capabilities: database access
 
 **Recommendation:**
 Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.

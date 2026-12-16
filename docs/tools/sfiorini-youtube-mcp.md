@@ -13,7 +13,7 @@ Surface channel and playlist insights quickly by listing items and details.
 | **Version** | `smithery` |
 | **Vendor** | Smithery |
 | **Source** | [sfiorini-youtube-mcp](https://smithery.ai/server/sfiorini/youtube-mcp) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

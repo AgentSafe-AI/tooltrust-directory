@@ -8,11 +8,11 @@
 | **Risk Score** | 17 |
 | **Version** | `2.11.11` |
 | **Vendor** | koala73 |
-| **Stars** | ⭐ 94618 |
+| **Stars** | ⭐ 95116 |
 | **npm Package** | `world-monitor` |
 | **Language** | TypeScript |
 | **Source** | [worldmonitor](https://github.com/koala73/worldmonitor) |
-| **Scan Date** | 2026-12-14 |
+| **Scan Date** | 2026-12-16 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
