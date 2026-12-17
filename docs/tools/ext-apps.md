@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 0 |
-| **Version** | `2.1.0` |
+| **Version** | `2.2.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 3257 |
+| **Stars** | ⭐ 3260 |
 | **npm Package** | `@modelcontextprotocol/ext-apps` |
-| **npm Downloads (30d)** | 51.2M |
+| **npm Downloads (30d)** | 52.4M |
 | **Language** | TypeScript |
 | **Source** | [ext-apps](https://github.com/modelcontextprotocol/ext-apps) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

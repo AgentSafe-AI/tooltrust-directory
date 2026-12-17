@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `1.4.0` |
 | **Vendor** | 1jehuang |
-| **Stars** | ⭐ 22360 |
+| **Stars** | ⭐ 22656 |
 | **Language** | Rust |
 | **Source** | [jcode](https://github.com/1jehuang/jcode) |
 | **Scan Date** | 2026-12-07 |

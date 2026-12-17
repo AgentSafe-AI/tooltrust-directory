@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.8.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 92927 |
+| **Stars** | ⭐ 92947 |
 | **npm Package** | `@modelcontextprotocol/server-brave-search` |
-| **npm Downloads (30d)** | 102.0k |
+| **npm Downloads (30d)** | 101.7k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

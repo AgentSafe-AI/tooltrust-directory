@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.3.1` |
 | **Vendor** | agentscope-ai |
-| **Stars** | ⭐ 38415 |
+| **Stars** | ⭐ 38435 |
 | **Language** | Python |
 | **Source** | [qwenpaw](https://github.com/agentscope-ai/QwenPaw) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

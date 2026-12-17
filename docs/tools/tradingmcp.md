@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.8.0` |
 | **Vendor** | atilaahmettaner |
-| **Stars** | ⭐ 5414 |
+| **Stars** | ⭐ 5415 |
 | **Language** | Python |
 | **Source** | [tradingmcp](https://github.com/atilaahmettaner/tradingmcp) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

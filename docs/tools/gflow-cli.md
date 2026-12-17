@@ -8,10 +8,10 @@
 | **Risk Score** | 4 |
 | **Version** | `0.119.0` |
 | **Vendor** | ffroliva |
-| **Stars** | ⭐ 2318 |
+| **Stars** | ⭐ 2343 |
 | **Language** | Python |
 | **Source** | [gflow-cli](https://github.com/ffroliva/gflow-cli) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

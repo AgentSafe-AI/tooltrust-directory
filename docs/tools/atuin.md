@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `weekly` |
 | **Vendor** | atuinsh |
-| **Stars** | ⭐ 32982 |
+| **Stars** | ⭐ 32995 |
 | **Language** | Rust |
 | **Source** | [atuin](https://github.com/atuinsh/atuin) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

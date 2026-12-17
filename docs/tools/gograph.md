@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 236 |
 | **Language** | Go |
 | **Source** | [gograph](https://github.com/ozgurcd/gograph) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

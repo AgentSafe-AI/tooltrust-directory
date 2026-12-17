@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `8.0.4` |
 | **Vendor** | samugit83 |
-| **Stars** | ⭐ 3748 |
+| **Stars** | ⭐ 3811 |
 | **Language** | Python |
 | **Source** | [redamon](https://github.com/samugit83/redamon) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

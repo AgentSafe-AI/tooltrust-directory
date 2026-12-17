@@ -8,11 +8,11 @@
 | **Risk Score** | 2 |
 | **Version** | `4.2.10` |
 | **Vendor** | PrefectHQ |
-| **Stars** | ⭐ 29015 |
+| **Stars** | ⭐ 29032 |
 | **npm Package** | `fastmcp-workspace` |
 | **Language** | Python |
 | **Source** | [fastmcp](https://github.com/PrefectHQ/fastmcp) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

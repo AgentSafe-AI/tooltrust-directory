@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `4.2.5` |
 | **Vendor** | Flux159 |
-| **Stars** | ⭐ 1621 |
+| **Stars** | ⭐ 1622 |
 | **npm Package** | `mcp-server-kubernetes` |
-| **npm Downloads (30d)** | 120.7k |
+| **npm Downloads (30d)** | 121.8k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -6,10 +6,10 @@
 | **Risk Score** | 0 |
 | **Version** | `sha-8b465de2f3a6` |
 | **Vendor** | jgraph |
-| **Stars** | ⭐ 5992 |
+| **Stars** | ⭐ 5993 |
 | **Language** | JavaScript |
 | **Source** | [drawio-mcp](https://github.com/jgraph/drawio-mcp) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

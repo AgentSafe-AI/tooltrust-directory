@@ -8,12 +8,12 @@
 | **Risk Score** | 17 |
 | **Version** | `0.3.6` |
 | **Vendor** | wonderwhy-er |
-| **Stars** | ⭐ 10621 |
+| **Stars** | ⭐ 10631 |
 | **npm Package** | `@wonderwhy-er/desktop-commander` |
 | **npm Downloads (30d)** | 5.0M |
 | **Language** | JavaScript |
 | **Source** | [desktopcommandermcp](https://github.com/wonderwhy-er/DesktopCommanderMCP) |
-| **Scan Date** | 2026-12-16 |
+| **Scan Date** | 2026-12-17 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
