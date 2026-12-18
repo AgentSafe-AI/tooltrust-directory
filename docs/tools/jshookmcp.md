@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.4.9` |
 | **Vendor** | vmoranv |
-| **Stars** | ⭐ 2172 |
+| **Stars** | ⭐ 2175 |
 | **npm Package** | `@jshookmcp/jshook` |
-| **npm Downloads (30d)** | 6.6k |
+| **npm Downloads (30d)** | 6.0k |
 | **Language** | TypeScript |
 | **Source** | [jshookmcp](https://github.com/vmoranv/jshookmcp) |
-| **Scan Date** | 2026-12-08 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `2.4.4` |
+| **Version** | `2.4.5` |
 | **Vendor** | JerBouma |
-| **Stars** | ⭐ 5634 |
+| **Stars** | ⭐ 5637 |
 | **Language** | Python |
 | **Source** | [financetoolkit](https://github.com/JerBouma/FinanceToolkit) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

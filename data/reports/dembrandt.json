@@ -1,0 +1,70 @@
+{
+  "tool_id": "dembrandt",
+  "version": "0.49.0",
+  "grade": "I",
+  "risk_score": 0,
+  "scan_date": "2026-12-18T03:27:09Z",
+  "scanner": "tooltrust-scanner/v0.3.20",
+  "source_url": "https://github.com/dembrandt/dembrandt",
+  "category": "Developer Tools",
+  "vendor": "dembrandt",
+  "stars": 4319,
+  "npm_package": "dembrandt",
+  "npm_downloads_monthly": 80354,
+  "license": "MIT",
+  "language": "TypeScript",
+  "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+  "findings": [
+    {
+      "id": "AS-018",
+      "severity": "Info",
+      "title": "Embedded MCP Server Detected",
+      "description": "Embedded MCP server detected in typescript source, but tool enumeration was not possible. Manual review is required for auth, scope, and input validation.",
+      "recommendation": "Source-level MCP SDK usage was detected, but tools could not be enumerated statically. Run a sandboxed live scan if possible and manually review auth, scope, and input validation before trusting this server.",
+      "metadata": {
+        "evidence": [
+          {
+            "kind": "import",
+            "line": 64,
+            "snippet": "\"@modelcontextprotocol/sdk",
+            "file": "mcp-server.ts",
+            "language": "typescript"
+          },
+          {
+            "kind": "init",
+            "line": 336,
+            "snippet": "new McpServer(",
+            "file": "mcp-server.ts",
+            "language": "typescript"
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "info": 1
+  },
+  "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
+  "scan_incomplete": true,
+  "has_embedded_mcp": true,
+  "embedded_mcp_evidence": [
+    {
+      "kind": "import",
+      "line": 64,
+      "snippet": "\"@modelcontextprotocol/sdk",
+      "file": "mcp-server.ts",
+      "language": "typescript"
+    },
+    {
+      "kind": "init",
+      "line": 336,
+      "snippet": "new McpServer(",
+      "file": "mcp-server.ts",
+      "language": "typescript"
+    }
+  ]
+}

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.8.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 92947 |
+| **Stars** | ⭐ 92978 |
 | **npm Package** | `@modelcontextprotocol/server-sequential-thinking` |
-| **npm Downloads (30d)** | 900.7k |
+| **npm Downloads (30d)** | 896.3k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-sequential-thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

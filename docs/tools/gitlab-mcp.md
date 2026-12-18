@@ -1,19 +1,19 @@
 # 🟢 gitlab-mcp
 
-> MCP server for GitLab: 288 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API
+> MCP server for GitLab: 294 tools for projects, MRs, issues, pipelines, wikis and more via the GitLab REST/GraphQL API
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `3.3.1` |
+| **Version** | `3.4.1` |
 | **Vendor** | zereight |
-| **Stars** | ⭐ 2161 |
+| **Stars** | ⭐ 2160 |
 | **npm Package** | `@zereight/mcp-gitlab` |
-| **npm Downloads (30d)** | 791.2k |
+| **npm Downloads (30d)** | 799.5k |
 | **Language** | TypeScript |
 | **Source** | [gitlab-mcp](https://github.com/zereight/gitlab-mcp) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

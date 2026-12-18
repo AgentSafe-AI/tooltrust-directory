@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `win-smoke-dev-28911386222` |
 | **Vendor** | different-ai |
-| **Stars** | ⭐ 24802 |
+| **Stars** | ⭐ 24812 |
 | **npm Package** | `@different-ai/openwork-workspace` |
 | **Language** | TypeScript |
 | **Source** | [openwork](https://github.com/different-ai/openwork) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

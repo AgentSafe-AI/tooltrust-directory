@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `2.14.0` |
 | **Vendor** | NVIDIA |
-| **Stars** | ⭐ 29903 |
+| **Stars** | ⭐ 29973 |
 | **npm Package** | `skillspector-pi` |
 | **Language** | Python |
 | **Source** | [skillspector](https://github.com/NVIDIA/SkillSpector) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

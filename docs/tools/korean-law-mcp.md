@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 4 |
-| **Version** | `4.15.44` |
+| **Version** | `4.15.55` |
 | **Vendor** | chrisryugj |
-| **Stars** | ⭐ 2980 |
+| **Stars** | ⭐ 3016 |
 | **npm Package** | `korean-law-mcp` |
-| **npm Downloads (30d)** | 36.1k |
+| **npm Downloads (30d)** | 49.4k |
 | **Language** | TypeScript |
 | **Source** | [korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) |
-| **Scan Date** | 2026-12-09 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

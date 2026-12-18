@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `wizard@10.0.0` |
 | **Vendor** | getsentry |
-| **Stars** | ⭐ 1001 |
+| **Stars** | ⭐ 1003 |
 | **npm Package** | `sentry-mcp` |
-| **npm Downloads (30d)** | 136 |
+| **npm Downloads (30d)** | 140 |
 | **Language** | TypeScript |
 | **Source** | [sentry-mcp](https://github.com/getsentry/toolkit) |
-| **Scan Date** | 2026-12-17 |
+| **Scan Date** | 2026-12-18 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

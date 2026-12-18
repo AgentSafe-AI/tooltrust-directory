@@ -1,16 +1,16 @@
 {
   "tool_id": "chrome-devtools-mcp",
-  "version": "chrome-devtools-mcp-v1.16.0",
+  "version": "chrome-devtools-mcp-v1.17.0",
   "grade": "C",
   "risk_score": 27,
-  "scan_date": "2026-12-17T04:03:08.617068089Z",
+  "scan_date": "2026-12-18T03:23:38.354505508Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
   "category": "Developer Tools",
   "vendor": "ChromeDevTools",
-  "stars": 63823,
+  "stars": 63880,
   "npm_package": "chrome-devtools-mcp",
-  "npm_downloads_monthly": 12907323,
+  "npm_downloads_monthly": 13066577,
   "license": "BSD-3-Clause",
   "language": "TypeScript",
   "description": "Chrome DevTools for coding agents",
@@ -280,6 +280,30 @@
       "tool_name": "open_devtools"
     },
     {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: network access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "performance_analyze_custom_track"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
+      "tool_name": "performance_analyze_custom_track"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "performance_analyze_custom_track"
+    },
+    {
       "id": "AS-014",
       "severity": "Info",
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
@@ -508,8 +532,8 @@
     "critical": 1,
     "high": 0,
     "medium": 0,
-    "low": 7,
-    "info": 53
+    "low": 8,
+    "info": 55
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -533,6 +557,7 @@
     "navigate_page",
     "new_page",
     "open_devtools",
+    "performance_analyze_custom_track",
     "performance_analyze_insight",
     "performance_start_trace",
     "performance_stop_trace",
@@ -738,6 +763,20 @@
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
     },
     {
+      "tool_name": "performance_analyze_custom_track",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "uses_network"
+      ],
+      "destinations": [
+        "hardcoded domain: console.timeStamp",
+        "hardcoded domain: performance.measure"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
       "tool_name": "performance_analyze_insight",
       "action": "ALLOW",
       "grade": "A",
@@ -875,9 +914,6 @@
       "grade": "A",
       "behavior": [
         "reads_files"
-      ],
-      "destinations": [
-        "dynamic email recipient (selector)"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -2506,6 +2542,12 @@
     },
     {
       "scan_date": "2026-12-16T10:45:03Z",
+      "grade": "C",
+      "risk_score": 27,
+      "version": "chrome-devtools-mcp-v1.16.0"
+    },
+    {
+      "scan_date": "2026-12-17T04:03:08Z",
       "grade": "C",
       "risk_score": 27,
       "version": "chrome-devtools-mcp-v1.16.0"
