@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.3` |
 | **Vendor** | pascalorg |
-| **Stars** | ⭐ 26294 |
+| **Stars** | ⭐ 26354 |
 | **npm Package** | `editor` |
 | **npm Downloads (30d)** | 1.9M |
 | **Language** | TypeScript |
 | **Source** | [editor](https://github.com/pascalorg/editor) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

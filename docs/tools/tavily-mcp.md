@@ -8,12 +8,12 @@
 | **Risk Score** | 4 |
 | **Version** | `0.2.23` |
 | **Vendor** | tavily-ai |
-| **Stars** | ⭐ 2531 |
+| **Stars** | ⭐ 2532 |
 | **npm Package** | `tavily-mcp` |
-| **npm Downloads (30d)** | 93.0k |
+| **npm Downloads (30d)** | 93.1k |
 | **Language** | TypeScript |
 | **Source** | [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

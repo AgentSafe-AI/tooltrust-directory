@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `3.1` |
 | **Vendor** | bojieli |
-| **Stars** | ⭐ 61704 |
+| **Stars** | ⭐ 61756 |
 | **Language** | Python |
 | **Source** | [ai-agent-book](https://github.com/bojieli/ai-agent-book) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

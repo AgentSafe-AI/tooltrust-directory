@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2026.12.20261216105624` |
 | **Vendor** | awslabs |
-| **Stars** | ⭐ 10039 |
+| **Stars** | ⭐ 10040 |
 | **Language** | Python |
 | **Source** | [mcp](https://github.com/awslabs/mcp) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

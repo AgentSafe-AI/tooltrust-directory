@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `5.0.0` |
 | **Vendor** | BlackSnufkin |
-| **Stars** | ⭐ 1594 |
+| **Stars** | ⭐ 1601 |
 | **Language** | YARA |
 | **Source** | [litterbox](https://github.com/BlackSnufkin/LitterBox) |
 | **Scan Date** | 2026-10-15 |

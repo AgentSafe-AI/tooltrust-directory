@@ -1,14 +1,14 @@
 {
   "tool_id": "ai-engineering-from-scratch",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "grade": "A",
-  "risk_score": 2,
-  "scan_date": "2026-12-18T03:23:33.815415491Z",
+  "risk_score": 0,
+  "scan_date": "2026-12-19T03:16:50.132795397Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
   "category": "Developer Tools",
   "vendor": "rohitg00",
-  "stars": 83499,
+  "stars": 83609,
   "npm_package": "ai-engineering-from-scratch-site",
   "license": "MIT",
   "language": "Python",
@@ -18,9 +18,9 @@
       "id": "AS-007",
       "severity": "Info",
       "title": "INSUFFICIENT_TOOL_DATA",
-      "description": "Tool 'Read' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
+      "description": "Tool 'claim_status' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Read"
+      "tool_name": "claim_status"
     },
     {
       "id": "AS-014",
@@ -28,31 +28,15 @@
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Read"
-    },
-    {
-      "id": "AS-002",
-      "severity": "Info",
-      "title": "Excessive Permission Surface",
-      "description": "declared capabilities: network access",
-      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
-      "tool_name": "Search"
+      "tool_name": "claim_status"
     },
     {
       "id": "AS-007",
       "severity": "Info",
       "title": "INSUFFICIENT_TOOL_DATA",
-      "description": "Tool 'Search' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
+      "description": "Tool 'currency_convert' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Search"
-    },
-    {
-      "id": "AS-011",
-      "severity": "Low",
-      "title": "DoS Resilience — Missing Rate Limit / Timeout",
-      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
-      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
-      "tool_name": "Search"
+      "tool_name": "currency_convert"
     },
     {
       "id": "AS-014",
@@ -60,15 +44,15 @@
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Search"
+      "tool_name": "currency_convert"
     },
     {
       "id": "AS-007",
       "severity": "Info",
       "title": "INSUFFICIENT_TOOL_DATA",
-      "description": "Tool 'RunFocusedTests' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
+      "description": "Tool 'bulk_reconcile' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "RunFocusedTests"
+      "tool_name": "bulk_reconcile"
     },
     {
       "id": "AS-014",
@@ -76,90 +60,39 @@
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "RunFocusedTests"
-    },
-    {
-      "id": "AS-007",
-      "severity": "Info",
-      "title": "INSUFFICIENT_TOOL_DATA",
-      "description": "Tool 'Computer' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
-      "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Computer"
-    },
-    {
-      "id": "AS-014",
-      "severity": "Info",
-      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
-      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
-      "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Computer"
-    },
-    {
-      "id": "AS-007",
-      "severity": "Info",
-      "title": "INSUFFICIENT_TOOL_DATA",
-      "description": "Tool 'Edit' has no description - agents cannot reason about its purpose, and static analysis coverage is limited",
-      "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Edit"
-    },
-    {
-      "id": "AS-014",
-      "severity": "Info",
-      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
-      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
-      "recommendation": "Review and remediate the identified issue.",
-      "tool_name": "Edit"
+      "tool_name": "bulk_reconcile"
     }
   ],
   "summary": {
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 1,
-    "info": 11
+    "low": 0,
+    "info": 6
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
-    "Computer",
-    "Edit",
-    "Read",
-    "RunFocusedTests",
-    "Search"
+    "bulk_reconcile",
+    "claim_status",
+    "currency_convert"
   ],
   "tool_contexts": [
     {
-      "tool_name": "Read",
+      "tool_name": "claim_status",
       "action": "ALLOW",
       "grade": "A",
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     },
     {
-      "tool_name": "Search",
-      "action": "ALLOW",
-      "grade": "A",
-      "behavior": [
-        "uses_network"
-      ],
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
-    },
-    {
-      "tool_name": "RunFocusedTests",
+      "tool_name": "currency_convert",
       "action": "ALLOW",
       "grade": "A",
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
     },
     {
-      "tool_name": "Computer",
-      "action": "ALLOW",
-      "grade": "A",
-      "dependency_visibility": "No dependency data",
-      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
-    },
-    {
-      "tool_name": "Edit",
+      "tool_name": "bulk_reconcile",
       "action": "ALLOW",
       "grade": "A",
       "dependency_visibility": "No dependency data",
@@ -925,6 +858,12 @@
     },
     {
       "scan_date": "2026-12-17T04:03:01Z",
+      "grade": "A",
+      "risk_score": 2,
+      "version": "2026.12.1"
+    },
+    {
+      "scan_date": "2026-12-18T03:23:33Z",
       "grade": "A",
       "risk_score": 2,
       "version": "2026.12.1"

@@ -1,14 +1,14 @@
 {
   "tool_id": "gflow-cli",
-  "version": "0.119.0",
+  "version": "0.120.0",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-18T03:27:47.763754145Z",
+  "scan_date": "2026-12-19T03:22:56.26151694Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/ffroliva/gflow-cli",
   "category": "Developer Tools",
   "vendor": "ffroliva",
-  "stars": 2370,
+  "stars": 2402,
   "license": "MIT",
   "language": "Python",
   "description": "gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
@@ -25,7 +25,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 18 properties (threshold: 10)",
+      "description": "input schema exposes 19 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "gflow_generate_image"
     },
@@ -633,8 +633,16 @@
       "id": "AS-002",
       "severity": "Info",
       "title": "Excessive Permission Surface",
-      "description": "declared capabilities: filesystem access",
+      "description": "declared capabilities: network access, filesystem access",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "gflow_generate_audio"
+    },
+    {
+      "id": "AS-011",
+      "severity": "Low",
+      "title": "DoS Resilience — Missing Rate Limit / Timeout",
+      "description": "tool performs network or execution operations but declares no rate-limit, timeout, or retry configuration",
+      "recommendation": "Declare explicit rate-limit, timeout, and retry configuration for all network and execution tools. Implement exponential back-off and surface resource state to the calling agent.",
       "tool_name": "gflow_generate_audio"
     },
     {
@@ -644,6 +652,22 @@
       "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
       "recommendation": "Review and remediate the identified issue.",
       "tool_name": "gflow_generate_audio"
+    },
+    {
+      "id": "AS-002",
+      "severity": "Info",
+      "title": "Excessive Permission Surface",
+      "description": "declared capabilities: filesystem access",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "gflow_svg_to_pptx"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "Tool did not expose metadata.dependencies or repo_url, so supply-chain coverage is limited.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "gflow_svg_to_pptx"
     },
     {
       "id": "AS-002",
@@ -786,8 +810,8 @@
     "critical": 0,
     "high": 0,
     "medium": 0,
-    "low": 21,
-    "info": 75
+    "low": 22,
+    "info": 77
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -822,6 +846,7 @@
     "gflow_media_trash",
     "gflow_movie_run",
     "gflow_narrate",
+    "gflow_svg_to_pptx",
     "gflow_upscale_image",
     "gflow_upscale_video",
     "gflow_usage_stats",
@@ -1015,7 +1040,6 @@
       "action": "ALLOW",
       "grade": "A",
       "behavior": [
-        "executes_commands",
         "uses_network",
         "writes_files"
       ],
@@ -1202,10 +1226,21 @@
       "action": "ALLOW",
       "grade": "A",
       "behavior": [
+        "uses_network",
         "writes_files"
       ],
       "destinations": [
         "hardcoded domain: manifest.json"
+      ],
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
+    },
+    {
+      "tool_name": "gflow_svg_to_pptx",
+      "action": "ALLOW",
+      "grade": "A",
+      "behavior": [
+        "writes_files"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server."
@@ -1347,6 +1382,12 @@
     },
     {
       "scan_date": "2026-12-17T04:08:43Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.119.0"
+    },
+    {
+      "scan_date": "2026-12-18T03:27:47Z",
       "grade": "A",
       "risk_score": 4,
       "version": "0.119.0"

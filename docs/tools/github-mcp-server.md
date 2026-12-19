@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.4.1` |
 | **Vendor** | github |
-| **Stars** | ⭐ 35353 |
+| **Stars** | ⭐ 35378 |
 | **Language** | Go |
 | **Source** | [github-mcp-server](https://github.com/github/github-mcp-server) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

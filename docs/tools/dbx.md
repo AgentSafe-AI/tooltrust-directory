@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `0.6.84-beta.20261217.1` |
+| **Version** | `0.6.84-beta.20261218.1` |
 | **Vendor** | t8y2 |
-| **Stars** | ⭐ 33808 |
+| **Stars** | ⭐ 33927 |
 | **npm Package** | `dbx` |
-| **npm Downloads (30d)** | 46 |
+| **npm Downloads (30d)** | 47 |
 | **Language** | Rust |
 | **Source** | [dbx](https://github.com/t8y2/dbx) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

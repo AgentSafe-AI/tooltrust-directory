@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.1.2` |
 | **Vendor** | kimtaeyoon83 |
-| **Stars** | ⭐ 616 |
+| **Stars** | ⭐ 617 |
 | **npm Package** | `@kimtaeyoon83/mcp-server-youtube-transcript` |
-| **npm Downloads (30d)** | 6.6k |
+| **npm Downloads (30d)** | 6.7k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-youtube-transcript](https://github.com/kimtaeyoon83/mcp-server-youtube-transcript) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

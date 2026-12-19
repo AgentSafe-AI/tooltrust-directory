@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `2.4.5` |
 | **Vendor** | JerBouma |
-| **Stars** | ⭐ 5637 |
+| **Stars** | ⭐ 5639 |
 | **Language** | Python |
 | **Source** | [financetoolkit](https://github.com/JerBouma/FinanceToolkit) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -12,7 +12,7 @@
 | **npm Package** | `groovesheet-plugins` |
 | **Language** | Python |
 | **Source** | [groovesheet-plugins](https://github.com/groovesheet/groovesheet-plugins) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

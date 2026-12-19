@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.8.7` |
 | **Vendor** | DaxianLee |
-| **Stars** | ⭐ 1544 |
+| **Stars** | ⭐ 1549 |
 | **npm Package** | `cocos-mcp-server` |
-| **npm Downloads (30d)** | 114 |
+| **npm Downloads (30d)** | 116 |
 | **Language** | TypeScript |
 | **Source** | [cocos-mcp-server](https://github.com/DaxianLee/cocos-mcp-server) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -10,10 +10,10 @@
 | **Vendor** | alibaba |
 | **Stars** | ⭐ 29801 |
 | **npm Package** | `root` |
-| **npm Downloads (30d)** | 21.6k |
+| **npm Downloads (30d)** | 21.2k |
 | **Language** | TypeScript |
 | **Source** | [page-agent](https://github.com/alibaba/page-agent) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

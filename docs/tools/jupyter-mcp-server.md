@@ -8,10 +8,10 @@
 | **Risk Score** | 25 |
 | **Version** | `2.2.7` |
 | **Vendor** | datalayer |
-| **Stars** | ⭐ 1348 |
+| **Stars** | ⭐ 1349 |
 | **Language** | Python |
 | **Source** | [jupyter-mcp-server](https://github.com/datalayer/jupyter-mcp-server) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2` |
 | **Vendor** | n8n-io |
-| **Stars** | ⭐ 214492 |
+| **Stars** | ⭐ 214611 |
 | **npm Package** | `n8n-monorepo` |
-| **npm Downloads (30d)** | 67 |
+| **npm Downloads (30d)** | 107 |
 | **Language** | TypeScript |
 | **Source** | [n8n](https://github.com/n8n-io/n8n) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
@@ -143,7 +143,7 @@ Tool requests broad permissions (exec/fs/network). Validate input parameters usi
 **Severity:** Info
 
 **Description:**
-input parameter "credentialSlot" accepts a credential (informational; not evidence of insecure handling)
+input parameter "credentialType" accepts a credential (informational; not evidence of insecure handling)
 
 **Recommendation:**
 Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.
@@ -155,7 +155,7 @@ Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1
 **Severity:** Info
 
 **Description:**
-input parameter "credentialType" accepts a credential (informational; not evidence of insecure handling)
+input parameter "credentialSlot" accepts a credential (informational; not evidence of insecure handling)
 
 **Recommendation:**
 Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.

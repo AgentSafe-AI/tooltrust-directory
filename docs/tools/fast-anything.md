@@ -1,19 +1,19 @@
 # 🟢 fast-anything
 
-> Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+> Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `3.1.0` |
+| **Version** | `3.1.1` |
 | **Vendor** | EL4CTEO |
-| **Stars** | ⭐ 7794 |
+| **Stars** | ⭐ 7897 |
 | **npm Package** | `@el4cteo/fast-anything` |
-| **npm Downloads (30d)** | 14.3k |
+| **npm Downloads (30d)** | 14.6k |
 | **Language** | Rust |
 | **Source** | [fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-19 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

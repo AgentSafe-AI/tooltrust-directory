@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.1.1` |
 | **Vendor** | jinzcdev |
-| **Stars** | ⭐ 290 |
+| **Stars** | ⭐ 289 |
 | **npm Package** | `@jinzcdev/markmap-mcp-server` |
 | **npm Downloads (30d)** | 1.3k |
 | **Language** | TypeScript |
