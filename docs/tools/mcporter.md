@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.12.4` |
 | **Vendor** | openclaw |
-| **Stars** | ⭐ 5149 |
+| **Stars** | ⭐ 5176 |
 | **npm Package** | `mcporter` |
 | **npm Downloads (30d)** | 1.2M |
 | **Language** | TypeScript |

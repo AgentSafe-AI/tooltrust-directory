@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.7.0` |
 | **Vendor** | makenotion |
-| **Stars** | ⭐ 4756 |
+| **Stars** | ⭐ 4757 |
 | **npm Package** | `@notionhq/notion-mcp-server` |
 | **npm Downloads (30d)** | 1.7M |
 | **Language** | TypeScript |
 | **Source** | [notion-mcp-server](https://github.com/makenotion/notion-mcp-server) |
-| **Scan Date** | 2026-12-19 |
+| **Scan Date** | 2026-12-20 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

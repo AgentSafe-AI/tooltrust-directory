@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `wa-helper-v0.2.3` |
 | **Vendor** | osaurus-ai |
-| **Stars** | ⭐ 8315 |
+| **Stars** | ⭐ 8322 |
 | **Language** | Swift |
 | **Source** | [osaurus](https://github.com/osaurus-ai/osaurus) |
-| **Scan Date** | 2026-12-19 |
+| **Scan Date** | 2026-12-20 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

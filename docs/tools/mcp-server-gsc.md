@@ -8,7 +8,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.3.0` |
 | **Vendor** | ahonn |
-| **Stars** | ⭐ 291 |
+| **Stars** | ⭐ 296 |
 | **npm Package** | `mcp-server-gsc` |
 | **npm Downloads (30d)** | 31.9k |
 | **Language** | TypeScript |

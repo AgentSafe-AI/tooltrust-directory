@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.9.1` |
 | **Vendor** | highflame-ai |
-| **Stars** | ⭐ 101 |
+| **Stars** | ⭐ 102 |
 | **Language** | Rust |
 | **Source** | [ramparts](https://github.com/highflame-ai/ramparts) |
-| **Scan Date** | 2026-12-19 |
+| **Scan Date** | 2026-12-20 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.2.1` |
 | **Vendor** | alioshr |
-| **Stars** | ⭐ 926 |
+| **Stars** | ⭐ 925 |
 | **npm Package** | `@allpepper/memory-bank-mcp` |
 | **npm Downloads (30d)** | 2.2k |
 | **Language** | TypeScript |

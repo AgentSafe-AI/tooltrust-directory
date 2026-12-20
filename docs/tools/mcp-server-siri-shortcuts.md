@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `1.1.0` |
 | **Vendor** | dvcrn |
-| **Stars** | ⭐ 196 |
+| **Stars** | ⭐ 199 |
 | **npm Package** | `mcp-server-siri-shortcuts` |
 | **npm Downloads (30d)** | 521 |
 | **Language** | TypeScript |

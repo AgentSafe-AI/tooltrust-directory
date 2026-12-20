@@ -8,12 +8,12 @@
 | **Risk Score** | 27 |
 | **Version** | `chrome-devtools-mcp-v1.17.0` |
 | **Vendor** | ChromeDevTools |
-| **Stars** | ⭐ 63935 |
+| **Stars** | ⭐ 63970 |
 | **npm Package** | `chrome-devtools-mcp` |
-| **npm Downloads (30d)** | 13.4M |
+| **npm Downloads (30d)** | 13.8M |
 | **Language** | TypeScript |
 | **Source** | [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
-| **Scan Date** | 2026-12-19 |
+| **Scan Date** | 2026-12-20 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 27 |
 | **Version** | `2.1.2` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 2194 |
+| **Stars** | ⭐ 2203 |
 | **npm Package** | `@anthropic-ai/mcpb` |
 | **npm Downloads (30d)** | 588.5k |
 | **Language** | TypeScript |

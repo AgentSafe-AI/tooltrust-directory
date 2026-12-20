@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.1.14` |
 | **Vendor** | mcpjungle |
-| **Stars** | ⭐ 1649 |
+| **Stars** | ⭐ 1663 |
 | **Language** | Go |
 | **Source** | [mcpjungle](https://github.com/mcpjungle/MCPJungle) |
 | **Scan Date** | 2026-12-08 |

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.2.0` |
 | **Vendor** | marcopesani |
-| **Stars** | ⭐ 171 |
+| **Stars** | ⭐ 172 |
 | **npm Package** | `serper-search-scrape-mcp-server` |
 | **npm Downloads (30d)** | 9.8k |
 | **Language** | TypeScript |

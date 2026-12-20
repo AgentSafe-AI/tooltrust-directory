@@ -8,7 +8,7 @@
 | **Risk Score** | 4 |
 | **Version** | `2.6.13` |
 | **Vendor** | sbroenne |
-| **Stars** | ⭐ 992 |
+| **Stars** | ⭐ 998 |
 | **npm Package** | `excelmcp` |
 | **Language** | C# |
 | **Source** | [mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) |

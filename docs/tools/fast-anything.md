@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `3.1.1` |
 | **Vendor** | EL4CTEO |
-| **Stars** | ⭐ 7897 |
+| **Stars** | ⭐ 7963 |
 | **npm Package** | `@el4cteo/fast-anything` |
-| **npm Downloads (30d)** | 14.6k |
+| **npm Downloads (30d)** | 15.3k |
 | **Language** | Rust |
 | **Source** | [fast-anything](https://github.com/EL4CTEO/fast-anything) |
-| **Scan Date** | 2026-12-19 |
+| **Scan Date** | 2026-12-20 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

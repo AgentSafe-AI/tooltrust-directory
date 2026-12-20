@@ -8,7 +8,7 @@
 | **Risk Score** | 27 |
 | **Version** | `workers-observability@0.6.0` |
 | **Vendor** | cloudflare |
-| **Stars** | ⭐ 4542 |
+| **Stars** | ⭐ 4549 |
 | **npm Package** | `@cloudflare/mcp-server-cloudflare` |
 | **npm Downloads (30d)** | 12.3k |
 | **Language** | TypeScript |
