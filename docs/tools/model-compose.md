@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.4.120` |
 | **Vendor** | hanyeol |
-| **Stars** | ⭐ 125 |
+| **Stars** | ⭐ 134 |
 | **Language** | Python |
 | **Source** | [model-compose](https://github.com/hanyeol/model-compose) |
 | **Scan Date** | 2026-11-01 |

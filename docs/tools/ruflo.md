@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `3.88.0` |
 | **Vendor** | ruvnet |
-| **Stars** | ⭐ 84774 |
+| **Stars** | ⭐ 84830 |
 | **npm Package** | `claude-flow` |
-| **npm Downloads (30d)** | 60.1k |
+| **npm Downloads (30d)** | 59.4k |
 | **Language** | TypeScript |
 | **Source** | [ruflo](https://github.com/ruvnet/ruflo) |
-| **Scan Date** | 2026-12-20 |
+| **Scan Date** | 2026-12-21 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

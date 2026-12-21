@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `3.1.6` |
 | **Vendor** | dataforseo |
-| **Stars** | ⭐ 270 |
+| **Stars** | ⭐ 271 |
 | **npm Package** | `dataforseo-mcp-server` |
-| **npm Downloads (30d)** | 68.2k |
+| **npm Downloads (30d)** | 68.0k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) |
-| **Scan Date** | 2026-12-20 |
+| **Scan Date** | 2026-12-21 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.4.0` |
 | **Vendor** | openbnb-org |
-| **Stars** | ⭐ 581 |
+| **Stars** | ⭐ 582 |
 | **npm Package** | `@openbnb/mcp-server-airbnb` |
-| **npm Downloads (30d)** | 32.9k |
+| **npm Downloads (30d)** | 34.0k |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-airbnb](https://github.com/openbnb-org/mcp-server-airbnb) |
-| **Scan Date** | 2026-12-20 |
+| **Scan Date** | 2026-12-21 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

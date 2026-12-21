@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.23` |
 | **Vendor** | mobile-next |
-| **Stars** | ⭐ 11466 |
+| **Stars** | ⭐ 11482 |
 | **npm Package** | `@mobilenext/mobile-mcp` |
-| **npm Downloads (30d)** | 276.8k |
+| **npm Downloads (30d)** | 271.7k |
 | **Language** | TypeScript |
 | **Source** | [mobile-mcp](https://github.com/mobile-next/mobile-mcp) |
-| **Scan Date** | 2026-12-20 |
+| **Scan Date** | 2026-12-21 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

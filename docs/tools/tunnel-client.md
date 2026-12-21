@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.0.23` |
 | **Vendor** | openai |
-| **Stars** | ⭐ 707 |
+| **Stars** | ⭐ 710 |
 | **Language** | Go |
 | **Source** | [tunnel-client](https://github.com/openai/tunnel-client) |
-| **Scan Date** | 2026-12-20 |
+| **Scan Date** | 2026-12-21 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

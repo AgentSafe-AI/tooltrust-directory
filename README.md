@@ -10,7 +10,7 @@ A public registry of AI agent tools, continuously scanned for prompt injection, 
 ![ToolTrust Directory UI](./docs/tooltrust-ui.png)
 
 [![Tools Audited](https://img.shields.io/badge/tools%20audited-1914-brightgreen)](./data/reports/)
-[![Last Scan](https://img.shields.io/badge/last%20scan-2026--12--20-blue)](./data/reports/)
+[![Last Scan](https://img.shields.io/badge/last%20scan-2026--12--21-blue)](./data/reports/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](./LICENSE)
 [![Schema](https://img.shields.io/badge/schema-v1.0-orange)](./report.schema.json)
 
@@ -24,56 +24,56 @@ A public registry of AI agent tools, continuously scanned for prompt injection, 
 
 | Tool | Version | Popularity | Grade | Key Findings | Scanned |
 |------|---------|:-----:|:-----:|:-------------|:-------:|
-| [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `2.6.0` | 415.9M/mo | **[A](./docs/tools/typescript-sdk.md)** | `AS-014` | Dec 20 |
-| [ext-apps](https://github.com/modelcontextprotocol/ext-apps) | `2.2.0` | 53.7M/mo | **[A](./docs/tools/ext-apps.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 20 |
-| [playwright-mcp](https://github.com/microsoft/playwright-mcp) | `0.0.88` | 50.5M/mo | **[C](./docs/tools/playwright-mcp.md)** | `AS-014` ×25, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 20 |
-| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `chrome-dev…` | 13.8M/mo | **[C](./docs/tools/chrome-devtools-mcp.md)** | `AS-014` ×38, 🔑 `AS-002` ×18, ⚡ `AS-011` ×7, ⚡ `AS-006` | Dec 20 |
+| [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `2.6.0` | 408.7M/mo | **[A](./docs/tools/typescript-sdk.md)** | `AS-014` | Dec 21 |
+| [ext-apps](https://github.com/modelcontextprotocol/ext-apps) | `2.2.0` | 53.0M/mo | **[A](./docs/tools/ext-apps.md)** | 🔑 `AS-002`, `AS-014` ×3 | Dec 21 |
+| [playwright-mcp](https://github.com/microsoft/playwright-mcp) | `0.0.88` | 49.0M/mo | **[C](./docs/tools/playwright-mcp.md)** | `AS-014` ×25, 🔑 `AS-002` ×12, ⚡ `AS-006` ×2, ⚡ `AS-011` ×5 | Dec 21 |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | `chrome-dev…` | 13.9M/mo | **[C](./docs/tools/chrome-devtools-mcp.md)** | `AS-014` ×38, 🔑 `AS-002` ×18, ⚡ `AS-011` ×7, ⚡ `AS-006` | Dec 21 |
 | [cloudflare-containers](https://github.com/cloudflare/containers) | `0.3.2` | 6.6M/mo | **[A](./docs/tools/cloudflare-containers.md)** | 🔑 `AS-002` ×5, ⚡ `AS-011`, `AS-014` ×7 | Oct 15 |
-| [context7](https://github.com/upstash/context7) | `1.0.30` | 6.0M/mo | **[A](./docs/tools/context7.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 20 |
-| [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | `2.9.0` | 5.6M/mo | **[A](./docs/tools/mcp-server-filesystem.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 20 |
+| [context7](https://github.com/upstash/context7) | `1.0.30` | 5.9M/mo | **[A](./docs/tools/context7.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 21 |
 | [upstash-context7-mcp](https://github.com/upstash/context7) | `1.0.30` | 5.6M/mo | **[A](./docs/tools/upstash-context7-mcp.md)** | `AS-014` ×2, 🔑 `AS-002`, ⚡ `AS-011` | Dec 16 |
-| [desktopcommandermcp](https://github.com/wonderwhy-er/DesktopCommanderMCP) | `0.3.7` | 4.9M/mo | **[B](./docs/tools/desktopcommandermcp.md)** | 🔑 `AS-002` ×19, `AS-014` ×25, ⚡ `AS-011` ×8, 📐 `AS-003` | Dec 20 |
-| [gemini-cli](https://github.com/google-gemini/gemini-cli) | `0.76.0-nig…` | 2.5M/mo | **[A](./docs/tools/gemini-cli.md)** | `AS-014` ×56, 🔑 `AS-002` ×23, ⚡ `AS-011` ×11 | Dec 20 |
-| [editor](https://github.com/pascalorg/editor) | `1.0.3` | 1.9M/mo | **[A](./docs/tools/editor.md)** | `AS-014` ×49, 🔑 `AS-002` ×13, ⚡ `AS-011` | Dec 20 |
-| [notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | `2.7.0` | 1.7M/mo | **[A](./docs/tools/notion-mcp-server.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×24, `AS-014` ×24 | Dec 20 |
+| [mcp-server-filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | `2.9.0` | 5.5M/mo | **[A](./docs/tools/mcp-server-filesystem.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 21 |
+| [desktopcommandermcp](https://github.com/wonderwhy-er/DesktopCommanderMCP) | `0.3.7` | 4.9M/mo | **[B](./docs/tools/desktopcommandermcp.md)** | 🔑 `AS-002` ×19, `AS-014` ×25, ⚡ `AS-011` ×8, 📐 `AS-003` | Dec 21 |
+| [gemini-cli](https://github.com/google-gemini/gemini-cli) | `0.76.0-nig…` | 2.5M/mo | **[A](./docs/tools/gemini-cli.md)** | `AS-014` ×56, 🔑 `AS-002` ×23, ⚡ `AS-011` ×11 | Dec 21 |
+| [editor](https://github.com/pascalorg/editor) | `1.0.3` | 1.8M/mo | **[A](./docs/tools/editor.md)** | `AS-014` ×49, 🔑 `AS-002` ×13, ⚡ `AS-011` | Dec 21 |
+| [notion-mcp-server](https://github.com/makenotion/notion-mcp-server) | `2.7.0` | 1.6M/mo | **[A](./docs/tools/notion-mcp-server.md)** | 🔑 `AS-002` ×24, ⚡ `AS-011` ×24, `AS-014` ×24 | Dec 21 |
 | [agent-device](https://github.com/callstack/agent-device) | `0.21.35` | 1.3M/mo | **[A](./docs/tools/agent-device.md)** | `AS-014` | Nov 1 |
+| [qwen-code](https://github.com/QwenLM/qwen-code) | `weaken-too…` | 1.2M/mo | **[A](./docs/tools/qwen-code.md)** | `AS-014` ×30, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 21 |
 | [rea](https://github.com/morluto/rea) | `rea-agents…` | 1.2M/mo | **[A](./docs/tools/rea.md)** | 🔑 `AS-002` ×8, ⚡ `AS-011` ×6, `AS-014` ×11 | Nov 1 |
-| [qwen-code](https://github.com/QwenLM/qwen-code) | `weaken-too…` | 1.2M/mo | **[A](./docs/tools/qwen-code.md)** | `AS-014` ×30, 🔑 `AS-002` ×2, ⚡ `AS-011` ×2 | Dec 20 |
-| [mcp-server-sequential-thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) | `2.9.0` | 890.5k/mo | **[A](./docs/tools/mcp-server-sequential-thinking.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 20 |
+| [mcp-server-sequential-thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking) | `2.9.0` | 867.0k/mo | **[A](./docs/tools/mcp-server-sequential-thinking.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 21 |
 | [mcpb](https://github.com/modelcontextprotocol/mcpb) | `2.1.2` | 588.5k/mo | **[C](./docs/tools/mcpb.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×10, ⚡ `AS-006` | Oct 15 |
 | [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | `3.24.1` | 517.0k/mo | **[A](./docs/tools/firecrawl-mcp-server.md)** | 🔑 `AS-002` ×32, `AS-014` ×26, ⚡ `AS-011` ×24, 🗝️ `AS-010` | Nov 3 |
 | [azure-devops-mcp](https://github.com/microsoft/azure-devops-mcp) | `2.9.0` | 500.2k/mo | **[A](./docs/tools/azure-devops-mcp.md)** | `AS-014` ×9, 🔑 `AS-002`, ⚡ `AS-011` | Oct 15 |
-| [ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | `0.207.0` | 441.8k/mo | **[A](./docs/tools/ms-365-mcp-server.md)** | `AS-014` ×203, 🔑 `AS-002` ×240, ⚡ `AS-011` ×196, 🗝️ `AS-010` ×53 | Dec 19 |
-| [mcp-server-github](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | `2.9.0` | 435.8k/mo | **[A](./docs/tools/mcp-server-github.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 20 |
+| [ms-365-mcp-server](https://github.com/Softeria/ms-365-mcp-server) | `0.207.1` | 434.9k/mo | **[A](./docs/tools/ms-365-mcp-server.md)** | `AS-014` ×203, 🔑 `AS-002` ×240, ⚡ `AS-011` ×196, 🗝️ `AS-010` ×53 | Dec 21 |
+| [mcp-server-github](https://github.com/modelcontextprotocol/servers/tree/main/src/github) | `2.9.0` | 428.6k/mo | **[A](./docs/tools/mcp-server-github.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 21 |
 | [n8n-nodes-mcp](https://github.com/nerding-io/n8n-nodes-mcp) | `0.1.37` | 310.1k/mo | **[A](./docs/tools/n8n-nodes-mcp.md)** | `AS-014` ×27, 🔑 `AS-002` ×21, ⚡ `AS-011` ×9, 🗝️ `AS-010` | Nov 1 |
-| [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | `1.0.23` | 276.8k/mo | **[A](./docs/tools/mobile-mcp.md)** | `AS-014` ×37, 🔑 `AS-002` ×15, ⚡ `AS-011` ×7 | Dec 20 |
+| [mobile-mcp](https://github.com/mobile-next/mobile-mcp) | `1.0.23` | 271.7k/mo | **[A](./docs/tools/mobile-mcp.md)** | `AS-014` ×37, 🔑 `AS-002` ×15, ⚡ `AS-011` ×7 | Dec 21 |
 | [cameroncooke-xcodebuildmcp](https://github.com/getsentry/XcodeBuildMCP) | `2.3.2` | 271.1k/mo | **[A](./docs/tools/cameroncooke-xcodebuildmcp.md)** | `AS-014` ×71, 🔑 `AS-002` ×31, ⚡ `AS-011` ×3 | Oct 15 |
 | [xcodebuildmcp](https://github.com/getsentry/XcodeBuildMCP) | `2.7.0` | 271.1k/mo | **[A](./docs/tools/xcodebuildmcp.md)** | `AS-014` ×71, 🔑 `AS-002` ×31, ⚡ `AS-011` ×3 | Oct 15 |
-| [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | `2.108.0` | 206.9k/mo | **[A](./docs/tools/n8n-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×8, ⚡ `AS-011` ×4 | Dec 20 |
 | [mcp-framework](https://github.com/QuantGeekDev/mcp-framework) | `mcp-framew…` | 201.9k/mo | **[B](./docs/tools/mcp-framework.md)** | 🔑 `AS-002` ×9, ⚡ `AS-011` ×9, `AS-014` ×10, 📐 `AS-003` ×2 | Nov 1 |
+| [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | `2.108.0` | 199.8k/mo | **[A](./docs/tools/n8n-mcp.md)** | `AS-014` ×23, 🔑 `AS-002` ×8, ⚡ `AS-011` ×4 | Dec 21 |
 | [cc-switch](https://github.com/farion1231/cc-switch) | `4.0.23` | 157.7k | **[A](./docs/tools/cc-switch.md)** | 🔑 `AS-002` ×10, ⚡ `AS-011` ×8, `AS-014` ×14 | Nov 1 |
 | [chrisdoc-hevy-mcp](https://github.com/chrisdoc/hevy-mcp) | `1.23.3` | 157.0k/mo | **[A](./docs/tools/chrisdoc-hevy-mcp.md)** | `AS-014` ×24, 🔑 `AS-002` ×13, ⚡ `AS-011` ×4 | Oct 15 |
-| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) | `2.5.2` | 153.3k/mo | **[C](./docs/tools/figma-console-mcp.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×6, `AS-014` ×30, ⚡ `AS-006` | Dec 20 |
+| [figma-console-mcp](https://github.com/southleft/figma-console-mcp) | `2.5.2` | 152.5k/mo | **[C](./docs/tools/figma-console-mcp.md)** | 🔑 `AS-002` ×20, ⚡ `AS-011` ×6, `AS-014` ×30, ⚡ `AS-006` | Dec 21 |
 | [tacticlaunch-mcp-linear](https://github.com/tacticlaunch/mcp-linear) | `1.1.2` | 145.8k/mo | **[A](./docs/tools/tacticlaunch-mcp-linear.md)** | `AS-014` ×42, 🔑 `AS-002` ×14, ⚡ `AS-011` ×8 | Oct 15 |
-| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | `3.7.0` | 143.2k/mo | **[A](./docs/tools/exa-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 20 |
-| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | `0.25.1` | 135.3k/mo | **[C](./docs/tools/apify-mcp-server.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×7, `AS-014` ×16, ⚡ `AS-006` ×2 | Dec 20 |
+| [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) | `3.7.0` | 144.4k/mo | **[A](./docs/tools/exa-mcp-server.md)** | 🔑 `AS-002` ×2, ⚡ `AS-011` ×2, `AS-014` ×2 | Dec 21 |
+| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | `0.25.1` | 134.3k/mo | **[C](./docs/tools/apify-mcp-server.md)** | 🔑 `AS-002` ×16, ⚡ `AS-011` ×7, `AS-014` ×16, ⚡ `AS-006` ×2 | Dec 21 |
 | [browser-use](https://github.com/browser-use/browser-use) | `0.13.14` | 123.3k | **[A](./docs/tools/browser-use.md)** | 🔑 `AS-002` ×3, ⚡ `AS-011` ×3, `AS-014` ×11 | Nov 9 |
 | [magic-mcp](https://github.com/21st-dev/magic-mcp) | `0.2.3` | 117.5k/mo | **[A](./docs/tools/magic-mcp.md)** | `AS-014` ×43, 🔑 `AS-002` ×42, ⚡ `AS-011` ×36, ⚡ `AS-006` | Oct 4 |
-| [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | `4.2.5` | 115.6k/mo | **[A](./docs/tools/mcp-server-kubernetes.md)** | `AS-014` ×22, 🔑 `AS-002` ×6, ⚡ `AS-011` ×3 | Dec 20 |
 | [circleci-public-mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.15.1` | 115.2k/mo | **[B](./docs/tools/circleci-public-mcp-server-circleci.md)** | `AS-012`, `AS-014` ×22, 🔑 `AS-002` ×14, ⚡ `AS-011` ×12, 📐 `AS-003` ×2 | Oct 15 |
-| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) | `0.9.10` | 115.0k/mo | **[A](./docs/tools/mcp-server-chart.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 20 |
 | [agent-reach](https://github.com/Panniantong/Agent-Reach) | `1.6.0` | 114.8k | **[A](./docs/tools/agent-reach.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×9 | Nov 1 |
-| [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | `2.9.0` | 99.7k/mo | **[A](./docs/tools/mcp-server-brave-search.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 20 |
+| [mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) | `4.2.5` | 111.2k/mo | **[A](./docs/tools/mcp-server-kubernetes.md)** | `AS-014` ×22, 🔑 `AS-002` ×6, ⚡ `AS-011` ×3 | Dec 21 |
+| [mcp-server-chart](https://github.com/antvis/mcp-server-chart) | `0.9.10` | 105.5k/mo | **[A](./docs/tools/mcp-server-chart.md)** | `AS-014` ×26, 🔑 `AS-002`, ⚡ `AS-011` | Dec 21 |
+| [mcp-server-brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | `2.9.0` | 98.6k/mo | **[A](./docs/tools/mcp-server-brave-search.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 21 |
 | [tavily-ai-tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.19` | 96.5k/mo | **[A](./docs/tools/tavily-ai-tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Oct 15 |
-| [worldmonitor](https://github.com/koala73/worldmonitor) | `2.11.11` | 95.8k | **[B](./docs/tools/worldmonitor.md)** | `AS-014` ×108, 🔑 `AS-002` ×61, ⚡ `AS-011` ×53, 📐 `AS-003` | Dec 20 |
-| [browsermcp](https://github.com/browsermcp/mcp) | `2.1.0` | 94.1k/mo | **[C](./docs/tools/browsermcp.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 20 |
-| [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.23` | 93.9k/mo | **[A](./docs/tools/tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 20 |
-| [mcp-server-time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) | `2.9.0` | 93.0k | **[A](./docs/tools/mcp-server-time.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 20 |
+| [worldmonitor](https://github.com/koala73/worldmonitor) | `2.11.11` | 95.9k | **[B](./docs/tools/worldmonitor.md)** | `AS-014` ×108, 🔑 `AS-002` ×61, ⚡ `AS-011` ×53, 📐 `AS-003` | Dec 21 |
+| [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) | `0.2.23` | 95.3k/mo | **[A](./docs/tools/tavily-mcp.md)** | 🔑 `AS-002` ×7, ⚡ `AS-011` ×5, `AS-014` ×5 | Dec 21 |
+| [mcp-server-time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) | `2.9.0` | 93.0k | **[A](./docs/tools/mcp-server-time.md)** | 🔑 `AS-002` ×15, `AS-014` ×15, ⚡ `AS-011` ×2 | Dec 21 |
+| [browsermcp](https://github.com/browsermcp/mcp) | `2.1.0` | 93.0k/mo | **[C](./docs/tools/browsermcp.md)** | 🔑 `AS-002`, ⚡ `AS-006`, ⚡ `AS-011`, `AS-014` | Dec 21 |
 | [servers](https://github.com/modelcontextprotocol/servers) | `typescript…` | 92.7k | **[A](./docs/tools/servers.md)** | 🔑 `AS-002` ×12, `AS-014` ×12 | Oct 15 |
 | [context-mode](https://github.com/mksglu/context-mode) | `2.0.0-next…` | 92.6k/mo | **[A](./docs/tools/context-mode.md)** | 🔑 `AS-002` ×7, `AS-014` ×7, ⚡ `AS-011` | Nov 1 |
-| [mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.21.0` | 91.8k/mo | **[B](./docs/tools/mcp-server-circleci.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×13, `AS-014` ×13, 📐 `AS-003` ×2 | Dec 20 |
 | [trail-code](https://github.com/trailhq/Trail-Code) | `0.21.1` | 91.2k/mo | **[A](./docs/tools/trail-code.md)** | 🔑 `AS-002` ×4, ⚡ `AS-011` ×4, `AS-014` ×5 | Nov 1 |
-| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | `2026.12.2` | 83.7k | **[A](./docs/tools/ai-engineering-from-scratch.md)** | `AS-014` ×3 | Dec 20 |
+| [mcp-server-circleci](https://github.com/CircleCI-Public/mcp-server-circleci) | `0.21.0` | 89.1k/mo | **[B](./docs/tools/mcp-server-circleci.md)** | 🔑 `AS-002` ×13, ⚡ `AS-011` ×13, `AS-014` ×13, 📐 `AS-003` ×2 | Dec 21 |
+| [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | `2026.12.2` | 83.8k | **[A](./docs/tools/ai-engineering-from-scratch.md)** | `AS-014` ×3 | Dec 21 |
 
 <!-- TOOLTRUST:END -->
 

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `3.10.1` |
 | **Vendor** | cyanheads |
-| **Stars** | ⭐ 733 |
+| **Stars** | ⭐ 735 |
 | **npm Package** | `obsidian-mcp-server` |
 | **npm Downloads (30d)** | 19.2k |
 | **Language** | TypeScript |
