@@ -10,10 +10,10 @@
 | **Vendor** | executeautomation |
 | **Stars** | ⭐ 5686 |
 | **npm Package** | `@executeautomation/playwright-mcp-server` |
-| **npm Downloads (30d)** | 56.1k |
+| **npm Downloads (30d)** | 51.1k |
 | **Language** | TypeScript |
 | **Source** | [mcp-playwright](https://github.com/executeautomation/mcp-playwright) |
-| **Scan Date** | 2026-12-18 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

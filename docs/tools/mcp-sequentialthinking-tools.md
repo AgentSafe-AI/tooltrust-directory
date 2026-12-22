@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `0.1.1` |
 | **Vendor** | spences10 |
-| **Stars** | ⭐ 587 |
+| **Stars** | ⭐ 588 |
 | **npm Package** | `mcp-sequentialthinking-tools` |
 | **npm Downloads (30d)** | 2.1k |
 | **Language** | TypeScript |
 | **Source** | [mcp-sequentialthinking-tools](https://github.com/spences10/mcp-sequentialthinking-tools) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

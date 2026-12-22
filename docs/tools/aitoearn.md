@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.5.0` |
 | **Vendor** | yikart |
-| **Stars** | ⭐ 30672 |
+| **Stars** | ⭐ 30821 |
 | **Language** | TypeScript |
 | **Source** | [aitoearn](https://github.com/yikart/AiToEarn) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

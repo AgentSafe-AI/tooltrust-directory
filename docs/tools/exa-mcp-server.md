@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `3.7.0` |
 | **Vendor** | exa-labs |
-| **Stars** | ⭐ 5360 |
+| **Stars** | ⭐ 5359 |
 | **npm Package** | `exa-mcp-server` |
-| **npm Downloads (30d)** | 144.4k |
+| **npm Downloads (30d)** | 138.1k |
 | **Language** | TypeScript |
 | **Source** | [exa-mcp-server](https://github.com/exa-labs/exa-mcp-server) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

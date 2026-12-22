@@ -10,10 +10,9 @@
 | **Vendor** | ceorkm |
 | **Stars** | ⭐ 81 |
 | **npm Package** | `reactbits-dev-mcp-server` |
-| **npm Downloads (30d)** | 1.5k |
 | **Language** | TypeScript |
 | **Source** | [reactbits-mcp-server](https://github.com/ceorkm/reactbits-mcp-server) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

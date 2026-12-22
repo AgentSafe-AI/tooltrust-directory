@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.30.0` |
 | **Vendor** | obot-platform |
-| **Stars** | ⭐ 1296 |
+| **Stars** | ⭐ 1301 |
 | **Language** | Go |
 | **Source** | [obot](https://github.com/obot-platform/obot) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `5.1.0` |
+| **Version** | `5.1.2` |
 | **Vendor** | mvanhorn |
-| **Stars** | ⭐ 86217 |
+| **Stars** | ⭐ 86565 |
 | **Language** | Python |
 | **Source** | [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

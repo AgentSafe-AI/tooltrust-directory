@@ -1,17 +1,17 @@
 # 🟢 google-maps-scraper
 
-> Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
+> Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `1.30.1` |
+| **Version** | `1.32.0` |
 | **Vendor** | gosom |
-| **Stars** | ⭐ 8882 |
+| **Stars** | ⭐ 8903 |
 | **Language** | Go |
 | **Source** | [google-maps-scraper](https://github.com/gosom/google-maps-scraper) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

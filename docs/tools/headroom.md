@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `0.46.0` |
 | **Vendor** | headroomlabs-ai |
-| **Stars** | ⭐ 82397 |
+| **Stars** | ⭐ 82438 |
 | **Language** | Python |
 | **Source** | [headroom](https://github.com/headroomlabs-ai/headroom) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

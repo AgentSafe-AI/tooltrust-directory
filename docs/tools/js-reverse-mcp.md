@@ -8,12 +8,12 @@
 | **Risk Score** | 42 |
 | **Version** | `5.0.0` |
 | **Vendor** | zhizhuodemao |
-| **Stars** | ⭐ 3158 |
+| **Stars** | ⭐ 3159 |
 | **npm Package** | `js-reverse-mcp` |
 | **npm Downloads (30d)** | 7.4k |
 | **Language** | TypeScript |
 | **Source** | [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

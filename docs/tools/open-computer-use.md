@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.1.2` |
 | **Vendor** | iFurySt |
-| **Stars** | ⭐ 3181 |
+| **Stars** | ⭐ 3322 |
 | **npm Package** | `open-computer-use-repo-tools` |
 | **Language** | Swift |
 | **Source** | [open-computer-use](https://github.com/iFurySt/open-computer-use) |

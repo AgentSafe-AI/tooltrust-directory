@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `1.3.0` |
 | **Vendor** | pipeshub-ai |
-| **Stars** | ⭐ 4189 |
+| **Stars** | ⭐ 4217 |
 | **Language** | Python |
 | **Source** | [pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai) |
 | **Scan Date** | 2026-11-22 |

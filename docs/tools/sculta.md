@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.4.7` |
 | **Vendor** | wrong-nebula |
-| **Stars** | ⭐ 34243 |
+| **Stars** | ⭐ 35404 |
 | **npm Package** | `sculta-3d` |
-| **npm Downloads (30d)** | 124.9k |
+| **npm Downloads (30d)** | 133.6k |
 | **Language** | Rust |
 | **Source** | [sculta](https://github.com/wrong-nebula/sculta) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

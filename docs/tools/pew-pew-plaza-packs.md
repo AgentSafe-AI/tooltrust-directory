@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.8.0` |
 | **Vendor** | appboypov |
-| **Stars** | ⭐ 87 |
+| **Stars** | ⭐ 88 |
 | **Language** | Shell |
 | **Source** | [pew-pew-plaza-packs](https://github.com/appboypov/pew-pew-plaza-packs) |
 | **Scan Date** | 2026-11-01 |

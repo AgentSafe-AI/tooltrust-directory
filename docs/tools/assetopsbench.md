@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `neurips2026-camera-ready` |
 | **Vendor** | ibm-foundation |
-| **Stars** | ⭐ 2618 |
-| **Language** | Python |
+| **Stars** | ⭐ 2631 |
+| **Language** | Jupyter Notebook |
 | **Source** | [assetopsbench](https://github.com/ibm-foundation/AssetOpsBench) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

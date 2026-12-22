@@ -6,14 +6,13 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 4 |
-| **Version** | `1.3.3` |
+| **Version** | `2.0.0` |
 | **Vendor** | 8enSmith |
 | **Stars** | ⭐ 105 |
 | **npm Package** | `mcp-open-library` |
-| **npm Downloads (30d)** | 2.6k |
 | **Language** | TypeScript |
 | **Source** | [mcp-open-library](https://github.com/8enSmith/mcp-open-library) |
-| **Scan Date** | 2026-12-21 |
+| **Scan Date** | 2026-12-22 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
