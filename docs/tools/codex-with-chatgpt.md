@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `0.1.4` |
 | **Vendor** | XiaoDuoYa |
-| **Stars** | ⭐ 7797 |
+| **Stars** | ⭐ 7794 |
 | **npm Package** | `codex-with-chatgpt` |
 | **Language** | TypeScript |
 | **Source** | [codex-with-chatgpt](https://github.com/XiaoDuoYa/codex-with-chatgpt) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `0.7.0` |
 | **Vendor** | supabase-community |
-| **Stars** | ⭐ 3059 |
+| **Stars** | ⭐ 3070 |
 | **Language** | TypeScript |
 | **Source** | [supabase-mcp](https://github.com/supabase/mcp) |
 | **Scan Date** | 2026-12-16 |

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `0.1.4` |
 | **Vendor** | oraios |
-| **Stars** | ⭐ 32052 |
+| **Stars** | ⭐ 32483 |
 | **Language** | Python |
 | **Source** | [serena](https://github.com/oraios/serena) |
 | **Scan Date** | 2026-03-18 |

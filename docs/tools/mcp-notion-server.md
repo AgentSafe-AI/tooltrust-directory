@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2.0.2` |
 | **Vendor** | suekou |
-| **Stars** | ⭐ 924 |
+| **Stars** | ⭐ 925 |
 | **npm Package** | `@suekou/mcp-notion-server` |
-| **npm Downloads (30d)** | 16.9k |
+| **npm Downloads (30d)** | 17.4k |
 | **Language** | TypeScript |
 | **Source** | [mcp-notion-server](https://github.com/suekou/mcp-notion-server) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

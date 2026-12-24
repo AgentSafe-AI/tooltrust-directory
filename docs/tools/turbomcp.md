@@ -6,12 +6,12 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 0 |
-| **Version** | `4.0.0-rc.2` |
+| **Version** | `4.0.0` |
 | **Vendor** | Epistates |
 | **Stars** | ⭐ 101 |
 | **Language** | Rust |
 | **Source** | [turbomcp](https://github.com/Epistates/turbomcp) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

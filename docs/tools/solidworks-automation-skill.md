@@ -8,7 +8,7 @@
 | **Risk Score** | 27 |
 | **Version** | `2.2.0` |
 | **Vendor** | wzyn20051216 |
-| **Stars** | ⭐ 3323 |
+| **Stars** | ⭐ 3538 |
 | **npm Package** | `solidworks-automation-skill` |
 | **Language** | Python |
 | **Source** | [solidworks-automation-skill](https://github.com/wzyn20051216/solidworks-automation-skill) |

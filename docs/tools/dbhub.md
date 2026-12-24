@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.4.0` |
 | **Vendor** | bytebase |
-| **Stars** | ⭐ 4174 |
+| **Stars** | ⭐ 4181 |
 | **npm Package** | `dbhub` |
-| **npm Downloads (30d)** | 195 |
+| **npm Downloads (30d)** | 203 |
 | **Language** | TypeScript |
 | **Source** | [dbhub](https://github.com/bytebase/dbhub) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

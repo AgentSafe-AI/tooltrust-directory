@@ -8,12 +8,12 @@
 | **Risk Score** | 27 |
 | **Version** | `0.0.88` |
 | **Vendor** | microsoft |
-| **Stars** | ⭐ 41323 |
+| **Stars** | ⭐ 41392 |
 | **npm Package** | `@playwright/mcp` |
-| **npm Downloads (30d)** | 48.1M |
+| **npm Downloads (30d)** | 51.0M |
 | **Language** | TypeScript |
 | **Source** | [playwright-mcp](https://github.com/microsoft/playwright-mcp) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

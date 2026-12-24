@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2.6.0` |
 | **Vendor** | lgazo |
-| **Stars** | ⭐ 1511 |
+| **Stars** | ⭐ 1514 |
 | **npm Package** | `drawio-mcp` |
-| **npm Downloads (30d)** | 365 |
+| **npm Downloads (30d)** | 382 |
 | **Language** | TypeScript |
 | **Source** | [drawio-mcp-server](https://github.com/lgazo/drawio-mcp-server) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

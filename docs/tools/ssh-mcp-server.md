@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `1.10.0` |
 | **Vendor** | classfang |
-| **Stars** | ⭐ 1157 |
+| **Stars** | ⭐ 1163 |
 | **npm Package** | `@fangjunjie/ssh-mcp-server` |
 | **npm Downloads (30d)** | 6.6k |
 | **Language** | JavaScript |

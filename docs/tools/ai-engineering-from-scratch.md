@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `2026.12.2` |
 | **Vendor** | rohitg00 |
-| **Stars** | ⭐ 83853 |
+| **Stars** | ⭐ 84010 |
 | **npm Package** | `ai-engineering-from-scratch-site` |
 | **Language** | Python |
 | **Source** | [ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

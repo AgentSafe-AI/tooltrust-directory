@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.13.3` |
 | **Vendor** | GLips |
-| **Stars** | ⭐ 16469 |
+| **Stars** | ⭐ 16478 |
 | **npm Package** | `figma-developer-mcp` |
-| **npm Downloads (30d)** | 642.6k |
+| **npm Downloads (30d)** | 682.5k |
 | **Language** | TypeScript |
 | **Source** | [figma-context-mcp](https://github.com/GLips/Figma-Context-MCP) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

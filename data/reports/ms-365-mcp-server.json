@@ -1,16 +1,16 @@
 {
   "tool_id": "ms-365-mcp-server",
-  "version": "0.207.2",
+  "version": "0.207.4",
   "grade": "A",
   "risk_score": 4,
-  "scan_date": "2026-12-22T05:05:43.897499755Z",
+  "scan_date": "2026-12-24T04:25:28.031221371Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/Softeria/ms-365-mcp-server",
   "category": "Developer Tools",
   "vendor": "Softeria",
-  "stars": 1228,
+  "stars": 1235,
   "npm_package": "@softeria/ms-365-mcp-server",
-  "npm_downloads_monthly": 419087,
+  "npm_downloads_monthly": 440607,
   "license": "MIT",
   "language": "TypeScript",
   "description": "A Model Context Protocol (MCP) server for interacting with Microsoft 365 and Microsoft Office services through the Graph API",
@@ -347,7 +347,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"skiptoken\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "get-drive-delta"
     },
@@ -355,7 +355,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"skiptoken\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "get-drive-delta"
     },
@@ -1779,7 +1779,7 @@
       "id": "AS-002",
       "severity": "Info",
       "title": "Excessive Permission Surface",
-      "description": "declared capabilities: network access, database access, HTTP requests",
+      "description": "declared capabilities: network access, HTTP requests",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "list-calendar-view-delta"
     },
@@ -1788,6 +1788,14 @@
       "severity": "Info",
       "title": "Insecure Secret Handling",
       "description": "input parameter \"skiptoken\" accepts a credential (informational; not evidence of insecure handling)",
+      "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
+      "tool_name": "list-calendar-view-delta"
+    },
+    {
+      "id": "AS-010",
+      "severity": "Info",
+      "title": "Insecure Secret Handling",
+      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "list-calendar-view-delta"
     },
@@ -2581,6 +2589,14 @@
       "title": "Excessive Permission Surface",
       "description": "declared capabilities: HTTP requests",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "list-calendar-events-delta"
+    },
+    {
+      "id": "AS-010",
+      "severity": "Info",
+      "title": "Insecure Secret Handling",
+      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
+      "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "list-calendar-events-delta"
     },
     {
@@ -3131,8 +3147,16 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 14 properties (threshold: 10)",
+      "description": "input schema exposes 12 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "list-mail-folder-messages-delta"
+    },
+    {
+      "id": "AS-010",
+      "severity": "Info",
+      "title": "Insecure Secret Handling",
+      "description": "input parameter \"token\" accepts a credential (informational; not evidence of insecure handling)",
+      "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "list-mail-folder-messages-delta"
     },
     {
@@ -5557,7 +5581,7 @@
     "high": 0,
     "medium": 0,
     "low": 238,
-    "info": 454
+    "info": 457
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -6611,6 +6635,7 @@
       ],
       "destinations": [
         "dynamic email recipient (skiptoken)",
+        "dynamic email recipient (token)",
         "hardcoded domain: odata.deltaLink",
         "hardcoded domain: odata.nextLink"
       ],
@@ -6982,6 +7007,8 @@
       ],
       "destinations": [
         "dynamic email recipient (skiptoken)",
+        "dynamic email recipient (token)",
+        "hardcoded domain: odata.deltaLink",
         "hardcoded domain: odata.nextLink"
       ],
       "dependency_visibility": "No dependency data",
@@ -7239,8 +7266,8 @@
       ],
       "destinations": [
         "dynamic email recipient (skiptoken)",
+        "dynamic email recipient (token)",
         "dynamic email recipient (top)",
-        "hardcoded domain: odata.count",
         "hardcoded domain: odata.deltaLink",
         "hardcoded domain: odata.nextLink"
       ],
@@ -8629,6 +8656,12 @@
       "grade": "A",
       "risk_score": 4,
       "version": "0.207.1"
+    },
+    {
+      "scan_date": "2026-12-22T05:05:43Z",
+      "grade": "A",
+      "risk_score": 4,
+      "version": "0.207.2"
     }
   ]
 }

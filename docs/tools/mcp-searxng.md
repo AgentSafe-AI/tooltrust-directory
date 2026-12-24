@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 4 |
-| **Version** | `2.14.0` |
+| **Version** | `2.15.0` |
 | **Vendor** | ihor-sokoliuk |
-| **Stars** | ⭐ 1430 |
+| **Stars** | ⭐ 1439 |
 | **npm Package** | `mcp-searxng` |
-| **npm Downloads (30d)** | 64.9k |
+| **npm Downloads (30d)** | 69.7k |
 | **Language** | TypeScript |
 | **Source** | [mcp-searxng](https://github.com/ihor-sokoliuk/mcp-searxng) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

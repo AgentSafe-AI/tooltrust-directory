@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `2.4.1` |
 | **Vendor** | williamzujkowski |
-| **Stars** | ⭐ 254 |
+| **Stars** | ⭐ 260 |
 | **npm Package** | `@williamzujkowski/strudel-mcp-server` |
 | **npm Downloads (30d)** | 84 |
 | **Language** | TypeScript |

@@ -10,9 +10,10 @@
 | **Vendor** | 8enSmith |
 | **Stars** | ⭐ 105 |
 | **npm Package** | `mcp-open-library` |
+| **npm Downloads (30d)** | 2.6k |
 | **Language** | TypeScript |
 | **Source** | [mcp-open-library](https://github.com/8enSmith/mcp-open-library) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

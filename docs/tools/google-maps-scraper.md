@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.32.0` |
 | **Vendor** | gosom |
-| **Stars** | ⭐ 8903 |
+| **Stars** | ⭐ 8953 |
 | **Language** | Go |
 | **Source** | [google-maps-scraper](https://github.com/gosom/google-maps-scraper) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

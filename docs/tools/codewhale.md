@@ -1,19 +1,19 @@
 # 🟢 codewhale
 
-> Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts.
+> Open-source agent for terminal, web, and desktop. Contributions always welcome!
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 0 |
-| **Version** | `0.10.5` |
+| **Version** | `0.10.6` |
 | **Vendor** | codewhale-hq |
-| **Stars** | ⭐ 41302 |
+| **Stars** | ⭐ 41312 |
 | **npm Package** | `codewhale` |
-| **npm Downloads (30d)** | 15.2k |
+| **npm Downloads (30d)** | 15.0k |
 | **Language** | Rust |
 | **Source** | [codewhale](https://github.com/codewhale-hq/Codewhale) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

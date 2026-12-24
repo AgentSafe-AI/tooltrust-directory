@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `2026.11.1` |
 | **Vendor** | devlikeapro |
-| **Stars** | ⭐ 8141 |
+| **Stars** | ⭐ 8156 |
 | **npm Package** | `waha` |
 | **Language** | TypeScript |
 | **Source** | [waha](https://github.com/devlikeapro/waha) |
-| **Scan Date** | 2026-12-22 |
+| **Scan Date** | 2026-12-24 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
