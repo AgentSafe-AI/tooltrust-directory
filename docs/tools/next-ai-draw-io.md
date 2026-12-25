@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.5.2` |
 | **Vendor** | DayuanJiang |
-| **Stars** | ⭐ 37685 |
+| **Stars** | ⭐ 37703 |
 | **npm Package** | `next-ai-draw-io` |
-| **npm Downloads (30d)** | 150 |
+| **npm Downloads (30d)** | 149 |
 | **Language** | TypeScript |
 | **Source** | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

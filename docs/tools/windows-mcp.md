@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `0.9.1` |
 | **Vendor** | cursortouch |
-| **Stars** | ⭐ 13183 |
+| **Stars** | ⭐ 13210 |
 | **Language** | Python |
 | **Source** | [windows-mcp](https://github.com/CursorTouch/Windows-MCP) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

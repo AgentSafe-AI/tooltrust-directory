@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `0.5.1` |
 | **Vendor** | redis |
-| **Stars** | ⭐ 652 |
+| **Stars** | ⭐ 653 |
 | **Language** | Python |
 | **Source** | [mcp-redis](https://github.com/redis/mcp-redis) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

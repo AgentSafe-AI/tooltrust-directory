@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `website@2.17.9` |
 | **Vendor** | nukeop |
-| **Stars** | ⭐ 19210 |
+| **Stars** | ⭐ 19216 |
 | **npm Package** | `nuclear` |
 | **npm Downloads (30d)** | 66 |
 | **Language** | TypeScript |
 | **Source** | [nuclear](https://github.com/nukeop/nuclear) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `5.1.2` |
 | **Vendor** | mvanhorn |
-| **Stars** | ⭐ 87146 |
+| **Stars** | ⭐ 87403 |
 | **Language** | Python |
 | **Source** | [last30days-skill](https://github.com/mvanhorn/last30days-skill) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

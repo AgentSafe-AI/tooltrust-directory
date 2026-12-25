@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `web-v0.1.9` |
 | **Vendor** | strelov1 |
-| **Stars** | ⭐ 4123 |
+| **Stars** | ⭐ 4157 |
 | **npm Package** | `freehire` |
 | **Language** | Go |
 | **Source** | [freehire](https://github.com/strelov1/freehire) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

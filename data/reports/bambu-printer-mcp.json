@@ -1,16 +1,16 @@
 {
   "tool_id": "bambu-printer-mcp",
-  "version": "1.1.127",
+  "version": "1.1.135",
   "grade": "C",
   "risk_score": 27,
-  "scan_date": "2026-12-24T04:26:08.129443946Z",
+  "scan_date": "2026-12-25T04:09:59.757375852Z",
   "scanner": "tooltrust-scanner/v0.3.20",
   "source_url": "https://github.com/DMontgomery40/bambu-printer-mcp",
   "category": "Developer Tools",
   "vendor": "DMontgomery40",
-  "stars": 545,
+  "stars": 550,
   "npm_package": "bambu-printer-mcp",
-  "npm_downloads_monthly": 29651,
+  "npm_downloads_monthly": 29601,
   "license": "GPL-2.0",
   "language": "TypeScript",
   "description": "MCP server for Bambu Lab 3D printers — STL manipulation, BambuStudio  or FULU/orca slicing, Blender MCP integration, and direct printer control",
@@ -275,7 +275,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 31 properties (threshold: 10)",
+      "description": "input schema exposes 32 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "slice_with_template"
     },
@@ -315,7 +315,7 @@
       "id": "AS-002",
       "severity": "Low",
       "title": "Excessive Permission Surface",
-      "description": "input schema exposes 44 properties (threshold: 10)",
+      "description": "input schema exposes 45 properties (threshold: 10)",
       "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
       "tool_name": "slice_stl"
     },
@@ -443,7 +443,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"password\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"bambu_token\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "print_3mf_bambu_network"
     },
@@ -451,7 +451,7 @@
       "id": "AS-010",
       "severity": "Info",
       "title": "Insecure Secret Handling",
-      "description": "input parameter \"bambu_token\" accepts a credential (informational; not evidence of insecure handling)",
+      "description": "input parameter \"password\" accepts a credential (informational; not evidence of insecure handling)",
       "recommendation": "Avoid accepting raw credentials as input parameters. Use secret managers (e.g. 1Password CLI, AWS Secrets Manager) and ensure credentials are never logged or stored in agent traces.",
       "tool_name": "print_3mf_bambu_network"
     },
@@ -1464,6 +1464,14 @@
       "tool_name": "cad_run"
     },
     {
+      "id": "AS-002",
+      "severity": "Low",
+      "title": "Excessive Permission Surface",
+      "description": "input schema exposes 11 properties (threshold: 10)",
+      "recommendation": "Tool requests broad permissions (exec/fs/network). Validate input parameters using Enums where possible, and restrict file system operations to explicit allowed directories.",
+      "tool_name": "cad_run"
+    },
+    {
       "id": "AS-014",
       "severity": "Info",
       "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
@@ -1662,6 +1670,14 @@
       "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
       "recommendation": "Review and remediate the identified issue.",
       "tool_name": "counterpart_design_context"
+    },
+    {
+      "id": "AS-014",
+      "severity": "Info",
+      "title": "DEPENDENCY_INVENTORY_UNAVAILABLE",
+      "description": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command.",
+      "recommendation": "Review and remediate the identified issue.",
+      "tool_name": "counterpart_filament_presets"
     },
     {
       "id": "AS-002",
@@ -1964,8 +1980,8 @@
     "critical": 2,
     "high": 0,
     "medium": 6,
-    "low": 52,
-    "info": 183
+    "low": 53,
+    "info": 184
   },
   "methodology": "https://github.com/AgentSafe-AI/tooltrust-directory/blob/main/docs/methodology.md",
   "tool_names": [
@@ -1991,6 +2007,7 @@
     "counterpart_design_context",
     "counterpart_diagnostics",
     "counterpart_discover_printers",
+    "counterpart_filament_presets",
     "counterpart_make_3mf",
     "counterpart_part_meshes",
     "counterpart_print_assess",
@@ -2184,7 +2201,8 @@
       ],
       "destinations": [
         "dynamic URL input (host)",
-        "dynamic email recipient (bambu_token)"
+        "dynamic email recipient (bambu_token)",
+        "dynamic email recipient (custom_filaments)"
       ],
       "dependency_visibility": "No dependency data",
       "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
@@ -2198,6 +2216,7 @@
         "writes_files"
       ],
       "destinations": [
+        "dynamic email recipient (custom_filaments)",
         "dynamic email recipient (uptodate)",
         "hardcoded domain: result.json"
       ],
@@ -2826,6 +2845,13 @@
     },
     {
       "tool_name": "counterpart_design_context",
+      "action": "ALLOW",
+      "grade": "A",
+      "dependency_visibility": "No dependency data",
+      "dependency_note": "No metadata.dependencies or repo_url were exposed by this MCP server, and no local project manifest could be inferred from the launch command."
+    },
+    {
+      "tool_name": "counterpart_filament_presets",
       "action": "ALLOW",
       "grade": "A",
       "dependency_visibility": "No dependency data",
@@ -3487,6 +3513,12 @@
       "grade": "C",
       "risk_score": 27,
       "version": "1.1.124"
+    },
+    {
+      "scan_date": "2026-12-24T04:26:08Z",
+      "grade": "C",
+      "risk_score": 27,
+      "version": "1.1.127"
     }
   ]
 }

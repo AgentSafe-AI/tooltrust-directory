@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `2` |
 | **Vendor** | n8n-io |
-| **Stars** | ⭐ 215200 |
+| **Stars** | ⭐ 215437 |
 | **npm Package** | `n8n-monorepo` |
-| **npm Downloads (30d)** | 145 |
+| **npm Downloads (30d)** | 147 |
 | **Language** | TypeScript |
 | **Source** | [n8n](https://github.com/n8n-io/n8n) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,11 +8,11 @@
 | **Risk Score** | 27 |
 | **Version** | `1.0.4` |
 | **Vendor** | tonhowtf |
-| **Stars** | ⭐ 15079 |
+| **Stars** | ⭐ 15093 |
 | **npm Package** | `omniget` |
 | **Language** | Rust |
 | **Source** | [omniget](https://github.com/tonhowtf/omniget) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `9.4.1` |
 | **Vendor** | ccfos |
-| **Stars** | ⭐ 13598 |
+| **Stars** | ⭐ 13607 |
 | **Language** | Go |
 | **Source** | [nightingale](https://github.com/ccfos/nightingale) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.30` |
 | **Vendor** | upstash |
-| **Stars** | ⭐ 66490 |
+| **Stars** | ⭐ 66926 |
 | **npm Package** | `@upstash/context7-mcp` |
 | **npm Downloads (30d)** | 5.6M |
 | **Language** | TypeScript |

@@ -11,7 +11,7 @@
 | **Stars** | ⭐ 1307 |
 | **Language** | Go |
 | **Source** | [obot](https://github.com/obot-platform/obot) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

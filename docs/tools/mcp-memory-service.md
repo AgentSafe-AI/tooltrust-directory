@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `14.0.0` |
 | **Vendor** | doobidoo |
-| **Stars** | ⭐ 2232 |
+| **Stars** | ⭐ 2235 |
 | **Language** | Python |
 | **Source** | [mcp-memory-service](https://github.com/doobidoo/mcp-memory-service) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

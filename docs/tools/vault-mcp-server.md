@@ -6,7 +6,7 @@
 | **Risk Score** | 15 |
 | **Version** | `0.2.0` |
 | **Vendor** | hashicorp |
-| **Stars** | ⭐ 68 |
+| **Stars** | ⭐ 69 |
 | **Language** | Go |
 | **Source** | [vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) |
 | **Scan Date** | 2026-10-15 |

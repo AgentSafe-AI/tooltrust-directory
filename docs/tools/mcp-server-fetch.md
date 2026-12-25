@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `2.9.0` |
 | **Vendor** | modelcontextprotocol |
-| **Stars** | ⭐ 93136 |
+| **Stars** | ⭐ 93155 |
 | **npm Package** | `mcp-server-fetch` |
-| **npm Downloads (30d)** | 304 |
+| **npm Downloads (30d)** | 310 |
 | **Language** | TypeScript |
 | **Source** | [mcp-server-fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

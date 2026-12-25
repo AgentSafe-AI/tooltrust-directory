@@ -1,19 +1,19 @@
 # 🟢 dbhub
 
-> Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse.
+> Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, MariaDB, SQLite, ClickHouse, DuckDB, MongoDB
 
 | Field | Value |
 |-------|-------|
 | **Grade** | **A** |
 | **Risk Score** | 2 |
-| **Version** | `2.4.0` |
+| **Version** | `2.6.0` |
 | **Vendor** | bytebase |
-| **Stars** | ⭐ 4181 |
+| **Stars** | ⭐ 4191 |
 | **npm Package** | `dbhub` |
-| **npm Downloads (30d)** | 203 |
+| **npm Downloads (30d)** | 217 |
 | **Language** | TypeScript |
 | **Source** | [dbhub](https://github.com/bytebase/dbhub) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `5.1.0` |
 | **Vendor** | liketrek |
-| **Stars** | ⭐ 16245 |
+| **Stars** | ⭐ 16579 |
 | **npm Package** | `@trek/root` |
 | **Language** | TypeScript |
 | **Source** | [trek](https://github.com/liketrek/TREK) |

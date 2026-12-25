@@ -1,6 +1,6 @@
 # 🟢 openwork
 
-> The open-source alternative to Claude Cowork (powered by opencode)
+> The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)
 
 | Field | Value |
 |-------|-------|
@@ -8,11 +8,11 @@
 | **Risk Score** | 0 |
 | **Version** | `win-smoke-dev-28911386222` |
 | **Vendor** | different-ai |
-| **Stars** | ⭐ 24867 |
+| **Stars** | ⭐ 24875 |
 | **npm Package** | `@different-ai/openwork-workspace` |
 | **Language** | TypeScript |
 | **Source** | [openwork](https://github.com/different-ai/openwork) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

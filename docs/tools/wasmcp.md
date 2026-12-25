@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `wit-v0.4.0` |
 | **Vendor** | wasmcp |
-| **Stars** | ⭐ 93 |
+| **Stars** | ⭐ 94 |
 | **Language** | Rust |
 | **Source** | [wasmcp](https://github.com/wasmcp/wasmcp) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

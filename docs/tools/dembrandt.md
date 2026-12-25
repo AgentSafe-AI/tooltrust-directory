@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.49.0` |
 | **Vendor** | dembrandt |
-| **Stars** | ⭐ 4350 |
+| **Stars** | ⭐ 4351 |
 | **npm Package** | `dembrandt` |
-| **npm Downloads (30d)** | 62.7k |
+| **npm Downloads (30d)** | 57.8k |
 | **Language** | TypeScript |
 | **Source** | [dembrandt](https://github.com/dembrandt/dembrandt) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

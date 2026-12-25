@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `1.10.0` |
 | **Vendor** | mark3labs |
-| **Stars** | ⭐ 9298 |
+| **Stars** | ⭐ 9302 |
 | **Language** | Go |
 | **Source** | [mcp-go](https://github.com/mark3labs/mcp-go) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

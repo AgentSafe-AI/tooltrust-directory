@@ -6,14 +6,14 @@
 |-------|-------|
 | **Grade** | **I** |
 | **Risk Score** | 0 |
-| **Version** | `3.8.55` |
+| **Version** | `3.8.56` |
 | **Vendor** | cheaper-inference |
-| **Stars** | ⭐ 95958 |
+| **Stars** | ⭐ 96185 |
 | **npm Package** | `omniroute` |
-| **npm Downloads (30d)** | 270.3k |
+| **npm Downloads (30d)** | 269.5k |
 | **Language** | TypeScript |
 | **Source** | [omniroute](https://github.com/cheaper-inference/OmniRoute) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

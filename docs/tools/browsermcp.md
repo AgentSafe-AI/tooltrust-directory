@@ -8,12 +8,12 @@
 | **Risk Score** | 27 |
 | **Version** | `2.1.0` |
 | **Vendor** | browsermcp |
-| **Stars** | ⭐ 7537 |
+| **Stars** | ⭐ 7545 |
 | **npm Package** | `@browsermcp/mcp` |
-| **npm Downloads (30d)** | 93.8k |
+| **npm Downloads (30d)** | 93.9k |
 | **Language** | TypeScript |
 | **Source** | [browsermcp](https://github.com/browsermcp/mcp) |
-| **Scan Date** | 2026-12-24 |
+| **Scan Date** | 2026-12-25 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---
