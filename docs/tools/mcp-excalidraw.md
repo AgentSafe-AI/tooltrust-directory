@@ -13,7 +13,7 @@
 | **npm Downloads (30d)** | 13.3k |
 | **Language** | TypeScript |
 | **Source** | [mcp-excalidraw](https://github.com/yctimlin/mcp_excalidraw) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

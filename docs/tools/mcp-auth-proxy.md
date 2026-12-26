@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.11.5` |
 | **Vendor** | sigbit |
-| **Stars** | ⭐ 204 |
+| **Stars** | ⭐ 207 |
 | **Language** | Go |
 | **Source** | [mcp-auth-proxy](https://github.com/sigbit/mcp-auth-proxy) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

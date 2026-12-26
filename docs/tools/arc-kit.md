@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `6.18.3` |
 | **Vendor** | tractorjuice |
-| **Stars** | ⭐ 2292 |
+| **Stars** | ⭐ 2302 |
 | **Language** | JavaScript |
 | **Source** | [arc-kit](https://github.com/tractorjuice/arc-kit) |
 | **Scan Date** | 2026-11-01 |

@@ -8,7 +8,7 @@
 | **Risk Score** | 0 |
 | **Version** | `2.13.1` |
 | **Vendor** | arxhr007 |
-| **Stars** | ⭐ 5287 |
+| **Stars** | ⭐ 5317 |
 | **Language** | Python |
 | **Source** | [aliens-eye](https://github.com/arxhr007/Aliens_eye) |
 | **Scan Date** | 2026-12-22 |

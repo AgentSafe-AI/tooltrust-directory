@@ -8,12 +8,12 @@
 | **Risk Score** | 2 |
 | **Version** | `1.1.1` |
 | **Vendor** | ceorkm |
-| **Stars** | ⭐ 82 |
+| **Stars** | ⭐ 83 |
 | **npm Package** | `reactbits-dev-mcp-server` |
 | **npm Downloads (30d)** | 1.5k |
 | **Language** | TypeScript |
 | **Source** | [reactbits-mcp-server](https://github.com/ceorkm/reactbits-mcp-server) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

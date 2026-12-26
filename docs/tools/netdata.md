@@ -8,10 +8,10 @@
 | **Risk Score** | 0 |
 | **Version** | `2.13.1` |
 | **Vendor** | netdata |
-| **Stars** | ⭐ 82029 |
+| **Stars** | ⭐ 82039 |
 | **Language** | Go |
 | **Source** | [netdata](https://github.com/netdata/netdata) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

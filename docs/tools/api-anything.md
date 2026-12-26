@@ -8,12 +8,12 @@
 | **Risk Score** | 0 |
 | **Version** | `0.12.0` |
 | **Vendor** | goodnight000 |
-| **Stars** | ⭐ 4679 |
+| **Stars** | ⭐ 4705 |
 | **npm Package** | `api-anything` |
-| **npm Downloads (30d)** | 42.8k |
+| **npm Downloads (30d)** | 45.8k |
 | **Language** | TypeScript |
 | **Source** | [api-anything](https://github.com/goodnight000/api-anything) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

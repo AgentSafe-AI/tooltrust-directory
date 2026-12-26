@@ -8,10 +8,10 @@
 | **Risk Score** | 2 |
 | **Version** | `1.0.2` |
 | **Vendor** | genomoncology |
-| **Stars** | ⭐ 707 |
+| **Stars** | ⭐ 708 |
 | **Language** | Rust |
 | **Source** | [biomcp](https://github.com/genomoncology/biomcp) |
-| **Scan Date** | 2026-12-25 |
+| **Scan Date** | 2026-12-26 |
 | **Scanner** | tooltrust-scanner/v0.3.20 |
 
 ---

@@ -8,7 +8,7 @@
 | **Risk Score** | 2 |
 | **Version** | `release-candidate` |
 | **Vendor** | activepieces |
-| **Stars** | ⭐ 26130 |
+| **Stars** | ⭐ 26310 |
 | **npm Package** | `activepieces` |
 | **npm Downloads (30d)** | 254 |
 | **Language** | TypeScript |
